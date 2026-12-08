@@ -1,0 +1,33 @@
+# USD per 1,000,000 tokens. Priyank: fill in the CURRENT list prices for the exact model IDs you use
+# (check each provider's pricing page). A real API call with no price here is refused, so the budget
+# guard can never be silently bypassed.
+#
+#   input_per_m          normal input tokens
+#   output_per_m         output tokens (includes reasoning / thinking tokens)
+#   cached_input_per_m   optional: input tokens read from the provider's prompt cache (default: input_per_m)
+#   cache_write_per_m    optional: Anthropic cache-write tokens (default: 1.25 x input_per_m)
+models:
+  mock-model: {input_per_m: 0, output_per_m: 0}
+  # Free tiers (D23, 9 Nov 2026): no charge within the provider's rate limits. If a provider later bills a
+  # model, replace the 0s with its list price so the budget guard counts it.
+  qwen/qwen3.8-27b:        {input_per_m: 0, output_per_m: 0}   # Groq free tier (generator, D25)
+  gemini-3.8-flash:        {input_per_m: 0, output_per_m: 0}   # Google AI Studio free tier (20 requests/day: too few, D25)
+  openai/gpt-oss-120b:     {input_per_m: 0, output_per_m: 0}   # Groq free tier (SUT)
+  mistral-small-latest:    {input_per_m: 0, output_per_m: 0}   # Mistral free Experiment plan (judge)
+  gemini-embedding-001:    {input_per_m: 0, output_per_m: 0}   # Google AI Studio free tier (embeddings, D27)
+  # text-embedding-3-small: {input_per_m: , output_per_m: 0}
+  # <sut-model-id>:       {input_per_m: , output_per_m: , cached_input_per_m: }
+  # <generator-model-id>: {input_per_m: , output_per_m: , cached_input_per_m: , cache_write_per_m: }
+  # <judge-model-id>:     {input_per_m: , output_per_m: , cached_input_per_m: }
+  # Google judge candidates (D33), free tier
+  gemini-3.6-flash:        {input_per_m: 0, output_per_m: 0}
+  gemini-3.1-flash-lite:   {input_per_m: 0, output_per_m: 0}
+  gemma-4-31b-it:          {input_per_m: 0, output_per_m: 0}
+
+  # OpenRouter (D34-D36), from OpenRouter's public model and endpoint lists on 19 Nov 2026. Provider-qualified keys win over
+  # bare model IDs. The ledger records OpenRouter's own reported cost per call; these prices drive the pre-call budget check.
+  openrouter:openai/gpt-oss-120b:           {input_per_m: 0.15, output_per_m: 0.60}   # SUT, pinned to the Groq host
+  openrouter:qwen/qwen3.8-27b:              {input_per_m: 0.45, output_per_m: 3.20}   # generator; upper bound over hosts that support seed + JSON
+  openrouter:anthropic/claude-haiku-5.5:    {input_per_m: 0.10, output_per_m: 0.50}   # judge; same price on every host
+  openrouter:openai/text-embedding-3-small: {input_per_m: 0.02, output_per_m: 0}      # embeddings (the supervisor's model)
+  openrouter:mistralai/mistral-large-2512:  {input_per_m: 0.50, output_per_m: 1.50}   # second judge, cross-model check only (D72); Mistral zdr host, live list 23 Nov 2026

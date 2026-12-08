@@ -1,0 +1,67 @@
+# ClaimCheck experiment configuration. Every run records the hash of this file (R10).
+# Values here are defaults; environment variables (.env) override the model and budget settings.
+
+models:
+  # provider: openai | anthropic | gemini | groq | mistral | openrouter | ollama | mock. Model IDs come from .env (SUT_MODEL etc.).
+  # provider_routing is sent as OpenRouter's `provider` object (D34): the SUT is pinned to one host (Groq) with no
+  # fallbacks so every system runs on identical serving (R4); require_parameters makes OpenRouter skip hosts that would
+  # silently ignore seed / temperature / JSON mode.
+  sut:       {provider: null, model: null, temperature: 0,    max_output_tokens: 2048, seed: 7005,   # 2048: reasoning models spend output tokens thinking
+              provider_routing: {order: [groq], allow_fallbacks: false, require_parameters: true}}
+  # D43: one host (DeepInfra fp8), reasoning on at medium effort, and room for it (16,000 output tokens; the record
+  # JSON itself is ~600-800). D41's reasoning-off setting produced worse labels (D42).
+  generator: {provider: null, model: null, temperature: null, max_output_tokens: 16000, seed: null,
+              provider_routing: {order: [deepinfra/fp8], allow_fallbacks: false, require_parameters: true},
+              reasoning: {effort: medium}}
+  # judge: Claude Haiku 5.5 via OpenRouter exposes no temperature or seed (D36), so neither is sent
+  judge:     {provider: null, model: null, temperature: null, max_output_tokens: 2048, seed: null,
+              provider_routing: {require_parameters: true}}
+  # D35: the supervisor's text-embedding-3-small, via OpenRouter (supersedes D27's Gemini embeddings).
+  embedding: {provider: openrouter, model: openai/text-embedding-3-small, output_dimensionality: null, batch_size: 50}
+
+# temperature null = provider default. Providers/models that do not accept a parameter
+# (e.g. Anthropic SDK 2.x has no temperature) simply do not receive it; the record says so.
+
+# OpenAI-compatible providers (free tiers / local). Each speaks the chat.completions API at its own address.
+# Parameter names differ per provider, so they are configured here rather than guessed in code.
+openai_compatible:
+  groq:       {base_url: "https://api.groq.com/openai/v1", api_key_env: GROQ_API_KEY,       max_tokens_param: max_completion_tokens, seed_param: seed}
+  mistral:    {base_url: "https://api.mistral.ai/v1",      api_key_env: MISTRAL_API_KEY,    max_tokens_param: max_tokens,            seed_param: random_seed}
+  openrouter: {base_url: "https://openrouter.ai/api/v1",   api_key_env: OPENROUTER_API_KEY, max_tokens_param: max_tokens,            seed_param: seed, supports_routing: true, supports_reasoning: true}
+  ollama:     {base_url: "http://localhost:11434/v1",      api_key_env: null,               max_tokens_param: max_tokens,            seed_param: seed}
+
+structured_output: json_mode   # json_mode now; native JSON-schema output to be verified per provider in Phase 1 (D21)
+
+rag:
+  chunk_size: 500
+  chunk_overlap: 50
+  chunk_unit: characters
+  chunking: clause_aware
+  top_k: 3
+  distance: cosine
+
+memory:
+  # Governed memory (System B, Control 1; brief 10.1). Expiry in days by entity type; types not listed last for the
+  # life of the claim. The benchmark seeds every scenario fresh, so expiry is exercised by unit tests, not the dataset.
+  expiry_days: {claim_status: 30, contact_preference: 365, repairer: 90}
+  naive_read_k: 5              # System A and the naive-memory ablations: top-5 notes by similarity (D8)
+
+budget:
+  max_spend_usd: 25            # overridden by MAX_SPEND_USD in .env
+  ledger_path: results/cost_ledger.csv
+  ask_threshold_fraction: 0.20 # ask Priyank before any run estimated above 20% of the remaining budget (R8)
+
+runtime:
+  cache_path: .cache/llm.sqlite
+  embedding_cache_path: .cache/embeddings.sqlite
+  index_path: data/chroma
+  cache_enabled: true          # main experiment runs switch this off (D15)
+  prompt_caching: true         # provider-side prefix caching of the static prompt part (cost saving only)
+  concurrency: 4
+  retry: {max_attempts: 6, base_delay_s: 4}   # 4+8+16+32+64 s: rides out per-minute free-tier limits; a daily cap stops the run (RateLimited)
+
+split:
+  dev_ids: [CLM_SCN_002, CLM_SCN_004, CLM_SCN_005, CLM_SCN_007, CLM_SCN_008, CLM_SCN_011, CLM_SCN_012,
+            CLM_SCN_013, CLM_SCN_024, CLM_SCN_028, CLM_SCN_029, CLM_SCN_034, CLM_SCN_042, CLM_SCN_046,
+            CLM_SCN_047, CLM_SCN_051, CLM_SCN_054, CLM_SCN_058, CLM_SCN_059, CLM_SCN_066, CLM_SCN_078,
+            CLM_SCN_138]

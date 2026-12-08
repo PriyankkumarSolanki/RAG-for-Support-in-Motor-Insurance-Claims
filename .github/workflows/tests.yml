@@ -1,0 +1,21 @@
+name: offline-tests
+# Final brief G4: the offline test suite (mock model, fake embeddings) and the offline reproduction. No API key is used.
+on:
+  push:
+  pull_request:
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0        # the R16 test compares v1 files with the tag systems-frozen-v1
+      - uses: astral-sh/setup-uv@v3
+        with:
+          version: "0.5.x"
+      - name: Install (pinned by uv.lock)
+        run: uv sync --frozen
+      - name: Offline tests
+        run: uv run pytest -q
+      - name: Offline reproduction of every metric, table and figure
+        run: uv run python -m claimcheck.repro --offline

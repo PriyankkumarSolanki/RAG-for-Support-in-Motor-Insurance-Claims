@@ -1,0 +1,26 @@
+# secrets
+.env
+# caches and environments
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# rebuildable vector index
+data/chroma/
+# local-only archive (not for GitHub)
+_local_archive/
+HANDBOOK.html
+
+# local run logs (may contain account links)
+reports/*.log
+
+# release archive (built from the v1.0 tag; not committed)
+dist/
+
+# files moved out before the GitHub push (local only)
+_removed_before_push/
+Claude outputs/
+reports/**/*.log
+reports/*_run.txt

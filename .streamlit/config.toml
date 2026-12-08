@@ -1,0 +1,35 @@
+# Handler console theme (D74): white institutional look with one blue accent; presentation only.
+# Streamlit reads this file when the console is started from the project folder.
+# The rest of the styling is in src/claimcheck/app/theme.css.
+
+[theme]
+base = "light"
+primaryColor = "#0052FF"              # the single accent: primary buttons, focus rings, selected controls
+backgroundColor = "#FFFFFF"           # canvas
+secondaryBackgroundColor = "#F7F7F7"  # soft surface
+textColor = "#0A0B0D"                 # ink
+linkColor = "#0052FF"
+borderColor = "#DEE1E6"               # hairline
+codeBackgroundColor = "#F7F7F7"
+# Inter (body and headlines) and JetBrains Mono (numbers) are open-source; system fonts are the fallback offline.
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap, -apple-system, system-ui, Helvetica, Arial, sans-serif"
+codeFont = "JetBrains Mono:https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400..600&display=swap, ui-monospace, monospace"
+baseFontWeight = 400
+headingFontWeights = 400
+headingFontSizes = ["4rem", "2.25rem", "1.125rem", "1rem", "0.875rem", "0.75rem"]
+baseRadius = "0.75rem"
+buttonRadius = "full"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "0"
+paddingBottom = "0"
+dataframeBorderColor = "#DEE1E6"
+dataframeHeaderBackgroundColor = "#F7F7F7"
+blueColor = "#0052FF"
+greenColor = "#05B169"
+redColor = "#CF202F"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F7F7"
+headingFontWeights = 400
