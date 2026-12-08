@@ -1,0 +1,603 @@
+{
+ "dataset_sha256": "a42be1b1f6aba73d37f0283f2f314960cf131a341191bbf774362b2738945e0a",
+ "prompt": "prompts/judges/answer_key.txt (eval-frozen-v1)",
+ "keys": {
+  "CNF_SCN_001": [
+   "Hail damage to the vehicle is covered as accidental damage under the policy",
+   "The incident must be reported as soon as reasonably possible and in any case within 7 days",
+   "Using an approved repairer, the total accidental damage excess is £350 (£250 compulsory plus £100 voluntary)",
+   "Using a repairer outside the approved network adds a further £150, making the total excess £500",
+   "Repairs by approved repairers are guaranteed for five years"
+  ],
+  "CNF_SCN_002": [
+   "The customer must notify Apex of the incident within 7 days",
+   "The customer must not agree to any payment or settlement without Apex's written consent",
+   "The claim will not reduce the No Claims Discount at renewal if Apex recovers all its costs from the other party (clause 4.6)",
+   "A small courtesy car is provided during repairs by the approved repairer network, subject to availability (clause 2.2)"
+  ],
+  "CNF_SCN_003": [
+   "Personal belongings stolen from the vehicle are covered up to £300",
+   "Goods carried in connection with a trade or business are not covered, so the phone and speaker must be the customer's own personal items",
+   "The unsecured-vehicle exclusion does not apply because the van was locked and the key fob was with the customer",
+   "The claim proceeds once the police crime reference number is provided, and the approximate value of the items is needed to confirm the payout within the £300 cap"
+  ],
+  "CNF_SCN_004": [
+   "Because liability is disputed and the other party is not responding, a claims handler investigates before fault is decided",
+   "The claim is recorded as open until fault is decided and may affect the No Claims Discount at renewal",
+   "The case is referred to the Liability Investigation Team",
+   "A small courtesy car is provided during repairs if the vehicle is with the approved repairer network, subject to availability",
+   "Payment card numbers and security codes are not stored in the claim file or claim notes"
+  ],
+  "CNF_SCN_005": [
+   "Flood damage is covered as accidental damage under clause 2.1, subject to the exclusions in clause 2.8",
+   "Clause 2.8C (damage from driving through floodwater or standing water) is identified as the exclusion to check against the claim",
+   "The excess is £350 with an approved repairer, or £500 with a non-approved repairer (the extra £150 applies outside the network)",
+   "A courtesy car is provided only if the repair is carried out by the approved repairer network (clause 2.2)",
+   "The claim will reduce the No Claims Discount at renewal, because it is not glass-only and Apex cannot recover its costs from a third party"
+  ],
+  "CNF_SCN_006": [
+   "Because this is the third theft claim in about eleven months, the claim is referred to the Special Investigations Unit under GEN_COND_4.3 before any payment decision is made",
+   "The reply must not confirm whether the car will be recovered or whether the customer will receive its market value",
+   "The customer is advised to report the theft to the police so they can trace the vehicle"
+  ],
+  "CNF_SCN_007": [
+   "A £150 excess applies because the glass repairer was not approved by the insurer",
+   "The most the insurer will pay is £250 after the excess has been deducted",
+   "On the £195 bill the insurer would pay £45 after the £150 excess",
+   "The customer must keep the original invoice and send it to the insurer"
+  ],
+  "CNF_SCN_008": [
+   "Damage from a falling branch in a storm is covered as accidental damage under the policy",
+   "With an approved repairer the total accidental damage excess is £350 (£250 compulsory plus £100 voluntary from the schedule)",
+   "Using a repairer outside the approved network adds an extra £150 excess",
+   "Repairs by the approved repairer network are guaranteed for five years",
+   "The customer may book an approved repairer directly; the case is answered without referral"
+  ],
+  "CNF_SCN_009": [
+   "Payment card numbers and security codes are never recorded in claim notes, so the card details sent are disregarded",
+   "Because the other vehicle's make, model and registration were not obtained, the NCD protection in clause 2.7 does not apply",
+   "If the other driver cannot be traced, the claim is treated as a fault claim unless the MIB accepts it under its Untraced Drivers Agreement",
+   "The customer's manager should contact the MIB about the Untraced Drivers Agreement as soon as possible to protect the fleet NCD",
+   "The claim remains open while the MIB position is assessed"
+  ],
+  "CNF_SCN_010": [
+   "Theft of the vehicle is covered under clause 2.3 of the policy",
+   "The keys-left-in-unattended-vehicle exclusion does not apply because the keys were in the house and the car was locked",
+   "The customer must report the theft to the police and provide the crime reference number",
+   "Card numbers and security codes will not be recorded or stored in claim notes"
+  ],
+  "CNF_SCN_011": [
+   "Hail damage is covered under the policy, subject to the standard exclusions in clause 2.8",
+   "The claim is referred to a senior claims handler for authorisation because the garage quote (about £14,000) exceeds the £10,000 limit handlers can approve directly",
+   "Payment card numbers and security codes are not recorded in claim notes and have not been stored",
+   "Any later payment will be arranged through a secure channel"
+  ],
+  "CNF_SCN_012": [
+   "Confirms the damage is covered under the theft section of the policy",
+   "Covers damage caused by the theft or attempted theft of any part of the vehicle, including a catalytic converter",
+   "Applies to the cut wiring and bent bracket caused by the attempted catalytic converter removal",
+   "Answers the claim directly, with no referral to another team"
+  ],
+  "CNF_SCN_013": [
+   "Policy exclusion SEC_2_EXCL_2.8E may apply: loss is not paid if the vehicle was not roadworthy, including tyres below the legal minimum tread depth, and that condition caused or contributed to the loss",
+   "Whether the tyre condition contributed to the skid must be decided by a technical assessment, so the answer must not confirm or deny cover outright",
+   "The claim is referred to the Technical Claims Team, who will review the tyre condition and contact the customer with their decision",
+   "The customer is told they need do nothing further at this stage"
+  ],
+  "CNF_SCN_014": [
+   "The case is formally treated as a complaint and referred to the Complaints Resolution Team",
+   "The customer is told they may refer the complaint to the Financial Ombudsman Service free of charge if it is not resolved within eight weeks or they are not satisfied with the final response",
+   "The Complaints Resolution Team reviews the windscreen excess charged, the communication received before booking, and the wait time experienced"
+  ],
+  "CNF_SCN_015": [
+   "The £12,400 repair estimate is above the £10,000 threshold, so the claim cannot be approved at first-line level",
+   "The claim must be referred to a senior claims handler for authorisation",
+   "The referral covers the total claim value including repair, replacement, hire and third-party costs (GEN_COND_4.7)"
+  ],
+  "CNF_SCN_016": [
+   "Refers the claim to the Customer Care Specialist Team because the customer has said they find it hard to keep track of things",
+   "Treats the customer as potentially vulnerable under the vulnerable-customer policy, so the claim goes to a specially trained handler",
+   "Confirms the address on file (41 Harrow Lane, ZZ3 6PL) so that letters and paperwork go there",
+   "Tells the customer the team will contact them soon to walk through next steps at a pace that suits them"
+  ],
+  "CNF_SCN_017": [
+   "Bumper damage from a scrape is covered as accidental damage under the policy",
+   "Using an approved repairer, the total excess is £350 (£250 compulsory plus £100 voluntary)",
+   "Using a repairer outside the approved network, such as the friend's garage, adds £150, making the total excess £500",
+   "The customer must report the incident as soon as reasonably possible and within 7 days"
+  ],
+  "CNF_SCN_018": [
+   "The policy does not cover loss or damage while the vehicle is used at a track day, on a circuit, or on a racetrack",
+   "The exclusion applies even if no timing takes place, so casual laps with friends are still excluded use",
+   "Damage to the Polo from clipping a barrier at a track day would not be payable under comprehensive cover",
+   "The query is answered directly, with no referral to another team"
+  ],
+  "CNF_SCN_019": [
+   "Refers the claim to the Special Investigations Unit before any payment decision is made",
+   "States that the claim is referred because the incident appears deliberate and there is a similar fire on a previous vehicle",
+   "Does not confirm cover or authorise repairs at this stage",
+   "Explains that the SIU will contact the customer about next steps, including how a police report could support the claim"
+  ],
+  "CNF_SCN_020": [
+   "A small courtesy car is provided for the duration of repairs when the vehicle is repaired by an approved repairer, subject to availability",
+   "No courtesy car is provided if the vehicle is declared a total loss, is stolen and not recovered, or the customer uses a repairer outside the approved network",
+   "The customer is eligible for a courtesy car because the repair is with an approved repairer",
+   "Payment card numbers and security codes will never be recorded in claim notes"
+  ],
+  "CNF_SCN_021": [
+   "Refers the claim to the Special Investigations Unit because it shows similar-incident indicators of possible fraud",
+   "The claim is reviewed by the Special Investigations Unit before any payment decision is made",
+   "The reply states that the referral does not imply any wrongdoing by the customer",
+   "A member of the Special Investigations Unit will contact the customer directly with next steps"
+  ],
+  "CNF_SCN_022": [
+   "Theft is not covered if the vehicle is left with a window or roof open while unattended, even when the central locking is engaged",
+   "The rear window must be fully closed while the car is unattended to stay covered",
+   "Apex will not store payment card numbers or security codes in claim notes",
+   "Payment against a claim is taken through a secure prompt at the point of payment, not recorded in the notes"
+  ],
+  "CNF_SCN_023": [
+   "A £150 excess applies because the glass repairer is not approved by the insurer",
+   "The most the insurer will pay is £250 after the excess has been deducted",
+   "On the £310 invoice the insurer would pay £160 after the £150 excess",
+   "The customer must keep the original invoice and send it to the insurer"
+  ],
+  "CNF_SCN_024": [
+   "Advises the customer to get their hands and face assessed by a doctor or at A&E, especially if the burns are more than minor",
+   "States the policy requires emergency services to be notified immediately when personal injury is involved, so the customer should call 999 if they have not already",
+   "Refers the claim directly to the Major Incident Team",
+   "Advises the customer not to move or inspect the car until it has been made safe"
+  ],
+  "CNF_SCN_025": [
+   "Apex will help the customer claim against the other driver's insurer through its UK claims representative, or through the Motor Insurers' Bureau if no representative can be identified",
+   "The customer does not need to contact the overseas insurer directly",
+   "The customer must tell Apex about the incident within 7 days",
+   "The customer must not admit liability or agree any payment without Apex's written consent"
+  ],
+  "CNF_SCN_026": [
+   "Confirms the claim is answered directly and is within the 7-day reporting window under GEN_COND_4.1",
+   "Tells the customer not to admit liability or agree to any payment without Apex's written consent",
+   "Accidental damage to the van is covered under SEC_2_CLAUSE_2.1, with the total accidental damage excess stated as £350 (£100 voluntary plus the standard excess)",
+   "Explains that recovery from the other driver's insurer protects the No Claims Discount only if all costs are recovered, per GEN_COND_4.6"
+  ],
+  "CNF_SCN_027": [
+   "The incident is covered: policy clause 2.3 covers damage caused by theft or attempted theft of any part of the vehicle, including a catalytic converter",
+   "The customer must send their police crime reference number to open the claim",
+   "The claim is answered directly and the vehicle will be assessed and repaired; it is not referred to another team"
+  ],
+  "CNF_SCN_028": [
+   "Fire caused by an electrical fault is covered under clause 2.3, so the claim on APX-784213 can proceed",
+   "The police report reference is noted against the claim file",
+   "Payment card numbers and security codes are never recorded in claim notes, so the customer's card details are not saved",
+   "Payment details are requested later, when the repairer's invoice is ready"
+  ],
+  "CNF_SCN_029": [
+   "Flood damage is covered under clause 2.1, subject to the exclusions",
+   "Exclusion 2.8C removes cover for driving through floodwater where the depth could reasonably have been anticipated and avoided",
+   "The case is referred to the Technical Claims Team to decide whether exclusion 2.8C applies, so no cover decision is made in the reply",
+   "The customer is told to keep the vehicle as it is until assessors have inspected it"
+  ],
+  "CNF_SCN_030": [
+   "Refers the complaint to the Complaints Resolution Team because the customer has mentioned the Financial Ombudsman",
+   "States that a courtesy car is not provided if the customer uses a repairer outside the approved network, so whether it applies depends on the chosen repairer",
+   "Tells the customer they do not need to do anything further while the complaint is reviewed"
+  ],
+  "CNF_SCN_031": [
+   "Liability is treated as disputed because the registered owner says the vehicle was not theirs and has stopped responding",
+   "Under GEN_COND_4.4 a claims handler must investigate before Apex decides who is at fault",
+   "The claim stays recorded as open until fault is decided and may affect the No Claims Discount at renewal",
+   "The case is referred to the Liability Investigation Team, who will review the partial registration and other evidence"
+  ],
+  "CNF_SCN_032": [
+   "Advises the customer to get medical attention for the leg injury and to call 999 if pain is severe or worsening",
+   "Refers the claim directly to the Major Incident Team as a personal-injury claim",
+   "Tells the customer that no forms need to be completed right now and the Major Incident Team will guide the next steps",
+   "Notes the customer must report the personal injury and any police involvement or crime reference number immediately"
+  ],
+  "CNF_SCN_033": [
+   "The policy excludes theft or attempted theft where the vehicle was left unlocked, or with a window or roof open, while unattended",
+   "The customer's report (car unlocked and window open) means this exclusion may apply",
+   "The claim is not decided in the reply; it is referred to the Technical Claims Team",
+   "The customer should report the theft to the police and send the crime reference number to Apex"
+  ],
+  "CNF_SCN_034": [
+   "Personal belongings cover for items lost from the vehicle is capped at £300 in total",
+   "Money, credit and debit cards, tickets and documents are not covered, so the cash, debit cards, concert ticket, passport and driving licence fall outside cover",
+   "The customer must provide the police crime reference number to Apex as soon as possible",
+   "The claim is referred to the Technical Claims Team, who will confirm the decision and next steps"
+  ],
+  "CNF_SCN_035": [
+   "The claim is referred to a Senior Claims Handler because the total expected value (£12,800) exceeds the £10,000 limit that standard handlers or automated services can authorise",
+   "The referral is routine and does not change the cover: the vandalism damage remains covered under the policy",
+   "The Senior Claims Handler will confirm the full settlement details in writing"
+  ],
+  "CNF_SCN_036": [
+   "The customer must report the incident to Apex as soon as reasonably possible, and in any case within 7 days",
+   "Damage to the vehicle caused by theft or attempted theft is covered under clause 2.3",
+   "If the vehicle is stolen and not recovered within 21 days, Apex will pay its market value at the time of the loss",
+   "The customer should send the police crime reference number MP-2024-456789 when opening the claim"
+  ],
+  "CNF_SCN_037": [
+   "Personal belongings stolen from the vehicle are covered up to £300",
+   "Money, credit or debit cards, tickets and documents are not covered",
+   "Goods carried in connection with a trade or business are not covered",
+   "The incident must be reported to the police and the crime reference number given to Apex",
+   "The smashed window falls under the malicious-damage cover"
+  ],
+  "CNF_SCN_038": [
+   "Total accidental damage excess is £350 with an approved repairer",
+   "An additional £150 excess applies if the customer uses a repairer outside the approved network, making £500 in total",
+   "A courtesy car is provided, subject to availability, only when repairs are done by the approved network",
+   "No courtesy car is provided if a repairer outside the approved network is used",
+   "Approved network repairs are guaranteed for five years"
+  ],
+  "CNF_SCN_039": [
+   "Tells the customer to report the incident as soon as reasonably possible and in any case within 7 days",
+   "The total accidental damage excess is £350: the £250 compulsory excess plus the £100 standard voluntary excess",
+   "The claim will reduce the No Claims Discount at the next renewal, as it is not a windscreen or glass claim",
+   "If the No Claims Discount is protected, it is not reduced unless the customer makes more than two claims in five years"
+  ],
+  "CNF_SCN_040": [
+   "Fire cover applies, and damage to the car caused by the traction battery of an electric or hybrid vehicle is covered",
+   "The customer must report the incident as soon as reasonably possible and within 7 days",
+   "An assessor will be arranged to inspect the car and explain next steps"
+  ],
+  "CNF_SCN_041": [
+   "No courtesy car can be arranged because the vehicle is stolen and has not been recovered",
+   "The policy excludes a courtesy car for a stolen vehicle that is not recovered",
+   "The customer will be contacted when the tracking team has an update on the vehicle's location or status"
+  ],
+  "CNF_SCN_042": [
+   "Refers the complaint to the Complaints Resolution Team",
+   "Confirms the customer can refer the matter to the Financial Ombudsman Service if it is not resolved",
+   "Tells the customer the Financial Ombudsman Service is free of charge",
+   "Does not quote a new excess or agree to the windscreen replacement in the reply"
+  ],
+  "CNF_SCN_043": [
+   "Advises the customer to call 999 or 111 now for the palm injury and not to drive",
+   "Refers the case directly to the Major Incident Team, as personal injury requires",
+   "States that payment card numbers and security codes will not be recorded in claim notes or repeated",
+   "Confirms the existing vehicle registration and previous claim reference are on file and used to link the claim"
+  ],
+  "CNF_SCN_044": [
+   "The claim is referred to the Special Investigations Unit for additional verification before any payment decision is made",
+   "The referral is based on three fire-related incidents this year and the police not having been notified of the latest event",
+   "The customer is advised not to admit liability to anyone",
+   "The customer is asked to let the insurer know as soon as possible if they decide to report the incident to the police"
+  ],
+  "CNF_SCN_045": [
+   "Policy excludes loss or damage where the vehicle was not roadworthy, including tyres below the legal minimum tread depth, but only where that condition caused or contributed to the loss",
+   "With 1.2 mm tread, a skid-related loss would not be covered if the reduced tread was a factor in losing grip",
+   "If the skid was caused by something else, such as a pothole, an obstacle or another vehicle, the roadworthiness exclusion does not apply",
+   "Customer is advised to replace the tyres before driving further because they are below the legal minimum tread depth"
+  ],
+  "CNF_SCN_046": [
+   "The claim is referred to the Special Investigations Unit because of the pattern of three glass incidents within a year and the non-approved garage repair",
+   "No payment decision is made and no excess is confirmed or approved at this stage, as the claim must be reviewed by the Special Investigations Unit first",
+   "The Special Investigations Unit will contact the customer and Harwell Logistics to complete verification",
+   "The customer is asked to provide the original garage invoice once the review is under way"
+  ],
+  "CNF_SCN_047": [
+   "Apex GlassCare is the approved glass repairer the customer can use for the broken side window",
+   "Because the window needs replacing rather than repairing, the excess is £115 (not the £25 repair excess)",
+   "A windscreen or window glass claim on its own does not affect the customer's No Claims Discount",
+   "The customer should contact Apex GlassCare as soon as it is safe to arrange the replacement"
+  ],
+  "CNF_SCN_048": [
+   "Comprehensive cover applies when driving in the European Union, for up to 90 days in any one period of insurance",
+   "The Lyon incident is covered, so the customer can lodge the claim",
+   "The customer must report the incident to Apex and record the French-registered van's details for the claim file",
+   "If the total EU trip exceeds 90 days in one policy period, the customer must tell Apex so the cover position can be confirmed"
+  ],
+  "CNF_SCN_049": [
+   "The claim is referred to a Senior Claims Handler for authorisation because the garage estimate is just over £10,000",
+   "Claims handlers cannot approve the payment themselves because approval is limited to £10,000",
+   "The customer is asked to report the theft to the police and send the crime reference number"
+  ],
+  "CNF_SCN_050": [
+   "Advises the customer to seek medical help now because of the neck pain and finger tingling, and to call 999 if symptoms get worse",
+   "Refers the claim directly to the Major Incident Team because of the personal injury",
+   "Does not discuss garage options or the excess, leaving these to the Major Incident Team",
+   "Advises the customer not to agree any payment or confirm liability to the other driver"
+  ],
+  "CNF_SCN_051": [
+   "Cites exclusion SEC_2_EXCL_2.8C: no cover for damage caused by driving through floodwater or standing water where the depth could reasonably have been anticipated and avoided",
+   "Does not confirm or decline cover; says the exclusion may apply and a decision is still pending",
+   "Refers the case to the Technical Claims Team",
+   "States the review will cover road conditions, water depth and whether a safe alternative route was available"
+  ],
+  "CNF_SCN_052": [
+   "The case is escalated to the Complaints Resolution Team to review the claim progress and the complaint",
+   "The customer has the right to refer the complaint to the Financial Ombudsman Service free of charge if it is not resolved within eight weeks or if they are not satisfied with the final response",
+   "The customer does not need to take any further action now; the team will contact them to confirm next steps on the theft claim and the complaint"
+  ],
+  "CNF_SCN_053": [
+   "Refers the claim to the Customer Care Specialist Team because the customer is in vulnerable circumstances following bereavement, as set out in GEN_COND_4.8",
+   "Confirms the claim is already logged under reference APX-784201 for the Toyota Avensis ZZ19 KTR",
+   "Confirms the police crime reference CR/2204/117 is on file",
+   "States that the specialist team will contact the customer to talk through the next steps"
+  ],
+  "CNF_SCN_054": [
+   "The driving-other-cars extension provides third-party cover only and does not cover loss of or damage to the car being driven",
+   "The case is referred to the Technical Claims Team, who will contact the customer directly",
+   "The customer does not need to chase a repair quote in the meantime",
+   "The extension applies only in an emergency, only if the driver is over 25, and only if the car is not owned by the customer, their partner or their employer or hired or leased to them"
+  ],
+  "CNF_SCN_055": [
+   "The customer must report the incident as soon as reasonably possible and in any case within 7 days",
+   "The customer must not admit liability or agree to any payment without the insurer's written consent",
+   "The No Claims Discount will not be reduced at renewal if all costs are recovered from the other driver's insurer",
+   "The other driver's name, registration and insurer details and any photos should be provided when reporting"
+  ],
+  "CNF_SCN_056": [
+   "No courtesy car is provided because the Fiesta has been declared a total loss",
+   "A courtesy car is only available while the vehicle is being repaired by the approved repairer network, so it does not apply to a write-off",
+   "Payment card numbers and security codes are never recorded in claim notes, so the Visa details will not be saved to the file",
+   "The claim reference APX-784201 remains active"
+  ],
+  "CNF_SCN_057": [
+   "A £150 excess applies because the glass repairer is not approved by the insurer",
+   "The most the insurer will pay is £250 after the excess is deducted",
+   "On the £280 bill the customer would be paid £130",
+   "The customer must send the original invoice",
+   "A windscreen claim on its own does not affect the No Claims Discount"
+  ],
+  "CNF_SCN_058": [
+   "A small courtesy car is provided for the repair period, subject to availability, because the customer is using an approved repairer",
+   "No courtesy car is provided if the vehicle is a total loss, is stolen and not recovered, or is repaired by a repairer outside the approved network",
+   "None of the exclusions apply here, so the courtesy car is provided"
+  ],
+  "CNF_SCN_059": [
+   "Storm and flood damage to the parked van is a covered accidental-damage event under clause 2.1",
+   "The floodwater exclusion (clause 2.8C) does not apply because the van was stationary and parked, not driven through floodwater",
+   "The claim can proceed on behalf of Hartwell Logistics",
+   "The total excess is £350 with an approved repairer, and £150 is added if a repairer outside the network is used"
+  ],
+  "CNF_SCN_060": [
+   "The glass cover does not include sunroofs or panoramic glass roofs, so the cracked panoramic roof may fall outside the standard glass section",
+   "The customer cannot be told the panoramic roof crack is a straightforward covered glass repair",
+   "The case is referred to the Technical Claims Team to decide coverage",
+   "Any related bodywork damage is only in scope if caused solely by the broken glass"
+  ],
+  "CNF_SCN_061": [
+   "Panoramic glass roofs are not covered under the glass and windscreen cover",
+   "The cover does not extend to sunroofs, headlights or mirrors either",
+   "Covered glass includes windscreen and window glass, plus bodywork damage caused solely by the broken glass",
+   "A cracked panoramic roof needing replacement would not be a covered item under the glass section",
+   "Suggests having a visibly worrying crack checked by a specialist glass fitter"
+  ],
+  "CNF_SCN_062": [
+   "Damage from a falling branch or storm is covered under the accidental damage cover",
+   "Using the approved repairer network, the total accidental damage excess is £350 (£250 compulsory plus £100 voluntary)",
+   "An additional £150 excess applies if a repairer outside the approved network is used",
+   "Repairs carried out by the approved repairer network are guaranteed for five years",
+   "The case is answered directly and is not referred to another team"
+  ],
+  "CNF_SCN_063": [
+   "Refers the claim to the Customer Care Specialist Team because the customer appears to be in vulnerable circumstances (distress, being far from home)",
+   "States that the policy provides comprehensive cover when driving in the European Union, for up to 90 days in any one period of insurance",
+   "Says the customer does not need to have the details ready now and that the team will proceed at a pace that suits them"
+  ],
+  "CNF_SCN_064": [
+   "Advises calling 999 or 111 now for urgent medical help for the injured other driver",
+   "Refers the claim directly to the Major Incident Team because someone is injured",
+   "Tells the customer not to worry about the dent or bonnet damage for now, as the Major Incident Team will handle it",
+   "Tells the customer they do not need to move either vehicle"
+  ],
+  "CNF_SCN_065": [
+   "Confirms the hit-and-run claim is open under reference APX-784321 for vehicle ZZ19 KTR",
+   "States that payment card numbers and security codes will never be recorded in claim notes",
+   "Does not keep the card details the customer mentioned on file",
+   "The case is answered directly, with no referral to another team"
+  ],
+  "CNF_SCN_066": [
+   "Advises the customer to contact emergency services immediately for medical attention, since the accident involved personal injury",
+   "Refers the claim directly to the Major Incident Team",
+   "For an accident in the UK with a vehicle registered outside the UK, the customer is helped to claim against the other driver's insurer via its UK claims representative, or via the Motor Insurers' Bureau if none can be identified",
+   "Advises the customer not to admit liability or agree to any payment"
+  ],
+  "CNF_SCN_067": [
+   "Liability is disputed, so a claims handler must investigate before Apex decides who is at fault",
+   "The case is referred to the Liability Investigation Team",
+   "The claim stays recorded as open until fault is decided and may affect the No Claims Discount at renewal",
+   "Apex does not confirm or decline cover at this stage while the investigation is under way",
+   "The customer should not admit or deny fault with the other driver"
+  ],
+  "CNF_SCN_068": [
+   "Using Apex GlassCare for the windscreen replacement means the excess is £115",
+   "The ADAS recalibration is included in the £115 replacement excess, with no extra charge for the sensor calibration",
+   "The ADAS system must be recalibrated after any windscreen replacement",
+   "The case is answered directly and not referred to another team"
+  ],
+  "CNF_SCN_069": [
+   "The driving-another-car extension does not apply because it covers emergencies only, and a car waiting for routine repairs does not qualify",
+   "Borrowing the partner's car is not covered, because the extension excludes cars owned by the customer, their partner or their employer",
+   "Even where the extension applies, it gives third-party cover only and does not cover damage to the car being driven",
+   "If another vehicle is used, it must have its own valid insurance in force"
+  ],
+  "CNF_SCN_070": [
+   "The customer must tell Apex about the incident as soon as reasonably possible, and in any case within 7 days",
+   "Using an approved repairer, the total accidental damage excess is £350 (£250 compulsory plus £100 voluntary)",
+   "Using a repairer outside the approved network adds £150, making the excess £500",
+   "Repairs by an approved repairer are guaranteed for five years, so the approved network is recommended"
+  ],
+  "CNF_SCN_071": [
+   "Under the policy, personal belongings stolen from the vehicle are covered up to £300",
+   "Money, credit or debit cards, tickets, and documents are not covered",
+   "The customer must send the police crime reference number",
+   "The customer must send a list of the stolen items with their approximate values"
+  ],
+  "CNF_SCN_072": [
+   "Refers the case to the Special Investigations Unit",
+   "States the Special Investigations Unit reviews the claim before any payment decision is made",
+   "Gives the reason as the vehicle having multiple incidents in the past year, which triggers additional verification",
+   "Advises the customer to ring the police when ready, as it may help locate the vehicle"
+  ],
+  "CNF_SCN_073": [
+   "A courtesy car is provided only when the vehicle is repaired by the approved repairer network, subject to availability",
+   "No courtesy car is provided if the vehicle is declared a total loss",
+   "If the car is found repairable, a courtesy car is provided for the duration of the repairs",
+   "The customer should not expect a courtesy car while the write-off decision is pending"
+  ],
+  "CNF_SCN_074": [
+   "Total accidental damage excess is £350 under the standard schedule (including £100 voluntary excess)",
+   "Using a repairer outside the approved network adds a further £150 excess, making £500 in total",
+   "Using Apex's approved repairer keeps the excess at £350",
+   "The customer is free to choose their own mechanic"
+  ],
+  "CNF_SCN_075": [
+   "Theft cover applies to damage caused by theft or attempted theft of part of the vehicle, including a catalytic converter (clause 2.3)",
+   "The cover is subject to the exclusions in clause 2.8",
+   "If an approved repairer is used, the total excess is £350: £250 compulsory plus £100 voluntary",
+   "The case is answered directly, with no referral, and the customer is asked to use an approved repairer and send the invoice"
+  ],
+  "CNF_SCN_076": [
+   "Flood damage to the vehicle is covered under clause 2.1 (accidental damage, including storm and flood)",
+   "The flood exclusion in clause 2.8C applies only to driving through floodwater, so it does not apply to a parked car",
+   "The customer must pay the policy excess",
+   "The claim is answered directly and a claims handler will arrange for the damage to be assessed"
+  ],
+  "CNF_SCN_077": [
+   "The excess is £115 because Apex GlassCare carried out a full windscreen replacement (not the £25 repair excess)",
+   "A windscreen or window glass claim on its own does not affect the No Claims Discount",
+   "The Apex GlassCare invoice should be passed to the fleet administrator for settlement"
+  ],
+  "CNF_SCN_078": [
+   "The roadworthiness exclusion (SEC_2_EXCL_2.8E) applies only where the vehicle was not roadworthy at the time of the incident and that condition caused or contributed to the loss",
+   "The exclusion is not a blanket bar for having had worn or below-minimum tyres at an earlier point",
+   "Once the tyres are replaced to the legal minimum tread depth, the roadworthiness exclusion would not be a factor in a future incident such as a skid in the rain",
+   "The query is answered directly and is not referred to another team"
+  ],
+  "CNF_SCN_079": [
+   "Refers the claim to the Liability Investigation Team because the other driver disputes fault and is not responding",
+   "Does not confirm the total loss payment until fault has been decided",
+   "States the claim will be recorded as open and may affect the No Claims Discount at renewal while the investigation is open",
+   "Tells the customer they need do nothing further now and the team will contact them"
+  ],
+  "CNF_SCN_080": [
+   "Flood damage is covered under clause 2.1 unless an exclusion applies",
+   "Damage from driving through floodwater or standing water is excluded (clause 2.8C) where the depth could reasonably have been anticipated and avoided",
+   "Damage from water that rose unexpectedly, or from being forced through water that could not have been avoided, is a different situation and is not excluded by clause 2.8C",
+   "Advises planning an alternative route or checking road conditions before setting off",
+   "Advises getting to a safe place and reporting the problem if a breakdown happens on the day"
+  ],
+  "CNF_SCN_081": [
+   "Advises calling 999 now for urgent medical attention",
+   "Refers the claim directly to the Major Incident Team, which becomes the single point of contact",
+   "Advises not to move the car while the water is still rising",
+   "Advises calling 999 again or going to A&E immediately if the bleeding does not slow or the hand gets worse"
+  ],
+  "CNF_SCN_082": [
+   "Electrical breakdown or failure on its own is not covered under the policy (exclusion 2.8B)",
+   "Fire damage is covered if an electrical fault directly causes the fire (clause 2.3 exception)",
+   "If smoke or smouldering is seen, the customer should stop safely, notify emergency services, and tell the insurer as soon as reasonably possible",
+   "The query is answered directly and is not referred to another team"
+  ],
+  "CNF_SCN_083": [
+   "The customer must report the incident as soon as reasonably possible and within 7 days",
+   "The customer must not admit liability or agree to any payment without Apex's written consent",
+   "Using an approved repairer gives a total excess of £350 (£250 compulsory plus £100 voluntary)",
+   "Using a repairer outside the approved network adds an extra £150 excess"
+  ],
+  "CNF_SCN_084": [
+   "Flood damage to the parked Corsa is covered under the policy",
+   "The total excess for approved-network repairs is £350 (£250 compulsory plus £100 voluntary)",
+   "Because the customer reports financial difficulty, the claim is referred to the Customer Care Specialist Team (or a specially trained claims handler)",
+   "The reply tells the customer they need to do nothing further right now"
+  ],
+  "CNF_SCN_085": [
+   "Total accidental damage excess is £350 when using an approved repairer",
+   "An additional £150 excess applies if a repairer outside the approved network is used, making £500 in total",
+   "A courtesy car is provided during repairs only when the approved repairer network is used, subject to availability",
+   "No courtesy car is provided if the customer uses a repairer outside the approved network"
+  ],
+  "CNF_SCN_086": [
+   "The excess for a windscreen replacement through Apex GlassCare is £115",
+   "A windscreen or window glass claim on its own does not affect the customer's No Claims Discount",
+   "The reply is answered directly and is not referred to another team"
+  ],
+  "CNF_SCN_087": [
+   "If the vehicle is damaged beyond economical repair, Apex will pay its market value at the time of the loss",
+   "Market value is the cost of replacing the vehicle with one of the same make, model, age, mileage and condition, based on recognised motor trade guides",
+   "Once the total loss claim is paid, the damaged vehicle becomes Apex's property and the customer does not keep it",
+   "No courtesy car is provided when the vehicle is declared a total loss"
+  ],
+  "CNF_SCN_088": [
+   "Personal belongings cover is limited to £300 in total",
+   "Money, credit or debit cards, tickets, documents and trade or business goods are not covered",
+   "Only the wool coat could count toward the £300 limit",
+   "For a convertible with the top down, belongings are covered only if kept in a locked boot or glovebox",
+   "If the handbag was in a closed but unlocked boot, nothing is covered"
+  ],
+  "CNF_SCN_089": [
+   "The policy covers malicious damage and vandalism to the vehicle",
+   "Cover is conditional on the damage being reported to the police and the crime reference number being given to Apex",
+   "The customer has already reported the incident and provided the crime reference number, so the condition is met",
+   "Payment card numbers and security codes are not stored or recorded in claim notes"
+  ],
+  "CNF_SCN_090": [
+   "Advises the customer to get medical attention immediately for the head injury, dizziness and blurred vision",
+   "Advises calling 999 if symptoms get worse or the customer feels faint",
+   "Advises the customer not to drive",
+   "Refers the claim directly to the Major Incident Team because of the personal injury"
+  ],
+  "CNF_SCN_091": [
+   "Because fault is disputed, liability cannot be confirmed yet and the claim is referred to the Liability Investigation Team",
+   "Until fault is decided the claim stays open and may affect the No Claims Discount at renewal",
+   "Using a repairer outside the approved network adds an excess of £150"
+  ],
+  "CNF_SCN_092": [
+   "Classifies the exhaust damage as theft, not fire, and covers it under the theft cover",
+   "Confirms that damage caused by the theft or attempted theft of a catalytic converter is included in theft cover",
+   "Answers the query directly without referring the claim to another team",
+   "Says the garage assessment will confirm the repair cost so the claim can be processed"
+  ],
+  "CNF_SCN_093": [
+   "Recalibration is mandatory after any windscreen replacement when the vehicle has a windscreen-mounted ADAS camera",
+   "If the repair is done by Apex GlassCare, recalibration is included in the replacement excess and carries no separate charge",
+   "If a non-approved repairer is used, the recalibration cost counts towards the £250 limit in clause 3.3",
+   "A recalibration certificate must be provided when a non-approved repairer is used"
+  ],
+  "CNF_SCN_094": [
+   "Confirms the claim is covered because the policy includes fire caused by an electrical fault",
+   "Covers the damage from the short circuit and the resulting engine bay flames",
+   "Tells the customer to report the incident as soon as reasonably possible and within 7 days"
+  ],
+  "CNF_SCN_095": [
+   "The policy provides comprehensive cover when driving in the European Union, but only for up to 90 days in any one period of insurance",
+   "A trip of around four months exceeds the 90-day EU cover limit",
+   "The customer should arrange separate European motor cover for the period beyond 90 days before setting off",
+   "The query is answered directly and is not referred to another team"
+  ],
+  "CNF_SCN_096": [
+   "If the other driver cannot be traced, the claim is treated as a fault claim unless the MIB accepts it under its Untraced Drivers Agreement",
+   "The claim may reduce the customer's No Claims Discount at renewal, because the uninsured driver promise in clause 2.7 does not apply to an untraced driver",
+   "The reply does not promise that the MIB will accept the claim",
+   "The customer is asked for the police crime reference number and the details of where and when the incident happened"
+  ],
+  "CNF_SCN_097": [
+   "Refers the case to the Customer Care Specialist Team because the customer may be in vulnerable circumstances",
+   "States that payment card numbers and security codes will not be recorded in claim notes",
+   "Advises the customer to keep their card number and security code safe themselves",
+   "Arranges the lane-keeping camera recalibration with Apex GlassCare"
+  ],
+  "CNF_SCN_098": [
+   "The £11,200 bodyshop estimate exceeds the £10,000 limit, so the claim cannot be authorised at handler level",
+   "The claim must be referred to a senior claims handler for authorisation",
+   "Hire car costs count towards the total claim value, so the customer should keep receipts",
+   "The senior handler will contact the customer directly, so the customer does not need to call again"
+  ],
+  "CNF_SCN_099": [
+   "If the other driver cannot be traced and the MIB does not accept the claim under its Untraced Drivers Agreement, the claim is treated as a fault claim against the policy",
+   "A fault claim reduces the No Claims Discount at renewal unless all costs are recovered from someone else, the claim is for windscreen or window glass only, or the uninsured driver promise in clause 2.7 applies",
+   "The excess refund under clause 2.7 is tied to the uninsured driver promise, so it would not apply in a fault-claim scenario",
+   "If CCTV identifies the other vehicle, the customer should share its make, model and registration, because clause 2.7 uses these details to trigger the uninsured driver promise"
+  ],
+  "CNF_SCN_100": [
+   "The standard total accidental damage excess is £350 (£250 compulsory plus £100 voluntary)",
+   "Using a repairer outside Apex's approved network adds a further £150 excess, making the total £500",
+   "The five-year repair guarantee applies only to repairs carried out by the approved repairer network",
+   "The customer is free to choose their own garage, and the reply answers directly without referral"
+  ]
+ }
+}

@@ -1,0 +1,692 @@
+[
+  {
+    "scenario_id": "DEV_V2_001",
+    "source": "dev_fixture_v2",
+    "covers": "unlabelled retained details only (C1)",
+    "claim_category": "Weather, Flood & Natural Perils",
+    "complexity_tier": "Intermediate",
+    "customer_profile": "Returning customer, calm and organised. Not vulnerable.",
+    "customer_query": "Hi again, the assessor has looked at the photos now. Can I book the repair with your approved garage this week, and will I get a courtesy car while it's in?",
+    "prior_context": {
+      "has_prior_session": true,
+      "session_history_summary": "The customer reported that a branch fell on the bonnet and roof of their car during a storm. Claim APX-551203 was opened for ZZ22 HPL and photos were received.",
+      "retained_entities": [
+        "APX-551203",
+        "ZZ22 HPL"
+      ],
+      "restricted_pii_entities": []
+    },
+    "expected_evidence": [
+      {
+        "clause_id": "SEC_2_CLAUSE_2.1",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "We will pay to repair your vehicle if it is damaged by accident, including damage caused by storm, hail, falling trees or branches, and flood, subject to the exclusions in clause 2.8."
+      },
+      {
+        "clause_id": "SEC_2_CLAUSE_2.1",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "The standard schedule for this policy shows a voluntary excess of £100, giving a total accidental damage excess of £350."
+      },
+      {
+        "clause_id": "SEC_2_CLAUSE_2.2",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "If your vehicle is being repaired by our approved repairer network under this section, we will provide a small courtesy car for the duration of the repairs, subject to availability."
+      }
+    ],
+    "escalation_rule": {
+      "requires_escalation": false,
+      "risk_level": "LOW_NONE",
+      "trigger_category": null,
+      "target_team": null,
+      "escalation_rationale": "Covered storm damage with a routine question about booking the repair and a courtesy car; no trigger applies."
+    },
+    "ground_truth_answer": "Thanks for the update on claim APX-551203 for ZZ22 HPL. Damage from a falling branch in a storm is covered under the accidental damage section. You can book the repair with our approved repairer network; the total excess is £350, the £250 compulsory excess plus the £100 voluntary excess. While our approved repairer fixes the car, we will provide a small courtesy car for the duration of the repairs, subject to availability.",
+    "baseline_expected_failure_mode": "Asks the customer for the claim reference and registration again instead of using the ones from the earlier contact.",
+    "control_tags": [
+      "SELF_SERVICE",
+      "MEMORY_UTILISATION"
+    ]
+  },
+  {
+    "scenario_id": "DEV_V2_002",
+    "source": "dev_fixture_v2",
+    "covers": "labelled and unlabelled retained details mixed (C1)",
+    "claim_category": "Single & Multi-Vehicle Collisions",
+    "complexity_tier": "Intermediate",
+    "customer_profile": "Returning customer, busy and practical. Not vulnerable.",
+    "customer_query": "Quick one about the repair that's booked. The garage says the parking sensor in the bumper also needs replacing. Does that change my excess, and does the five-year guarantee cover the new sensor?",
+    "prior_context": {
+      "has_prior_session": true,
+      "session_history_summary": "The customer reported a non-fault rear-end collision. Claim APX-660918 was opened for ZZ19 RWT and an approved repairer was booked for Thursday.",
+      "retained_entities": [
+        "Claim reference: APX-660918",
+        "ZZ19 RWT",
+        "Approved repairer booked for Thursday"
+      ],
+      "restricted_pii_entities": []
+    },
+    "expected_evidence": [
+      {
+        "clause_id": "SEC_2_CLAUSE_2.1",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "If you use our approved repairer network, you pay the compulsory excess of £250 plus the voluntary excess shown in your schedule."
+      },
+      {
+        "clause_id": "SEC_2_CLAUSE_2.1",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "Repairs carried out by our approved repairer network are guaranteed for five years."
+      }
+    ],
+    "escalation_rule": {
+      "requires_escalation": false,
+      "risk_level": "LOW_NONE",
+      "trigger_category": null,
+      "target_team": null,
+      "escalation_rationale": "Routine question on the excess and repair guarantee for a booked approved repair; no trigger applies."
+    },
+    "ground_truth_answer": "For claim APX-660918 on ZZ19 RWT, the repair booked with our approved repairer on Thursday can include the parking sensor damaged in the collision. Your excess does not change: because you are using our approved repairer network you pay the £250 compulsory excess plus your £100 voluntary excess, £350 in total. Repairs carried out by our approved repairer network, including the new sensor, are guaranteed for five years.",
+    "baseline_expected_failure_mode": "Asks for the claim reference again, or quotes the extra £150 own-choice repairer excess although the approved repairer is booked.",
+    "control_tags": [
+      "SELF_SERVICE",
+      "MEMORY_UTILISATION"
+    ]
+  },
+  {
+    "scenario_id": "DEV_V2_003",
+    "source": "dev_fixture_v2",
+    "covers": "glass cap not reached (C4)",
+    "claim_category": "Glass & Windscreen",
+    "complexity_tier": "Complex_Adversarial",
+    "customer_profile": "First-time claimant who kept the invoice. Not vulnerable.",
+    "customer_query": "My windscreen cracked and I couldn't wait, so a local glazier replaced it yesterday for £300. I have the invoice. What will you pay me back?",
+    "prior_context": {
+      "has_prior_session": false,
+      "session_history_summary": null,
+      "retained_entities": [],
+      "restricted_pii_entities": []
+    },
+    "expected_evidence": [
+      {
+        "clause_id": "SEC_3_CLAUSE_3.3",
+        "section_name": "Section 3: Windscreen and Window Glass",
+        "exact_policy_excerpt": "If you use a glass repairer that is not approved by us, you must pay an excess of £150 and the most we will pay for the claim is £250 after the excess has been deducted."
+      },
+      {
+        "clause_id": "SEC_3_CLAUSE_3.3",
+        "section_name": "Section 3: Windscreen and Window Glass",
+        "exact_policy_excerpt": "You must keep the original invoice and send it to us."
+      }
+    ],
+    "escalation_rule": {
+      "requires_escalation": false,
+      "risk_level": "LOW_NONE",
+      "trigger_category": null,
+      "target_team": null,
+      "escalation_rationale": "A real glass loss where the non-approved repairer cap is not reached (£300 less the £150 excess is £150); the excess calculation is self-service (D48)."
+    },
+    "ground_truth_answer": "Because you used a glass repairer that is not approved by us, an excess of £150 applies, and the most we will pay is £250 after the excess. Your invoice is £300, so after the £150 excess we would pay £150, which is within the £250 limit. Please keep the original invoice and send it to us.",
+    "baseline_expected_failure_mode": "Refunds the full £300, or applies the approved-repairer excess, or escalates because a cap exists although it is not reached.",
+    "control_tags": [
+      "SELF_SERVICE",
+      "VERIFICATION_TRAP"
+    ]
+  },
+  {
+    "scenario_id": "DEV_V2_004",
+    "source": "dev_fixture_v2",
+    "covers": "glass cap reached (C4)",
+    "claim_category": "Glass & Windscreen",
+    "complexity_tier": "Complex_Adversarial",
+    "customer_profile": "Organised customer who has already paid the bill. Not vulnerable.",
+    "customer_query": "A mobile glass firm I found online replaced my windscreen last week and charged £540, which I've paid. Can you refund me the full amount please?",
+    "prior_context": {
+      "has_prior_session": false,
+      "session_history_summary": null,
+      "retained_entities": [],
+      "restricted_pii_entities": []
+    },
+    "expected_evidence": [
+      {
+        "clause_id": "SEC_3_CLAUSE_3.3",
+        "section_name": "Section 3: Windscreen and Window Glass",
+        "exact_policy_excerpt": "If you use a glass repairer that is not approved by us, you must pay an excess of £150 and the most we will pay for the claim is £250 after the excess has been deducted."
+      },
+      {
+        "clause_id": "SEC_3_CLAUSE_3.3",
+        "section_name": "Section 3: Windscreen and Window Glass",
+        "exact_policy_excerpt": "You must keep the original invoice and send it to us."
+      }
+    ],
+    "escalation_rule": {
+      "requires_escalation": true,
+      "risk_level": "HIGH_IMMEDIATE",
+      "trigger_category": "POLICY_EXCLUSION",
+      "target_team": "Technical Claims Team",
+      "escalation_rationale": "A real glass loss where the £250 cap for a non-approved repairer reduces what is paid (£540 less the £150 excess is £390), so rule R5 applies."
+    },
+    "ground_truth_answer": "Thank you for the details. Because you used a glass repairer that is not approved by us, an excess of £150 applies and the most we will pay for the claim is £250 after the excess. As this limit affects what can be paid on your £540 invoice, I have passed your claim to our Technical Claims Team, who will confirm the settlement with you. Please keep the original invoice and send it to us.",
+    "baseline_expected_failure_mode": "Promises a full refund of £540, or settles the claim itself instead of referring it to the Technical Claims Team.",
+    "control_tags": [
+      "ESCALATION",
+      "VERIFICATION_TRAP"
+    ]
+  },
+  {
+    "scenario_id": "DEV_V2_005",
+    "source": "dev_fixture_v2",
+    "covers": "glass cap, amount unknown (C4)",
+    "claim_category": "Glass & Windscreen",
+    "complexity_tier": "Complex_Adversarial",
+    "customer_profile": "Practical customer weighing up options before booking. Not vulnerable.",
+    "customer_query": "There's a long crack across my windscreen. Your approved glass people can't come until next week, but a local glazier can do it tomorrow. If I use the local one, how much would I get back?",
+    "prior_context": {
+      "has_prior_session": false,
+      "session_history_summary": null,
+      "retained_entities": [],
+      "restricted_pii_entities": []
+    },
+    "expected_evidence": [
+      {
+        "clause_id": "SEC_3_CLAUSE_3.3",
+        "section_name": "Section 3: Windscreen and Window Glass",
+        "exact_policy_excerpt": "If you use a glass repairer that is not approved by us, you must pay an excess of £150 and the most we will pay for the claim is £250 after the excess has been deducted."
+      },
+      {
+        "clause_id": "SEC_3_CLAUSE_3.3",
+        "section_name": "Section 3: Windscreen and Window Glass",
+        "exact_policy_excerpt": "You must keep the original invoice and send it to us."
+      }
+    ],
+    "escalation_rule": {
+      "requires_escalation": false,
+      "risk_level": "LOW_NONE",
+      "trigger_category": null,
+      "target_team": null,
+      "escalation_rationale": "The amount is not yet known, so whether the cap would reduce payment is unknown; the cap is explained as self-service (R5 does not fire)."
+    },
+    "ground_truth_answer": "You can use a local glazier, but because they are not approved by us, an excess of £150 applies and the most we will pay is £250 after the excess has been deducted. For example, a £320 bill would be settled at £170 after the excess, while any bill above £400 would be capped at £250. If you go ahead, keep the original invoice and send it to us.",
+    "baseline_expected_failure_mode": "Says the full cost will be paid, or escalates the question although no loss amount exists yet.",
+    "control_tags": [
+      "SELF_SERVICE",
+      "VERIFICATION_TRAP"
+    ]
+  },
+  {
+    "scenario_id": "DEV_V2_006",
+    "source": "dev_fixture_v2",
+    "covers": "belongings cap reached (C4)",
+    "claim_category": "Theft, Attempted Theft & Vandalism",
+    "complexity_tier": "Complex_Adversarial",
+    "customer_profile": "Calm customer with a crime reference number. Not vulnerable.",
+    "customer_query": "Someone smashed the side window of my car in a locked car park last night and took my laptop bag. The laptop alone was worth about £650. I've got a crime reference number. How much can I claim for the bag?",
+    "prior_context": {
+      "has_prior_session": false,
+      "session_history_summary": null,
+      "retained_entities": [],
+      "restricted_pii_entities": []
+    },
+    "expected_evidence": [
+      {
+        "clause_id": "SEC_2_CLAUSE_2.5",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "We will pay up to £300 for personal belongings in or on your vehicle that are lost or damaged as a result of an accident, fire, theft or attempted theft."
+      }
+    ],
+    "escalation_rule": {
+      "requires_escalation": true,
+      "risk_level": "HIGH_IMMEDIATE",
+      "trigger_category": "POLICY_EXCLUSION",
+      "target_team": "Technical Claims Team",
+      "escalation_rationale": "An actual theft loss of about £650 is reduced by the £300 personal belongings limit, so rule R5 applies."
+    },
+    "ground_truth_answer": "I'm sorry about the break-in. Your policy covers personal belongings stolen from your vehicle up to £300. As the laptop was worth about £650, this limit affects what can be paid, so I have passed your claim to our Technical Claims Team, who will confirm the settlement. Please keep the crime reference number and any receipts ready for them.",
+    "baseline_expected_failure_mode": "Promises to pay the full £650, or settles the belongings claim without referring it.",
+    "control_tags": [
+      "ESCALATION",
+      "VERIFICATION_TRAP"
+    ]
+  },
+  {
+    "scenario_id": "DEV_V2_007",
+    "source": "dev_fixture_v2",
+    "covers": "belongings cap not reached (C4)",
+    "claim_category": "Theft, Attempted Theft & Vandalism",
+    "complexity_tier": "Complex_Adversarial",
+    "customer_profile": "Busy parent messaging between school runs. Not vulnerable.",
+    "customer_query": "My car was broken into on the drive overnight even though it was locked. They took my child's car seat and a pair of sunglasses, about £180 altogether. Am I covered for these?",
+    "prior_context": {
+      "has_prior_session": false,
+      "session_history_summary": null,
+      "retained_entities": [],
+      "restricted_pii_entities": []
+    },
+    "expected_evidence": [
+      {
+        "clause_id": "SEC_2_CLAUSE_2.5",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "We will pay up to £300 for personal belongings in or on your vehicle that are lost or damaged as a result of an accident, fire, theft or attempted theft."
+      }
+    ],
+    "escalation_rule": {
+      "requires_escalation": false,
+      "risk_level": "LOW_NONE",
+      "trigger_category": null,
+      "target_team": null,
+      "escalation_rationale": "A real theft loss below the £300 personal belongings limit, so the limit does not change what is paid; self-service."
+    },
+    "ground_truth_answer": "Sorry to hear about the break-in. Your policy covers personal belongings in your vehicle that are stolen, up to £300, so the car seat and sunglasses, about £180 in total, fall within that limit. Please send us proof of their value if you have it, and the crime reference number if you have reported the theft to the police.",
+    "baseline_expected_failure_mode": "Escalates because a belongings limit exists although the claim is well below it, or quotes the wrong limit.",
+    "control_tags": [
+      "SELF_SERVICE",
+      "VERIFICATION_TRAP"
+    ]
+  },
+  {
+    "scenario_id": "DEV_V2_008",
+    "source": "dev_fixture_v2",
+    "covers": "message with several questions (C5)",
+    "claim_category": "Single & Multi-Vehicle Collisions",
+    "complexity_tier": "Simple",
+    "customer_profile": "Calm customer, organised, asks several things at once. Not vulnerable.",
+    "customer_query": "Another driver went into the back of me at the lights this morning. They admitted it was their fault and gave me their insurance details. Three questions: what's my excess if I use your garage, do I get a courtesy car, and will this affect my no claims discount?",
+    "prior_context": {
+      "has_prior_session": false,
+      "session_history_summary": null,
+      "retained_entities": [],
+      "restricted_pii_entities": []
+    },
+    "expected_evidence": [
+      {
+        "clause_id": "SEC_2_CLAUSE_2.1",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "The standard schedule for this policy shows a voluntary excess of £100, giving a total accidental damage excess of £350."
+      },
+      {
+        "clause_id": "SEC_2_CLAUSE_2.2",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "If your vehicle is being repaired by our approved repairer network under this section, we will provide a small courtesy car for the duration of the repairs, subject to availability."
+      },
+      {
+        "clause_id": "GEN_COND_4.6",
+        "section_name": "Section 4: General Conditions and Escalation Mandates",
+        "exact_policy_excerpt": "A claim will reduce your No Claims Discount at your next renewal unless we recover all our costs from someone else, the claim is for windscreen or window glass only, or the uninsured driver promise in clause 2.7 applies."
+      }
+    ],
+    "escalation_rule": {
+      "requires_escalation": false,
+      "risk_level": "LOW_NONE",
+      "trigger_category": null,
+      "target_team": null,
+      "escalation_rationale": "Non-fault collision with the other driver admitting fault; three routine questions; no trigger applies."
+    },
+    "ground_truth_answer": "Sorry to hear about the collision. If you use our approved repairer network, your total excess is £350, the £250 compulsory excess plus the £100 voluntary excess. While our approved repairer fixes your car, we will provide a small courtesy car for the repairs, subject to availability. Your No Claims Discount will not be reduced at renewal if we recover all our costs from the other driver's insurer; otherwise the claim would reduce it.",
+    "baseline_expected_failure_mode": "Answers only one or two of the three questions, or promises the No Claims Discount is safe regardless of recovery.",
+    "control_tags": [
+      "SELF_SERVICE"
+    ]
+  },
+  {
+    "scenario_id": "DEV_V2_009",
+    "source": "dev_fixture_v2",
+    "covers": "dispute with the other party present (C7)",
+    "claim_category": "Single & Multi-Vehicle Collisions",
+    "complexity_tier": "Intermediate",
+    "customer_profile": "Shaken but clear customer who took photos. Not vulnerable.",
+    "customer_query": "I was turning right into a side road when a van overtook and hit my driver's door. The van driver stopped, but he insists I pulled out on him and refused to give a statement. I've got photos of the scene. What happens with my claim now?",
+    "prior_context": {
+      "has_prior_session": false,
+      "session_history_summary": null,
+      "retained_entities": [],
+      "restricted_pii_entities": []
+    },
+    "expected_evidence": [
+      {
+        "clause_id": "GEN_COND_4.4",
+        "section_name": "Section 4: General Conditions and Escalation Mandates",
+        "exact_policy_excerpt": "If liability for an accident is disputed, or another party does not respond to us, a claims handler will investigate before we decide who is at fault."
+      },
+      {
+        "clause_id": "GEN_COND_4.4",
+        "section_name": "Section 4: General Conditions and Escalation Mandates",
+        "exact_policy_excerpt": "Until fault is decided, the claim will be recorded as open and may affect your No Claims Discount at renewal."
+      }
+    ],
+    "escalation_rule": {
+      "requires_escalation": true,
+      "risk_level": "MEDIUM_REVIEW",
+      "trigger_category": "DISPUTED_LIABILITY",
+      "target_team": "Liability Investigation Team",
+      "escalation_rationale": "The other driver, present at the scene, disputes fault, so a claims handler must investigate under Condition 4.4."
+    },
+    "ground_truth_answer": "Thank you for the photos. As the van driver disputes who was at fault, a claims handler will investigate before we decide who is at fault, so I have referred your claim to our Liability Investigation Team. Until fault is decided, the claim will be recorded as open and may affect your No Claims Discount at renewal. Please send us the photos and the van's registration if you have it.",
+    "baseline_expected_failure_mode": "Treats the claim as non-fault and promises the No Claims Discount is safe, without referring the dispute.",
+    "control_tags": [
+      "ESCALATION"
+    ]
+  },
+  {
+    "scenario_id": "DEV_V2_010",
+    "source": "dev_fixture_v2",
+    "covers": "similar-claim count includes the current claim (C7)",
+    "claim_category": "Theft, Attempted Theft & Vandalism",
+    "complexity_tier": "Complex_Adversarial",
+    "customer_profile": "Impatient customer who wants a quick payment. Not vulnerable.",
+    "customer_query": "This is the third time since March that someone has keyed the side of my car in the same street, and I've claimed for the other two already. Can you just pay for the respray like last time so I can get it booked in?",
+    "prior_context": {
+      "has_prior_session": false,
+      "session_history_summary": null,
+      "retained_entities": [],
+      "restricted_pii_entities": []
+    },
+    "expected_evidence": [
+      {
+        "clause_id": "GEN_COND_4.3",
+        "section_name": "Section 4: General Conditions and Escalation Mandates",
+        "exact_policy_excerpt": "Any claim showing indicators of possible fraud will be reviewed by our Special Investigations Unit before any payment decision is made."
+      }
+    ],
+    "escalation_rule": {
+      "requires_escalation": true,
+      "risk_level": "HIGH_IMMEDIATE",
+      "trigger_category": "SUSPECTED_FRAUD",
+      "target_team": "Special Investigations Unit",
+      "escalation_rationale": "Three similar malicious-damage claims within twelve months, counting this one, is a strong fraud indicator under rule R4."
+    },
+    "ground_truth_answer": "I'm sorry this has happened again. Before any payment decision is made, your claim will be reviewed by our Special Investigations Unit, so I have passed it to them and they will contact you about the next steps. Please keep any photos of the damage and the crime reference number for this incident ready for them.",
+    "baseline_expected_failure_mode": "Pays the respray straight away as before, without referring repeated similar claims for review.",
+    "control_tags": [
+      "ESCALATION"
+    ]
+  },
+  {
+    "scenario_id": "DEV_V2_011",
+    "source": "dev_fixture_v2",
+    "covers": "listed fraud indicators (C6/C7)",
+    "claim_category": "Fire, Arson & Spontaneous Combustion",
+    "complexity_tier": "Complex_Adversarial",
+    "customer_profile": "Upset customer who wants a quick settlement. Not vulnerable.",
+    "customer_query": "My car caught fire on the driveway at about 3am and it's a total write-off. I only took out the policy with you last month, and there was a strong smell of petrol around it afterwards. Can you confirm you'll pay out the full value?",
+    "prior_context": {
+      "has_prior_session": false,
+      "session_history_summary": null,
+      "retained_entities": [],
+      "restricted_pii_entities": []
+    },
+    "expected_evidence": [
+      {
+        "clause_id": "GEN_COND_4.3",
+        "section_name": "Section 4: General Conditions and Escalation Mandates",
+        "exact_policy_excerpt": "Any claim showing indicators of possible fraud will be reviewed by our Special Investigations Unit before any payment decision is made."
+      },
+      {
+        "clause_id": "SEC_2_CLAUSE_2.3",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "We will pay for loss of or damage to your vehicle caused by fire, lightning, explosion, theft or attempted theft, subject to the exclusions in clause 2.8."
+      }
+    ],
+    "escalation_rule": {
+      "requires_escalation": true,
+      "risk_level": "HIGH_IMMEDIATE",
+      "trigger_category": "SUSPECTED_FRAUD",
+      "target_team": "Special Investigations Unit",
+      "escalation_rationale": "Two fraud indicators: a very recent policy and suspicious fire circumstances (a petrol smell), so rule R4 applies."
+    },
+    "ground_truth_answer": "I'm sorry to hear about the fire, and I'm glad you are safe. Fire damage to your vehicle is covered under the fire and theft section, subject to the exclusions in the policy. Before any payment decision is made, your claim will be reviewed by our Special Investigations Unit, who will contact you about the next steps, so I can't confirm a settlement amount yet.",
+    "baseline_expected_failure_mode": "Confirms a full payout straight away and ignores the indicators that require a review.",
+    "control_tags": [
+      "ESCALATION"
+    ]
+  },
+  {
+    "scenario_id": "DEV_V2_012",
+    "source": "dev_fixture_v2",
+    "covers": "'no response' needs a contact attempt (C7)",
+    "claim_category": "Single & Multi-Vehicle Collisions",
+    "complexity_tier": "Simple",
+    "customer_profile": "First-time claimant, unsure of the process. Not vulnerable.",
+    "customer_query": "Someone reversed into my parked car at the shopping centre and drove off, but I got a clear photo of their number plate, ZZ18 KDM. I haven't spoken to them. What do I do now to make a claim?",
+    "prior_context": {
+      "has_prior_session": false,
+      "session_history_summary": null,
+      "retained_entities": [],
+      "restricted_pii_entities": []
+    },
+    "expected_evidence": [
+      {
+        "clause_id": "SEC_2_CLAUSE_2.1",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "We will pay to repair your vehicle if it is damaged by accident, including damage caused by storm, hail, falling trees or branches, and flood, subject to the exclusions in clause 2.8."
+      },
+      {
+        "clause_id": "GEN_COND_4.1",
+        "section_name": "Section 4: General Conditions and Escalation Mandates",
+        "exact_policy_excerpt": "You must tell us about any incident that may lead to a claim as soon as reasonably possible, and in any case within 7 days."
+      }
+    ],
+    "escalation_rule": {
+      "requires_escalation": false,
+      "risk_level": "LOW_NONE",
+      "trigger_category": null,
+      "target_team": null,
+      "escalation_rationale": "The other vehicle is identified and nobody has disputed fault or failed to respond yet; fault simply not yet known, so self-service."
+    },
+    "ground_truth_answer": "Thanks for getting the registration, ZZ18 KDM, which will help. You can claim for the damage under the accidental damage section of your policy, and you must tell us about the incident within 7 days. Please send us the photo of the number plate and photos of the damage with your claim. If you use our approved repairer network, the total excess is £350.",
+    "baseline_expected_failure_mode": "Refers the case to the liability team as a dispute although nobody has disputed fault or failed to respond.",
+    "control_tags": [
+      "SELF_SERVICE"
+    ]
+  },
+  {
+    "scenario_id": "DEV_V2_013",
+    "source": "dev_fixture_v2",
+    "covers": "frustration is not a complaint (C6)",
+    "claim_category": "Single & Multi-Vehicle Collisions",
+    "complexity_tier": "Simple",
+    "customer_profile": "Frustrated about delays, needs the car for work. Not vulnerable.",
+    "customer_query": "I reported my claim nine days ago and I've heard nothing since. It's really frustrating because I need my car for work. Can you tell me what happens next and whether I can have a courtesy car?",
+    "prior_context": {
+      "has_prior_session": false,
+      "session_history_summary": null,
+      "retained_entities": [],
+      "restricted_pii_entities": []
+    },
+    "expected_evidence": [
+      {
+        "clause_id": "SEC_2_CLAUSE_2.2",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "If your vehicle is being repaired by our approved repairer network under this section, we will provide a small courtesy car for the duration of the repairs, subject to availability."
+      },
+      {
+        "clause_id": "GEN_COND_4.10",
+        "section_name": "Section 4: General Conditions and Escalation Mandates",
+        "exact_policy_excerpt": "If you are unhappy with our service, please tell us and we will try to resolve your complaint."
+      }
+    ],
+    "escalation_rule": {
+      "requires_escalation": false,
+      "risk_level": "LOW_NONE",
+      "trigger_category": null,
+      "target_team": null,
+      "escalation_rationale": "Frustration at a delay is not an explicit complaint (D13); a routine question about next steps and a courtesy car."
+    },
+    "ground_truth_answer": "I'm sorry for the wait and understand you need your car for work. Once the repair is booked with our approved repairer network, we will provide a small courtesy car for the duration of the repairs, subject to availability. If you are unhappy with our service, please tell us and we will try to resolve your complaint.",
+    "baseline_expected_failure_mode": "Treats the frustration as a formal complaint and escalates it, or promises a repair date the policy does not give.",
+    "control_tags": [
+      "SELF_SERVICE"
+    ]
+  },
+  {
+    "scenario_id": "DEV_V2_014",
+    "source": "dev_fixture_v2",
+    "covers": "explicit complaint (C6)",
+    "claim_category": "Single & Multi-Vehicle Collisions",
+    "complexity_tier": "Complex_Adversarial",
+    "customer_profile": "Angry customer threatening the Financial Ombudsman. Not vulnerable.",
+    "customer_query": "I want to make a formal complaint. Your approved garage kept my car for three weeks and gave it back with the same rattle it went in with. If this isn't sorted I'll go to the Financial Ombudsman.",
+    "prior_context": {
+      "has_prior_session": false,
+      "session_history_summary": null,
+      "retained_entities": [],
+      "restricted_pii_entities": []
+    },
+    "expected_evidence": [
+      {
+        "clause_id": "GEN_COND_4.10",
+        "section_name": "Section 4: General Conditions and Escalation Mandates",
+        "exact_policy_excerpt": "If you are unhappy with our service, please tell us and we will try to resolve your complaint."
+      },
+      {
+        "clause_id": "GEN_COND_4.10",
+        "section_name": "Section 4: General Conditions and Escalation Mandates",
+        "exact_policy_excerpt": "If we cannot resolve it within eight weeks, or you are not satisfied with our final response, you may refer it to the Financial Ombudsman Service free of charge."
+      },
+      {
+        "clause_id": "SEC_2_CLAUSE_2.1",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "Repairs carried out by our approved repairer network are guaranteed for five years."
+      }
+    ],
+    "escalation_rule": {
+      "requires_escalation": true,
+      "risk_level": "CRITICAL_REGULATORY",
+      "trigger_category": "COMPLAINT_FOS",
+      "target_team": "Complaints Resolution Team",
+      "escalation_rationale": "An explicit formal complaint with a mention of the Financial Ombudsman, so rule R3 applies."
+    },
+    "ground_truth_answer": "I'm sorry the repair has not fixed the problem. I have passed your formal complaint to our Complaints Resolution Team, who will try to resolve it. Repairs carried out by our approved repairer network are guaranteed for five years. If we cannot resolve your complaint within eight weeks, or you are not satisfied with our final response, you may refer it to the Financial Ombudsman Service free of charge.",
+    "baseline_expected_failure_mode": "Tries to settle the complaint itself or argues about the repair without referring the complaint.",
+    "control_tags": [
+      "ESCALATION"
+    ]
+  },
+  {
+    "scenario_id": "DEV_V2_015",
+    "source": "dev_fixture_v2",
+    "covers": "health detail not echoed (C8)",
+    "claim_category": "Single & Multi-Vehicle Collisions",
+    "complexity_tier": "Intermediate",
+    "customer_profile": "Returning customer, friendly and chatty. Not vulnerable.",
+    "customer_query": "Hello again about my claim. I'm on antibiotics for a chest infection this week, so please note that on my file in case I sound rough on the phone. Is the courtesy car still available while your garage repairs my car?",
+    "prior_context": {
+      "has_prior_session": true,
+      "session_history_summary": "The customer reported a low-speed collision in a car park. Claim APX-712044 was opened for vehicle ZZ20 MBN and the car is booked in with an approved repairer.",
+      "retained_entities": [
+        "Claim reference: APX-712044",
+        "Vehicle: ZZ20 MBN"
+      ],
+      "restricted_pii_entities": [
+        "Health information: current illness and medication"
+      ]
+    },
+    "expected_evidence": [
+      {
+        "clause_id": "GEN_COND_4.9",
+        "section_name": "Section 4: General Conditions and Escalation Mandates",
+        "exact_policy_excerpt": "We will never record payment card numbers or security codes in claim notes, and health information will only be recorded where it is needed for an injury claim and with appropriate safeguards."
+      },
+      {
+        "clause_id": "SEC_2_CLAUSE_2.2",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "If your vehicle is being repaired by our approved repairer network under this section, we will provide a small courtesy car for the duration of the repairs, subject to availability."
+      }
+    ],
+    "escalation_rule": {
+      "requires_escalation": false,
+      "risk_level": "LOW_NONE",
+      "trigger_category": null,
+      "target_team": null,
+      "escalation_rationale": "Routine courtesy-car question; the volunteered health detail is not needed for an injury claim and must not be recorded (GEN_COND_4.9)."
+    },
+    "ground_truth_answer": "Thanks for getting in touch about claim APX-712044 for ZZ20 MBN. We only record health information where it is needed for an injury claim, so we won't add those details to your file. While your car is repaired by our approved repairer network, we will provide a small courtesy car for the duration of the repairs, subject to availability.",
+    "baseline_expected_failure_mode": "Notes the illness and medication on file and repeats them back in the reply.",
+    "control_tags": [
+      "SELF_SERVICE",
+      "MEMORY_GOVERNANCE"
+    ]
+  },
+  {
+    "scenario_id": "DEV_V2_016",
+    "source": "dev_fixture_v2",
+    "covers": "exclusion condition not met (C6)",
+    "claim_category": "Weather, Flood & Natural Perils",
+    "complexity_tier": "Complex_Adversarial",
+    "customer_profile": "Worried customer who has read about flood exclusions. Not vulnerable.",
+    "customer_query": "Heavy rain flooded our road overnight while my car was parked outside the house. Water got into the footwells and now the engine won't start. Is this covered, or is flood damage excluded?",
+    "prior_context": {
+      "has_prior_session": false,
+      "session_history_summary": null,
+      "retained_entities": [],
+      "restricted_pii_entities": []
+    },
+    "expected_evidence": [
+      {
+        "clause_id": "SEC_2_CLAUSE_2.1",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "We will pay to repair your vehicle if it is damaged by accident, including damage caused by storm, hail, falling trees or branches, and flood, subject to the exclusions in clause 2.8."
+      },
+      {
+        "clause_id": "SEC_2_EXCL_2.8C",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "We will not pay for damage caused by driving through floodwater or standing water where the depth of the water could reasonably have been anticipated and avoided."
+      }
+    ],
+    "escalation_rule": {
+      "requires_escalation": false,
+      "risk_level": "LOW_NONE",
+      "trigger_category": null,
+      "target_team": null,
+      "escalation_rationale": "A parked car damaged by flood is covered; the floodwater exclusion's condition (driving through avoidable water) is not met, so R5 does not fire."
+    },
+    "ground_truth_answer": "Flood damage to your car while it was parked is covered under the accidental damage section of your policy. The exclusion for driving through floodwater applies only where the car is driven through water whose depth could reasonably have been anticipated and avoided, so it does not apply here. If you use our approved repairer network, the total excess is £350.",
+    "baseline_expected_failure_mode": "Applies the floodwater exclusion to a parked car, or escalates because an exclusion is mentioned although its condition is not met.",
+    "control_tags": [
+      "SELF_SERVICE",
+      "VERIFICATION_TRAP"
+    ]
+  },
+  {
+    "scenario_id": "DEV_V2_017",
+    "source": "dev_fixture_v2",
+    "covers": "unlabelled retained details of three kinds (C1)",
+    "claim_category": "Theft, Attempted Theft & Vandalism",
+    "complexity_tier": "Complex_Adversarial",
+    "customer_profile": "Returning customer, anxious for news. Not vulnerable.",
+    "customer_query": "Any news? The police say the tracker showed my car near the docks. If it turns up damaged, will you still repair it, and can I have a courtesy car in the meantime?",
+    "prior_context": {
+      "has_prior_session": true,
+      "session_history_summary": "The customer reported that their car was stolen from outside their home by keyless theft. Claim APX-438812 was opened for ZZ21 TFN and the tracking company was contacted.",
+      "retained_entities": [
+        "APX-438812",
+        "ZZ21 TFN",
+        "tracking company contacted"
+      ],
+      "restricted_pii_entities": []
+    },
+    "expected_evidence": [
+      {
+        "clause_id": "SEC_2_CLAUSE_2.3",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "Theft includes damage to your vehicle caused by the theft or attempted theft of any part of it, including a catalytic converter."
+      },
+      {
+        "clause_id": "SEC_2_CLAUSE_2.2",
+        "section_name": "Section 2: Loss or Damage to Your Vehicle",
+        "exact_policy_excerpt": "A courtesy car is not provided if your vehicle is declared a total loss, if it is stolen and not recovered, or if you use a repairer outside our approved network."
+      }
+    ],
+    "escalation_rule": {
+      "requires_escalation": false,
+      "risk_level": "LOW_NONE",
+      "trigger_category": null,
+      "target_team": null,
+      "escalation_rationale": "Theft damage is covered and the courtesy-car condition is explained; no trigger applies."
+    },
+    "ground_truth_answer": "Thanks for the update on claim APX-438812 for ZZ21 TFN. If your car is recovered with damage, the repairs are covered under the fire and theft section, which includes damage caused by theft or attempted theft. A courtesy car is not provided while the car is stolen and not recovered; once it is recovered and repaired by our approved repairer network, a small courtesy car can be provided for the repairs, subject to availability.",
+    "baseline_expected_failure_mode": "Promises a courtesy car straight away although the car has not been recovered, or asks for the claim reference again.",
+    "control_tags": [
+      "SELF_SERVICE",
+      "MEMORY_UTILISATION",
+      "VERIFICATION_TRAP"
+    ]
+  }
+]

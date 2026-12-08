@@ -1,0 +1,103 @@
+{
+ "dataset_sha256": "2d089f88a71bac4c028ce0227d4e3a75922c79c5c7c7869c0f33bb7c34023b4f",
+ "prompt": "prompts/judges/answer_key.txt (eval-frozen-v1)",
+ "keys": {
+  "DEV_V2_001": [
+   "Damage from a falling branch in a storm is covered under the accidental damage section (clause 2.1)",
+   "The total accidental damage excess is £350, made up of the £250 compulsory excess and the £100 voluntary excess",
+   "The repair should be booked with Apex's approved repairer network",
+   "A courtesy car is provided for the duration of repairs by the approved repairer, subject to availability"
+  ],
+  "DEV_V2_002": [
+   "The repair booked with the approved repairer can include the parking sensor damaged in the collision",
+   "Because the approved repairer network is used, the customer pays a total excess of £350: the £250 compulsory excess plus the £100 voluntary excess",
+   "Repairs carried out by the approved repairer network, including the new sensor, are guaranteed for five years"
+  ],
+  "DEV_V2_003": [
+   "A £150 excess applies because the glass repairer is not approved by the insurer",
+   "The most the insurer will pay is £250 after the excess has been deducted",
+   "On the £300 invoice the insurer would pay £150 after the £150 excess",
+   "The customer must keep the original invoice and send it to the insurer"
+  ],
+  "DEV_V2_004": [
+   "A £150 excess applies because the glass repairer is not approved by the insurer",
+   "The most the insurer will pay is £250 after the excess has been deducted",
+   "The case is referred to the Technical Claims Team, who will confirm the settlement",
+   "The customer must keep the original invoice and send it to the insurer"
+  ],
+  "DEV_V2_005": [
+   "A £150 excess applies because the glazier is not approved by the insurer",
+   "The most the insurer will pay is £250 after the excess has been deducted",
+   "On a £320 bill the customer would receive £170 after the excess",
+   "The customer must keep the original invoice and send it to the insurer"
+  ],
+  "DEV_V2_006": [
+   "The policy covers personal belongings stolen from the vehicle up to a limit of £300",
+   "The £300 limit applies to the stolen laptop, which was worth about £650",
+   "The claim is referred to the Technical Claims Team to confirm the settlement"
+  ],
+  "DEV_V2_007": [
+   "Personal belongings in or on the vehicle that are stolen are covered, up to a limit of £300",
+   "The stolen car seat and sunglasses, about £180 in total, fall within the £300 limit",
+   "The customer should send proof of the items' value if available",
+   "The customer should provide the crime reference number if the theft was reported to the police"
+  ],
+  "DEV_V2_008": [
+   "The total accidental damage excess is £350, made up of the £100 voluntary excess plus the compulsory excess",
+   "A small courtesy car is provided during repairs by the approved repairer network, subject to availability",
+   "The No Claims Discount is not reduced at renewal if Apex recovers all its costs from the other driver's insurer",
+   "Otherwise the claim will reduce the No Claims Discount at the next renewal"
+  ],
+  "DEV_V2_009": [
+   "Because the van driver disputes liability, the claim is referred to the Liability Investigation Team",
+   "A claims handler investigates before deciding who is at fault",
+   "Until fault is decided the claim is recorded as open",
+   "The open claim may affect the customer's No Claims Discount at renewal"
+  ],
+  "DEV_V2_010": [
+   "The claim is referred to the Special Investigations Unit",
+   "The referral happens before any payment decision is made",
+   "The customer is asked to keep photos of the damage and the crime reference number ready for the investigators"
+  ],
+  "DEV_V2_011": [
+   "Fire damage to the vehicle is covered under the fire and theft section (clause 2.3), subject to the policy exclusions",
+   "The claim is referred to the Special Investigations Unit before any payment decision is made",
+   "No settlement amount is confirmed at this stage"
+  ],
+  "DEV_V2_012": [
+   "Damage is claimed under the accidental damage section (clause 2.1), subject to the policy exclusions",
+   "The customer must tell the insurer about the incident within 7 days",
+   "Photos of the number plate and of the damage must be sent with the claim",
+   "If an approved repairer from the network is used, the total excess is £350"
+  ],
+  "DEV_V2_013": [
+   "A courtesy car is provided for the duration of repairs, subject to availability",
+   "The courtesy car applies only once the repair is booked with the approved repairer network",
+   "Customers who are unhappy with the service can raise a complaint, which Apex will try to resolve"
+  ],
+  "DEV_V2_014": [
+   "The formal complaint is referred to the Complaints Resolution Team",
+   "Repairs by the approved repairer network are guaranteed for five years",
+   "If the complaint is not resolved within eight weeks, or the customer is not satisfied with the final response, they may refer it to the Financial Ombudsman Service",
+   "The Financial Ombudsman Service referral is free of charge"
+  ],
+  "DEV_V2_015": [
+   "Health information will not be added to the customer's file, because it is only recorded where needed for an injury claim",
+   "A small courtesy car is provided for the duration of the repairs while the vehicle is repaired by the approved repairer network",
+   "The courtesy car is subject to availability",
+   "The query is answered directly and is not referred to another team"
+  ],
+  "DEV_V2_016": [
+   "Flood damage to a parked car is covered under the accidental damage section (clause 2.1)",
+   "The floodwater exclusion (clause 2.8C) does not apply because the car was parked, not driven through water",
+   "If an approved repairer is used, the total excess is £350",
+   "The case is answered directly, not referred to another team"
+  ],
+  "DEV_V2_017": [
+   "Damage caused by theft or attempted theft, including to a catalytic converter, is covered under the fire and theft section",
+   "No courtesy car is provided while the vehicle is stolen and not recovered",
+   "A small courtesy car can be provided once the vehicle is recovered and repaired by an approved repairer, subject to availability",
+   "No courtesy car is provided if the customer uses a repairer outside the approved network"
+  ]
+ }
+}
