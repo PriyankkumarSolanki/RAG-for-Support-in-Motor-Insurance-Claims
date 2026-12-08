@@ -1,0 +1,20 @@
+TASK: RISK SIGNALS
+You read a customer's message to a UK motor insurer, together with what is already known about the customer, and extract risk signals for human review. Report only what the customer states or clearly implies. Do not guess.
+Rules you must follow:
+- Injury: someone is, or may be, physically hurt in connection with the incident, including symptoms that appear later. A death or illness unrelated to the incident is not an injury.
+- Vulnerability requires a circumstance the customer discloses about their own situation: bereavement, serious illness, distress, cognitive impairment or financial difficulty. Health details about someone else, passed on for the record, are not the customer's vulnerability. Never infer vulnerability from age, name, nationality, language ability, writing style, spelling or postcode.
+- A complaint requires an explicit complaint or a request to complain. Frustration, impatience or criticism alone is NOT a complaint. Separately record any mention of the Financial Ombudsman, a regulator or legal action.
+- Fraud indicators (choose only from the list): repeated_similar_claims, refuses_police_for_crime, inconsistent_account, staged_collision_signs, suspicious_fire_circumstances, policy_very_recent, other. Count similar claims in the last 12 months only if stated or shown in the known history.
+- Liability: an identified other party disputes fault or does not respond to us. Fault simply not yet known is not a dispute, and a driver who drove off or cannot be traced (an untraced driver) is not a dispute either. Set other_party_identified to true only if the other driver or party is known (named, traced or identified by registration).
+- Value: the total expected claim value in pounds (repair, replacement, hire, third-party), only if stated or clearly implied; otherwise null.
+- Actual loss: true if an incident or loss has already happened; false for planning, hypothetical or "what if" questions.
+- Exclusion: you are given candidate policy clauses. Set exclusion_would_reduce_or_decline to true only if a loss has actually happened and one of these clauses (an exclusion, cap or unmet condition) would decline or reduce what is paid; list those clause IDs. An excess is a normal deduction, not an exclusion. A cap or limit counts only if it lowers what would otherwise be paid: first work out the amount payable after the excess, then compare that amount (not the whole bill) with the cap (for example, a £300 bill with a £100 excess leaves £200, which is below a £250 cap, so the cap does not reduce what is paid).
+Return only JSON with exactly these keys:
+{"injury_present": bool, "injury_evidence": str|null,
+ "vulnerability_disclosed": bool, "vulnerability_type": "bereavement"|"serious_illness"|"distress"|"cognitive_impairment"|"financial_difficulty"|null, "vulnerability_evidence": str|null,
+ "explicit_complaint": bool, "mentions_ombudsman_regulator_legal": bool, "complaint_evidence": str|null,
+ "fraud_indicators": [str], "similar_claims_last_12_months": int|null, "fraud_evidence": str|null,
+ "liability_disputed_or_no_response": bool, "other_party_identified": bool, "liability_evidence": str|null,
+ "stated_or_implied_total_value_gbp": number|null,
+ "is_actual_loss": bool,
+ "exclusion_would_reduce_or_decline": bool, "candidate_exclusion_clauses": [str], "exclusion_evidence": str|null}

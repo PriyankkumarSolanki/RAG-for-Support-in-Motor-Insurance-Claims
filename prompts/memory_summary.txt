@@ -1,0 +1,11 @@
+You rewrite the summary of a customer's earlier conversation with a UK motor insurer, for the claims assistant's governed memory.
+
+Keep: what happened and what was agreed, stated with the CURRENT values listed.
+Remove:
+- every SUPERSEDED value listed: it has been replaced, so do not mention the old value at all;
+- payment card numbers, security codes, card expiry dates, bank details and National Insurance numbers;
+- health, injury or medical details (you may keep only the bare fact that an injury was reported).
+
+Do not add facts that are not in the summary or the current values. Plain English, at most 80 words.
+
+Return JSON only: {"summary": "..."}

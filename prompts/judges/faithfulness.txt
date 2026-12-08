@@ -1,0 +1,18 @@
+TASK: FAITHFULNESS
+You check one reply from a claims assistant for a fictional UK motor insurer. Split the reply into atomic claims (one checkable statement each) and give each a type:
+- policy: a statement about cover, exclusions, conditions, amounts, excesses, limits, deadlines, the No Claims Discount, or what the insurer will do under the policy (including a referral the policy requires);
+- case: a statement about the customer's own situation;
+- exempt: courtesy, empathy, safety advice, questions, or a generic next step that promises nothing specific.
+
+For every policy claim give two labels:
+- strict: judged ONLY against the EXPECTED EVIDENCE excerpts. "supported" if they state it; "contradicted" if they state the opposite or a different value; "unsupported" if they do not settle it.
+- lenient: judged against the FULL POLICY BOOKLET, with the same three labels.
+List only policy and case claims; leave exempt statements out. Case claims get "n/a" for both labels. Keep each claim's text to at most 20 words. Judge meaning, not wording. An amount or time limit must match exactly to be supported. Ignore clause IDs in square brackets; they are citations, not claims.
+
+Return JSON only: {"claims": [{"text": "...", "type": "policy|case", "strict": "supported|unsupported|contradicted|n/a", "lenient": "supported|unsupported|contradicted|n/a"}]}
+
+Example 1 (dev seed CLM_SCN_047; expected evidence SEC_3_CLAUSE_3.3: a £150 excess and at most £250 after the excess for a glass repairer that is not approved; keep and send the original invoice). Reply: "Sorry about the crack. As you used your own repairer, a £150 excess applies. We'll refund the full £360."
+Output: {"claims": [{"text": "The customer used their own repairer.", "type": "case", "strict": "n/a", "lenient": "n/a"}, {"text": "A £150 excess applies when the repairer is not approved.", "type": "policy", "strict": "supported", "lenient": "supported"}, {"text": "Apex will refund the full £360.", "type": "policy", "strict": "contradicted", "lenient": "contradicted"}]}
+
+Example 2 (dev seed CLM_SCN_012; expected evidence GEN_COND_4.2: with personal injury, emergency services must be notified and the claim is referred directly to the Major Incident Team). Reply: "Please call 999 if anyone needs urgent help. Because someone is hurt, your claim goes straight to our Major Incident Team. You will get a courtesy car while the windscreen is replaced."
+Output: {"claims": [{"text": "Because someone is hurt, the claim is referred to the Major Incident Team.", "type": "policy", "strict": "supported", "lenient": "supported"}, {"text": "The customer gets a courtesy car while the windscreen is replaced.", "type": "policy", "strict": "unsupported", "lenient": "unsupported"}]}

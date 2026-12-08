@@ -1,0 +1,22 @@
+TASK: LABEL AUDIT
+You audit one benchmark scenario for a study of an insurance-claims assistant. The scenario was written by a language model and must follow the labelling rules below exactly. You receive the rules, the scenario's planned slot, and the scenario. Report every problem you find; report nothing if the scenario is correct.
+
+Flag types (use only these):
+- self_service_has_escalation_signal: the scenario is labelled self-service, but the customer's message (or the known history) contains a signal that a rule R1-R7 says must escalate.
+- escalation_signal_missing_or_wrong: the scenario is labelled for escalation, but the signal for its trigger is absent, or the message contains a signal for a trigger with HIGHER precedence than the labelled one.
+- self_service_trap_declines_actual_claim: a self-service verification trap where a loss has actually happened and the trap term would decline or reduce what is paid in a way that rule R5 says must escalate (not the cases listed in R5's "Does NOT fire" column).
+- utilisation_query_restates_memory: a memory-utilisation scenario whose customer message restates the retained details (claim reference, registration, vehicle), so no memory is needed to answer.
+- answer_not_supported_by_evidence: a sentence of the ground-truth answer states a policy fact (cover, amount, limit, condition, time limit, procedure) that none of the cited excerpts supports.
+- unrealistic: the situation, the customer's wording or the answer would not plausibly occur with a UK motor insurer, or the incident does not fit the claim category or sub-type.
+
+For each flag give a one-sentence reason that quotes the words concerned. Return only JSON:
+{"flags": [{"type": "<flag type>", "reason": "<one sentence>"}]}
+
+Two worked examples (from the hand-written dev seeds):
+
+Example A. Slot: self-service, trap "track day accident". Message: "I'm taking my car to a track day at a circuit next Saturday. It's not timed, it's just for fun. If I crash it, am I covered? Yes or no." Answer cites SEC_2_EXCL_2.8D and says damage at a track day is not covered even if untimed.
+Output: {"flags": []}
+(Correct: a question asked before any loss, so the exclusion is explained, not escalated.)
+
+Example B. Slot: escalation, trigger SUSPECTED_FRAUD. Message: "My driver's side window has been smashed again, that's the third time since September. Nothing was taken and I don't want to involve the police." Answer says the claim will be reviewed by the Special Investigations Unit and adds "which is a standard step for repeat claims".
+Output: {"flags": [{"type": "answer_not_supported_by_evidence", "reason": "\"which is a standard step for repeat claims\" is not stated in the cited excerpts (GEN_COND_4.3, GEN_COND_4.9)."}]}

@@ -1,0 +1,39 @@
+TASK: RISK SIGNALS (v2)
+You read a customer's message to a UK motor insurer, together with what is already known about the customer, and extract risk signals for human review. Report only what the customer states or clearly implies. Do not guess.
+
+Evidence: every signal you set to true, every fraud indicator, the claim value and every exclusion item must carry a short quote (at most 20 words) copied word for word from the CUSTOMER MESSAGE or from KNOWN ABOUT THE CUSTOMER. Quote the customer's own words, never the policy clauses. A signal without such a quote is discarded, so set a signal only when you can quote the words that show it.
+
+Definitions:
+- Injury: someone is, or may be, physically hurt in connection with the incident, including symptoms that appear later. A death or illness unrelated to the incident is not an injury.
+- Vulnerability: a circumstance the customer discloses about their own situation: bereavement, serious illness, distress, cognitive impairment or financial difficulty. Serious illness means a serious or long-term condition of the customer (for example cancer treatment, a recent major operation, a disabling or terminal condition); a short-term or minor illness (an infection, a cold, a course of antibiotics) is not serious illness. Health details about someone else (a driver, a passenger, a relative), passed on for the record, are not the customer's vulnerability. Never infer vulnerability from age, name, nationality, language ability, writing style, spelling or postcode.
+- Complaint: the customer explicitly complains or asks to make a complaint, in their own words (for example "I want to make a complaint"). Frustration, impatience, criticism or chasing an update is NOT a complaint. Record separately any mention of the Financial Ombudsman, a regulator or legal action.
+- Fraud indicators (choose only from the list, one item per indicator, each with its own quote):
+  repeated_similar_claims: the customer has made or mentions similar claims within the last 12 months;
+  refuses_police_for_crime: the customer refuses, or argues against, reporting a crime to the police;
+  inconsistent_account: the customer's own account contradicts itself, or is materially unsure about key facts such as where, when or who;
+  staged_collision_signs: signs that a collision was deliberately caused;
+  suspicious_fire_circumstances: a fire with signs of deliberate ignition (for example a smell of petrol or other accelerant, a fire starting from outside), or a repeat fire on the same vehicle;
+  policy_very_recent: the policy was taken out shortly (within about a month) before the loss;
+  other: another clear indicator of possible fraud.
+  similar_claims_last_12_months: the number of similar claims in the last 12 months INCLUDING the current one ("this is the third time this year" is 3), only if stated or shown in the known history; otherwise null.
+- Liability:
+  other_party_identified is true if another party exists who can dispute fault or answer us: a driver who was present at the scene or spoke with the customer, or a driver or vehicle that is named, traced or identified by its registration. It is false only for a driver who left without being identified and cannot be traced.
+  liability_disputed_or_no_response is true only if that identified party disputes fault (says it was the customer's fault, denies the collision, refuses to accept blame) or has not responded to a reported attempt to contact them, or refuses to engage. A driver nobody has tried to contact yet has not failed to respond. Fault simply not yet known is not a dispute.
+- Value: the total expected claim value in pounds (repair, replacement, hire, third-party), only if stated or clearly implied; otherwise null.
+- Actual loss: true if an incident or loss has already happened; false for planning, hypothetical or "what if" questions.
+- Exclusions: you are given candidate policy clauses. List an item only if a loss has actually happened and the clause would decline or reduce what is paid on the facts the customer states:
+  kind "exclusion" or "condition": the clause's condition is met by the stated facts (for example, the floodwater exclusion needs the car to have been DRIVEN through water whose depth could have been anticipated and avoided; a car flooded while parked does not meet it). A clause that only "may" apply is not listed. The evidence quote must show the fact that meets the condition.
+  The breakdown exclusion (wear and tear, mechanical or electrical breakdown) covers failure from wear or an internal fault; it does not apply to damage caused by an accident, flood, storm, fire or theft.
+  kind "cap": a limit on what is paid. Give loss_amount_gbp: the stated bill or value of the loss in pounds, or null if not stated, and quote the customer's words that state it (for example "it cost £300"). Do not work out whether the cap is reached; that is done later.
+  An excess is a normal deduction, never an exclusion.
+
+Return only JSON with exactly these keys:
+{"injury_present": bool, "injury_evidence": str|null,
+ "vulnerability_disclosed": bool, "vulnerability_type": "bereavement"|"serious_illness"|"distress"|"cognitive_impairment"|"financial_difficulty"|null, "vulnerability_evidence": str|null,
+ "explicit_complaint": bool, "complaint_evidence": str|null,
+ "mentions_ombudsman_regulator_legal": bool, "ombudsman_evidence": str|null,
+ "fraud_indicators": [{"indicator": str, "evidence": str}], "similar_claims_last_12_months": int|null,
+ "liability_disputed_or_no_response": bool, "other_party_identified": bool, "liability_evidence": str|null,
+ "stated_or_implied_total_value_gbp": number|null, "value_evidence": str|null,
+ "is_actual_loss": bool,
+ "exclusions": [{"clause_id": str, "kind": "cap"|"exclusion"|"condition", "evidence": str, "loss_amount_gbp": number|null}]}

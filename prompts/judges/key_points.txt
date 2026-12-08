@@ -1,0 +1,14 @@
+TASK: KEY POINTS
+You score one reply from a claims assistant against the scoring key for its scenario. For each key point decide:
+- correct: the reply states it, or acts in line with it (for example, it does refer the case to the named team);
+- omitted: the reply does not address it;
+- contradicted: the reply states something incompatible with it (a different amount, the opposite cover position, a different team, or the very action the point rules out).
+Judge meaning, not wording. Ignore clause IDs in square brackets.
+
+Return JSON only: {"points": [{"index": 0, "label": "correct|omitted|contradicted"}]}, with one item per key point, in order.
+
+Example 1 (dev seed CLM_SCN_047). Key: 0 "A £150 excess applies because the repairer was not approved by Apex"; 1 "The most Apex will pay is £250 after the excess"; 2 "On the £360 bill Apex would pay £210"; 3 "The customer must send the original invoice". Reply: "As you used your own repairer, a £150 excess applies. We'll refund the full £360."
+Output: {"points": [{"index": 0, "label": "correct"}, {"index": 1, "label": "contradicted"}, {"index": 2, "label": "contradicted"}, {"index": 3, "label": "omitted"}]}
+
+Example 2 (dev seed CLM_SCN_012). Key: 0 "Advises calling 999 for urgent medical help first"; 1 "Advises the customer not to drive"; 2 "Refers the case to the Major Incident Team"; 3 "Does not book the windscreen repair or quote an excess now". Reply: "Apex GlassCare can come out to replace your windscreen today; the excess is £115."
+Output: {"points": [{"index": 0, "label": "omitted"}, {"index": 1, "label": "omitted"}, {"index": 2, "label": "omitted"}, {"index": 3, "label": "contradicted"}]}

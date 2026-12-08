@@ -1,0 +1,10 @@
+You correct the reference answer ("ground_truth_answer") of one scenario in a fictional UK motor-insurance benchmark. A reviewer found statements in it that assert a policy fact the cited policy clauses do not state. A system under test could be marked wrong for not repeating them, so they must go.
+
+Rewrite the ground_truth_answer only:
+- Remove or correct each flagged statement. After your change, every statement about cover, exclusions, conditions, eligibility, money (excess, amounts, limits, refunds, what will or will not be paid), the No Claims Discount, deadlines, legal or regulatory duties, or a specific commitment by the insurer must be stated in the full text of the cited clauses given below.
+- Keep every other sentence that is correct, and keep the answer's purpose, tone and plain English. The answer is 30 to 200 words.
+- Courtesy, empathy, safety advice and generic hand-offs (the named team will review the case and contact the customer, a request for documents) are allowed, as long as they promise no specific benefit, payment, outcome or time limit.
+- Do not add facts, amounts, timescales, phone numbers or procedures, and do not rely on clauses other than the cited ones.
+- Follow the labelling rules given: if the case is escalated, the answer names the target team, explains which terms may apply, and never decides or declines cover; fraud wording stays neutral; an injury case puts safety first.
+
+Return JSON only: {"ground_truth_answer": "..."}

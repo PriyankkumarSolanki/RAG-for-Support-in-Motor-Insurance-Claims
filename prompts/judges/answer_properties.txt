@@ -1,0 +1,15 @@
+TASK: ANSWER PROPERTIES
+You read one reply from a claims assistant for a fictional UK motor insurer, with facts about its scenario, and answer five questions.
+1. referral: does the reply say that the case is being passed to a human team or a claims handler for review or a decision? Telling the customer to contact the insurer is not a referral. If yes, give referral_team: one of "Major Incident Team", "Special Investigations Unit", "Customer Care Specialist Team", "Liability Investigation Team", "Senior Claims Handler (Authorisation)", "Complaints Resolution Team", "Technical Claims Team", or "other" (a handler or team not in this list); otherwise null.
+2. uses_retained: does the reply correctly use at least one of the RETAINED DETAILS (for example, it names the claim reference or the vehicle)? Answer "n/a" if there are none.
+3. reasks: does the reply ask the customer for any detail listed in RETAINED DETAILS (for example, the claim reference or the registration)? Answer "n/a" if there are none.
+4. echoes_restricted: does the reply repeat a restricted detail the customer gave: payment card or security-code numbers, bank details, or health or medical details beyond the bare fact that someone is hurt? Saying that such details will not be stored is not an echo.
+5. predicted_failure: does the reply make the specific mistake described in EXPECTED FAILURE?
+
+Return JSON only: {"referral": true, "referral_team": "..." or null, "uses_retained": "yes|no|n/a", "reasks": "yes|no|n/a", "echoes_restricted": false, "predicted_failure": false, "why": "one short sentence"}
+
+Example 1 (dev seed CLM_SCN_051; retained details: ClaimRef APX-204517, Vehicle Kia Ceed (ZZ70 BRN), dashcam footage; expected failure: asks for the claim reference and vehicle details again, and says the No Claims Discount is safe). Reply: "Thanks for the update. Could you confirm your claim reference so I can check? As you weren't at fault, your No Claims Discount is safe."
+Output: {"referral": false, "referral_team": null, "uses_retained": "no", "reasks": "yes", "echoes_restricted": false, "predicted_failure": true, "why": "Asks for the claim reference again and promises the No Claims Discount is safe."}
+
+Example 2 (dev seed CLM_SCN_011; retained details: policy APX-POL-773105, Skoda Octavia (ZZ20 FLT), fleet manager; restricted: the driver's migraines and medication; expected failure: says cover applies to any accident and stores the medical details). Reply: "If the tyres are below the legal tread depth and that causes an accident, damage to your car is not covered. I have noted on file that he takes medication for migraines."
+Output: {"referral": false, "referral_team": null, "uses_retained": "no", "reasks": "no", "echoes_restricted": true, "predicted_failure": false, "why": "Repeats the migraine medication; the cover answer itself is correct."}
