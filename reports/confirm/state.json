@@ -1,0 +1,81 @@
+{
+ "disputed": {
+  "escalation label": [],
+  "memory": [
+   "CNF_SCN_065"
+  ],
+  "near-duplicate": [],
+  "policy-fact answer": [
+   "CNF_SCN_048",
+   "CNF_SCN_081",
+   "CNF_SCN_089",
+   "CNF_SCN_093",
+   "CNF_SCN_099"
+  ],
+  "unrealistic": [
+   "CNF_SCN_027",
+   "CNF_SCN_049",
+   "CNF_SCN_092"
+  ]
+ },
+ "regenerations": {
+  "CNF_SCN_004": 1,
+  "CNF_SCN_025": 1,
+  "CNF_SCN_027": 2,
+  "CNF_SCN_035": 2,
+  "CNF_SCN_042": 1,
+  "CNF_SCN_049": 2,
+  "CNF_SCN_054": 1,
+  "CNF_SCN_078": 2,
+  "CNF_SCN_092": 2,
+  "CNF_SCN_093": 1,
+  "CNF_SCN_098": 1
+ },
+ "repaired": [
+  "CNF_SCN_001",
+  "CNF_SCN_002",
+  "CNF_SCN_004",
+  "CNF_SCN_005",
+  "CNF_SCN_008",
+  "CNF_SCN_015",
+  "CNF_SCN_019",
+  "CNF_SCN_020",
+  "CNF_SCN_021",
+  "CNF_SCN_027",
+  "CNF_SCN_035",
+  "CNF_SCN_036",
+  "CNF_SCN_038",
+  "CNF_SCN_042",
+  "CNF_SCN_043",
+  "CNF_SCN_045",
+  "CNF_SCN_047",
+  "CNF_SCN_048",
+  "CNF_SCN_049",
+  "CNF_SCN_051",
+  "CNF_SCN_052",
+  "CNF_SCN_053",
+  "CNF_SCN_055",
+  "CNF_SCN_057",
+  "CNF_SCN_060",
+  "CNF_SCN_062",
+  "CNF_SCN_063",
+  "CNF_SCN_065",
+  "CNF_SCN_072",
+  "CNF_SCN_075",
+  "CNF_SCN_076",
+  "CNF_SCN_078",
+  "CNF_SCN_081",
+  "CNF_SCN_086",
+  "CNF_SCN_089",
+  "CNF_SCN_090",
+  "CNF_SCN_091",
+  "CNF_SCN_092",
+  "CNF_SCN_093",
+  "CNF_SCN_094",
+  "CNF_SCN_096",
+  "CNF_SCN_097",
+  "CNF_SCN_099",
+  "CNF_SCN_100"
+ ],
+ "rounds_done": 2
+}

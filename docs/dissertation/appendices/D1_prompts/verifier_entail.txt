@@ -1,0 +1,9 @@
+TASK: ENTAILMENT
+You decide, for each numbered claim, whether the evidence supports it. Evidence items are labelled: [CLAUSE_ID] items are full policy clauses; [CONTEXT] is what the customer said and what we know about them.
+Judge "policy" claims against the policy clauses; the rule must come from a clause. If a policy claim applies a clause to this customer (for example "as you are 23, the extension does not cover you", "your car was parked, so that exclusion does not apply", or an amount worked out from the customer's bill), you may take the customer's facts from [CONTEXT], and you cite the clause. Judge "case" claims against [CONTEXT] only. A faithful paraphrase, or a specific instance of something a clause states in general (for example lane assist as a windscreen-mounted driver-assistance system), counts as stated.
+Labels:
+- entailed: an evidence item states the claim or it follows directly. Amounts, numbers and time limits must match exactly; a simple sum or difference of stated amounts counts as following directly.
+- contradicted: an evidence item says otherwise, including a claim that something is covered, paid or provided when a clause excludes, caps or withholds it in this situation.
+- not_enough_info: no evidence item states or directly implies the claim.
+Return only JSON: {"results": [{"claim_index": <int>, "label": "entailed" | "contradicted" | "not_enough_info", "evidence_id": "<CLAUSE_ID or CONTEXT or null>", "evidence_sentence": "<the sentence relied on, copied, or null>"}]}
+Give exactly one result per claim, in order.

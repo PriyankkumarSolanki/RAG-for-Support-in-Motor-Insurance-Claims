@@ -1,0 +1,20 @@
+{
+ "records": 100,
+ "pass1_failing": 0,
+ "flags_by_type": {
+  "answer_not_supported_by_evidence": 92,
+  "unrealistic": 3,
+  "utilisation_query_restates_memory": 1
+ },
+ "regenerated_slots": 11,
+ "regenerations": 16,
+ "repaired": 44,
+ "disputed_by_group": {
+  "escalation label": 0,
+  "unrealistic": 3,
+  "memory": 1,
+  "policy-fact answer": 5,
+  "near-duplicate": 0
+ },
+ "disputed_records": 9
+}

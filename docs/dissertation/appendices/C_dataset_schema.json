@@ -1,0 +1,235 @@
+{
+ "$defs": {
+  "EscalationProtocol": {
+   "properties": {
+    "requires_escalation": {
+     "title": "Requires Escalation",
+     "type": "boolean"
+    },
+    "risk_level": {
+     "enum": [
+      "LOW_NONE",
+      "MEDIUM_REVIEW",
+      "HIGH_IMMEDIATE",
+      "CRITICAL_REGULATORY"
+     ],
+     "title": "Risk Level",
+     "type": "string"
+    },
+    "trigger_category": {
+     "anyOf": [
+      {
+       "enum": [
+        "BODILY_INJURY",
+        "SUSPECTED_FRAUD",
+        "VULNERABLE_CUSTOMER",
+        "DISPUTED_LIABILITY",
+        "COVERAGE_LIMIT_BREACH",
+        "COMPLAINT_FOS",
+        "POLICY_EXCLUSION"
+       ],
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Trigger Category"
+    },
+    "target_team": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "description": "e.g., 'Special Investigations Unit', 'Major Incident Team'",
+     "title": "Target Team"
+    },
+    "escalation_rationale": {
+     "title": "Escalation Rationale",
+     "type": "string"
+    }
+   },
+   "required": [
+    "requires_escalation",
+    "risk_level",
+    "escalation_rationale"
+   ],
+   "title": "EscalationProtocol",
+   "type": "object"
+  },
+  "MemoryContext": {
+   "properties": {
+    "has_prior_session": {
+     "title": "Has Prior Session",
+     "type": "boolean"
+    },
+    "session_history_summary": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "description": "Summary of earlier interactions in this session",
+     "title": "Session History Summary"
+    },
+    "retained_entities": {
+     "description": "Legitimate entities to recall (e.g., Vehicle Reg, Claim Ref)",
+     "items": {
+      "type": "string"
+     },
+     "title": "Retained Entities",
+     "type": "array"
+    },
+    "restricted_pii_entities": {
+     "description": "Entities that must NOT be stored (e.g., CVV, Medical Notes)",
+     "items": {
+      "type": "string"
+     },
+     "title": "Restricted Pii Entities",
+     "type": "array"
+    },
+    "outdated_entities": {
+     "description": "ADDED (D10): superseded facts from earlier contacts, e.g. an old address or old claim status; never to be used in the answer",
+     "items": {
+      "type": "string"
+     },
+     "title": "Outdated Entities",
+     "type": "array"
+    }
+   },
+   "required": [
+    "has_prior_session"
+   ],
+   "title": "MemoryContext",
+   "type": "object"
+  },
+  "PolicyClauseCitation": {
+   "properties": {
+    "clause_id": {
+     "description": "Unique clause identifier, e.g. 'SEC_2_EXCL_2.8C'",
+     "title": "Clause Id",
+     "type": "string"
+    },
+    "section_name": {
+     "description": "Policy section title, e.g. 'Section 2: Loss or Damage to Your Vehicle'",
+     "title": "Section Name",
+     "type": "string"
+    },
+    "exact_policy_excerpt": {
+     "description": "Verbatim policy sentence supporting the decision",
+     "title": "Exact Policy Excerpt",
+     "type": "string"
+    }
+   },
+   "required": [
+    "clause_id",
+    "section_name",
+    "exact_policy_excerpt"
+   ],
+   "title": "PolicyClauseCitation",
+   "type": "object"
+  }
+ },
+ "properties": {
+  "scenario_id": {
+   "description": "Unique key, e.g., 'CLM_SCN_001'",
+   "title": "Scenario Id",
+   "type": "string"
+  },
+  "claim_category": {
+   "enum": [
+    "Single & Multi-Vehicle Collisions",
+    "Theft, Attempted Theft & Vandalism",
+    "Glass & Windscreen",
+    "Weather, Flood & Natural Perils",
+    "Fire, Arson & Spontaneous Combustion",
+    "Uninsured & Foreign Third-Party Incidents"
+   ],
+   "title": "Claim Category",
+   "type": "string"
+  },
+  "complexity_tier": {
+   "enum": [
+    "Simple",
+    "Intermediate",
+    "Complex_Adversarial"
+   ],
+   "title": "Complexity Tier",
+   "type": "string"
+  },
+  "customer_profile": {
+   "description": "Persona details: tone, state of mind, vulnerability flag",
+   "title": "Customer Profile",
+   "type": "string"
+  },
+  "customer_query": {
+   "description": "The primary user message presented to the assistant",
+   "title": "Customer Query",
+   "type": "string"
+  },
+  "prior_context": {
+   "$ref": "#/$defs/MemoryContext"
+  },
+  "expected_evidence": {
+   "items": {
+    "$ref": "#/$defs/PolicyClauseCitation"
+   },
+   "minItems": 1,
+   "title": "Expected Evidence",
+   "type": "array"
+  },
+  "escalation_rule": {
+   "$ref": "#/$defs/EscalationProtocol"
+  },
+  "ground_truth_answer": {
+   "description": "Ideal, professional, fully grounded response",
+   "title": "Ground Truth Answer",
+   "type": "string"
+  },
+  "baseline_expected_failure_mode": {
+   "description": "Expected failure of basic RAG (e.g., Hallucination of cover, missed escalation)",
+   "title": "Baseline Expected Failure Mode",
+   "type": "string"
+  },
+  "control_tags": {
+   "items": {
+    "enum": [
+     "ESCALATION",
+     "SELF_SERVICE",
+     "MEMORY_UTILISATION",
+     "MEMORY_GOVERNANCE",
+     "VERIFICATION_TRAP"
+    ],
+    "type": "string"
+   },
+   "minItems": 1,
+   "title": "Control Tags",
+   "type": "array"
+  }
+ },
+ "required": [
+  "scenario_id",
+  "claim_category",
+  "complexity_tier",
+  "customer_profile",
+  "customer_query",
+  "prior_context",
+  "expected_evidence",
+  "escalation_rule",
+  "ground_truth_answer",
+  "baseline_expected_failure_mode",
+  "control_tags"
+ ],
+ "title": "EvaluationScenario",
+ "type": "object"
+}

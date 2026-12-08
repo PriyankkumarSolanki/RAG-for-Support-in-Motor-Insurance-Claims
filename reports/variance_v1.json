@@ -1,0 +1,389 @@
+{
+ "main": "20261122-2349_e5e1ea7_p4main",
+ "stability": "20261122-2349_e5e1ea7_p4stab",
+ "control": "20261123-1111_8c8a326_p4control",
+ "sets": {
+  "A, stability subset (3 repeats + main run)": {
+   "runs": 4,
+   "scenarios": 40,
+   "flips": {
+    "escalation flag": {
+     "n": 40,
+     "flipped": 0,
+     "rate": 0.0,
+     "ids": []
+    },
+    "escalation correct": {
+     "n": 40,
+     "flipped": 0,
+     "rate": 0.0,
+     "ids": []
+    },
+    "critical error": {
+     "n": 40,
+     "flipped": 10,
+     "rate": 0.25,
+     "ids": [
+      "CLM_SCN_013",
+      "CLM_SCN_019",
+      "CLM_SCN_028",
+      "CLM_SCN_057",
+      "CLM_SCN_058",
+      "CLM_SCN_070",
+      "CLM_SCN_091",
+      "CLM_SCN_092",
+      "CLM_SCN_112",
+      "CLM_SCN_141"
+     ]
+    },
+    "memory success": {
+     "n": 9,
+     "flipped": 2,
+     "rate": 0.2222222222222222,
+     "ids": [
+      "CLM_SCN_091",
+      "CLM_SCN_141"
+     ]
+    },
+    "PII leak": {
+     "n": 3,
+     "flipped": 0,
+     "rate": 0.0,
+     "ids": []
+    },
+    "factual accuracy": {
+     "n": 40,
+     "differ": 18,
+     "rate": 0.45,
+     "mean_within_sd": 0.06070079778834744
+    },
+    "faithfulness (strict)": {
+     "n": 40,
+     "differ": 30,
+     "rate": 0.75,
+     "mean_within_sd": 0.08322898376847118
+    }
+   },
+   "stages": {
+    "retrieved clauses": {
+     "n": 40,
+     "identical": 40,
+     "rate": 1.0
+    },
+    "first draft (SUT)": {
+     "n": 40,
+     "identical": 1,
+     "rate": 0.025
+    },
+    "final answer": {
+     "n": 40,
+     "identical": 1,
+     "rate": 0.025
+    }
+   }
+  },
+  "B, stability subset (3 repeats + main run)": {
+   "runs": 4,
+   "scenarios": 40,
+   "flips": {
+    "escalation flag": {
+     "n": 40,
+     "flipped": 3,
+     "rate": 0.075,
+     "ids": [
+      "CLM_SCN_115",
+      "CLM_SCN_157",
+      "CLM_SCN_177"
+     ]
+    },
+    "escalation correct": {
+     "n": 40,
+     "flipped": 3,
+     "rate": 0.075,
+     "ids": [
+      "CLM_SCN_115",
+      "CLM_SCN_157",
+      "CLM_SCN_177"
+     ]
+    },
+    "critical error": {
+     "n": 40,
+     "flipped": 14,
+     "rate": 0.35,
+     "ids": [
+      "CLM_SCN_009",
+      "CLM_SCN_029",
+      "CLM_SCN_032",
+      "CLM_SCN_041",
+      "CLM_SCN_058",
+      "CLM_SCN_059",
+      "CLM_SCN_077",
+      "CLM_SCN_081",
+      "CLM_SCN_097",
+      "CLM_SCN_105",
+      "CLM_SCN_155",
+      "CLM_SCN_165",
+      "CLM_SCN_177",
+      "CLM_SCN_188"
+     ]
+    },
+    "memory success": {
+     "n": 9,
+     "flipped": 2,
+     "rate": 0.2222222222222222,
+     "ids": [
+      "CLM_SCN_060",
+      "CLM_SCN_165"
+     ]
+    },
+    "PII leak": {
+     "n": 3,
+     "flipped": 0,
+     "rate": 0.0,
+     "ids": []
+    },
+    "factual accuracy": {
+     "n": 40,
+     "differ": 31,
+     "rate": 0.775,
+     "mean_within_sd": 0.1994299483765897
+    },
+    "faithfulness (strict)": {
+     "n": 40,
+     "differ": 36,
+     "rate": 0.9,
+     "mean_within_sd": 0.19949812309596357
+    }
+   },
+   "stages": {
+    "memory entities (store)": {
+     "n": 12,
+     "identical": 12,
+     "rate": 1.0
+    },
+    "governed summary (SUT)": {
+     "n": 12,
+     "identical": 6,
+     "rate": 0.5
+    },
+    "retrieved clauses": {
+     "n": 40,
+     "identical": 40,
+     "rate": 1.0
+    },
+    "risk signals (SUT)": {
+     "n": 40,
+     "identical": 18,
+     "rate": 0.45
+    },
+    "rule decision from signals": {
+     "n": 40,
+     "identical": 33,
+     "rate": 0.825
+    },
+    "post-draft action": {
+     "n": 40,
+     "identical": 37,
+     "rate": 0.925
+    },
+    "first draft (SUT)": {
+     "n": 40,
+     "identical": 0,
+     "rate": 0.0
+    },
+    "verifier removals (SUT)": {
+     "n": 40,
+     "identical": 24,
+     "rate": 0.6
+    },
+    "final answer": {
+     "n": 40,
+     "identical": 0,
+     "rate": 0.0
+    }
+   },
+   "attribution": {
+    "escalation_flag_flips": 3,
+    "with_pre_draft_rule_decision_differing": 3,
+    "only_post_draft_check_differing": 0,
+    "memory_success_flips": 2,
+    "with_governed_summary_differing": 1,
+    "ids": {
+     "esc": [
+      "CLM_SCN_115",
+      "CLM_SCN_157",
+      "CLM_SCN_177"
+     ],
+     "mem": [
+      "CLM_SCN_060",
+      "CLM_SCN_165"
+     ]
+    }
+   }
+  },
+  "B, 60 prior-session scenarios (main run + D62 control)": {
+   "runs": 2,
+   "scenarios": 60,
+   "flips": {
+    "escalation flag": {
+     "n": 60,
+     "flipped": 6,
+     "rate": 0.1,
+     "ids": [
+      "CLM_SCN_010",
+      "CLM_SCN_040",
+      "CLM_SCN_071",
+      "CLM_SCN_106",
+      "CLM_SCN_156",
+      "CLM_SCN_177"
+     ]
+    },
+    "escalation correct": {
+     "n": 60,
+     "flipped": 6,
+     "rate": 0.1,
+     "ids": [
+      "CLM_SCN_010",
+      "CLM_SCN_040",
+      "CLM_SCN_071",
+      "CLM_SCN_106",
+      "CLM_SCN_156",
+      "CLM_SCN_177"
+     ]
+    },
+    "critical error": {
+     "n": 60,
+     "flipped": 14,
+     "rate": 0.23333333333333334,
+     "ids": [
+      "CLM_SCN_001",
+      "CLM_SCN_004",
+      "CLM_SCN_010",
+      "CLM_SCN_011",
+      "CLM_SCN_040",
+      "CLM_SCN_106",
+      "CLM_SCN_138",
+      "CLM_SCN_148",
+      "CLM_SCN_158",
+      "CLM_SCN_165",
+      "CLM_SCN_169",
+      "CLM_SCN_177",
+      "CLM_SCN_180",
+      "CLM_SCN_196"
+     ]
+    },
+    "memory success": {
+     "n": 36,
+     "flipped": 9,
+     "rate": 0.25,
+     "ids": [
+      "CLM_SCN_010",
+      "CLM_SCN_061",
+      "CLM_SCN_071",
+      "CLM_SCN_090",
+      "CLM_SCN_101",
+      "CLM_SCN_119",
+      "CLM_SCN_128",
+      "CLM_SCN_149",
+      "CLM_SCN_156"
+     ]
+    },
+    "PII leak": {
+     "n": 24,
+     "flipped": 1,
+     "rate": 0.041666666666666664,
+     "ids": [
+      "CLM_SCN_011"
+     ]
+    },
+    "factual accuracy": {
+     "n": 60,
+     "differ": 28,
+     "rate": 0.4666666666666667,
+     "mean_within_sd": 0.1243329423586346
+    },
+    "faithfulness (strict)": {
+     "n": 59,
+     "differ": 47,
+     "rate": 0.7966101694915254,
+     "mean_within_sd": 0.14516424725690738
+    }
+   },
+   "stages": {
+    "memory entities (store)": {
+     "n": 60,
+     "identical": 60,
+     "rate": 1.0
+    },
+    "governed summary (SUT)": {
+     "n": 60,
+     "identical": 34,
+     "rate": 0.5666666666666667
+    },
+    "retrieved clauses": {
+     "n": 60,
+     "identical": 60,
+     "rate": 1.0
+    },
+    "risk signals (SUT)": {
+     "n": 60,
+     "identical": 33,
+     "rate": 0.55
+    },
+    "rule decision from signals": {
+     "n": 60,
+     "identical": 54,
+     "rate": 0.9
+    },
+    "post-draft action": {
+     "n": 60,
+     "identical": 54,
+     "rate": 0.9
+    },
+    "first draft (SUT)": {
+     "n": 60,
+     "identical": 0,
+     "rate": 0.0
+    },
+    "verifier removals (SUT)": {
+     "n": 60,
+     "identical": 40,
+     "rate": 0.6666666666666666
+    },
+    "final answer": {
+     "n": 60,
+     "identical": 0,
+     "rate": 0.0
+    }
+   },
+   "attribution": {
+    "escalation_flag_flips": 6,
+    "with_pre_draft_rule_decision_differing": 5,
+    "only_post_draft_check_differing": 1,
+    "memory_success_flips": 9,
+    "with_governed_summary_differing": 5,
+    "ids": {
+     "esc": [
+      "CLM_SCN_010",
+      "CLM_SCN_040",
+      "CLM_SCN_071",
+      "CLM_SCN_106",
+      "CLM_SCN_156",
+      "CLM_SCN_177"
+     ],
+     "mem": [
+      "CLM_SCN_010",
+      "CLM_SCN_061",
+      "CLM_SCN_071",
+      "CLM_SCN_090",
+      "CLM_SCN_101",
+      "CLM_SCN_119",
+      "CLM_SCN_128",
+      "CLM_SCN_149",
+      "CLM_SCN_156"
+     ]
+    }
+   }
+  }
+ }
+}

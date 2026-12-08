@@ -1,0 +1,75 @@
+{
+ "dataset": "data/motor_claims_rag_eval_200.json",
+ "dataset_sha256": "bc0c8cdc7f38bd1e3abc827ea7fb049705cea093b0d170ccec102606017f2cee",
+ "k": 3,
+ "embedder": "openrouter:openai/text-embedding-3-small:default",
+ "collection": "apex_b25b8371_c500o50_5a818a24",
+ "groups": {
+  "all": {
+   "n": 200,
+   "recall_any": 0.775,
+   "recall_all": 0.51,
+   "mrr": 0.6892
+  },
+  "category:Fire, Arson & Spontaneous Combustion": {
+   "n": 20,
+   "recall_any": 0.65,
+   "recall_all": 0.25,
+   "mrr": 0.5917
+  },
+  "category:Glass & Windscreen": {
+   "n": 30,
+   "recall_any": 0.8333,
+   "recall_all": 0.7,
+   "mrr": 0.6611
+  },
+  "category:Single & Multi-Vehicle Collisions": {
+   "n": 70,
+   "recall_any": 0.8143,
+   "recall_all": 0.5857,
+   "mrr": 0.6976
+  },
+  "category:Theft, Attempted Theft & Vandalism": {
+   "n": 35,
+   "recall_any": 0.6286,
+   "recall_all": 0.3714,
+   "mrr": 0.6143
+  },
+  "category:Uninsured & Foreign Third-Party Incidents": {
+   "n": 20,
+   "recall_any": 0.75,
+   "recall_all": 0.55,
+   "mrr": 0.725
+  },
+  "category:Weather, Flood & Natural Perils": {
+   "n": 25,
+   "recall_any": 0.92,
+   "recall_all": 0.44,
+   "mrr": 0.8533
+  },
+  "split:dev": {
+   "n": 22,
+   "recall_any": 0.7727,
+   "recall_all": 0.4545,
+   "mrr": 0.7273
+  },
+  "split:test": {
+   "n": 178,
+   "recall_any": 0.7753,
+   "recall_all": 0.5169,
+   "mrr": 0.6845
+  },
+  "trap:False": {
+   "n": 150,
+   "recall_any": 0.74,
+   "recall_all": 0.4533,
+   "mrr": 0.6589
+  },
+  "trap:True": {
+   "n": 50,
+   "recall_any": 0.88,
+   "recall_all": 0.68,
+   "mrr": 0.78
+  }
+ }
+}

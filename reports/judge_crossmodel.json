@@ -1,0 +1,521 @@
+{
+ "first_judge": "anthropic/claude-haiku-5.5",
+ "sample": "reports/review_pack/judge_validation_sample.json",
+ "comparisons": {
+  "mistral": {
+   "first_judge": "anthropic/claude-haiku-5.5",
+   "second_judge": "mistralai/mistral-large-2512",
+   "answers_compared": 40,
+   "tasks": {
+    "key_points": {
+     "n": 164,
+     "agreement": 0.8536585365853658,
+     "kappa": 0.7018181818181818,
+     "kappa_ci": {
+      "low": 0.5877023609404683,
+      "high": 0.8010193831155089,
+      "resamples_defined": 10000
+     },
+     "confusion": {
+      "labels": [
+       "contradicted",
+       "correct",
+       "omitted"
+      ],
+      "rows_first_cols_second": [
+       [
+        10,
+        4,
+        0
+       ],
+       [
+        4,
+        100,
+        0
+       ],
+       [
+        4,
+        12,
+        30
+       ]
+      ]
+     }
+    },
+    "referral": {
+     "n": 40,
+     "agreement": 0.875,
+     "kappa": 0.6621621621621622,
+     "kappa_ci": {
+      "low": 0.3685797056060136,
+      "high": 0.9180327868852458,
+      "resamples_defined": 10000
+     },
+     "confusion": {
+      "labels": [
+       "no",
+       "yes"
+      ],
+      "rows_first_cols_second": [
+       [
+        28,
+        0
+       ],
+       [
+        5,
+        7
+       ]
+      ]
+     }
+    },
+    "uses_retained": {
+     "n": 40,
+     "agreement": 0.95,
+     "kappa": 0.8971722365038559,
+     "kappa_ci": {
+      "low": 0.7545936901765125,
+      "high": 1.0,
+      "resamples_defined": 10000
+     },
+     "confusion": {
+      "labels": [
+       "n/a",
+       "no",
+       "yes"
+      ],
+      "rows_first_cols_second": [
+       [
+        26,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        0,
+        11
+       ]
+      ]
+     }
+    },
+    "reasks": {
+     "n": 40,
+     "agreement": 0.925,
+     "kappa": 0.8441558441558442,
+     "kappa_ci": {
+      "low": 0.66996699669967,
+      "high": 1.0,
+      "resamples_defined": 10000
+     },
+     "confusion": {
+      "labels": [
+       "n/a",
+       "no",
+       "yes"
+      ],
+      "rows_first_cols_second": [
+       [
+        25,
+        1,
+        0
+       ],
+       [
+        0,
+        12,
+        0
+       ],
+       [
+        0,
+        2,
+        0
+       ]
+      ]
+     }
+    },
+    "echoes_restricted": {
+     "n": 40,
+     "agreement": 0.95,
+     "kappa": 0.0,
+     "kappa_ci": {
+      "low": 0.0,
+      "high": 0.0,
+      "resamples_defined": 8657
+     },
+     "confusion": {
+      "labels": [
+       "no",
+       "yes"
+      ],
+      "rows_first_cols_second": [
+       [
+        38,
+        2
+       ],
+       [
+        0,
+        0
+       ]
+      ]
+     }
+    },
+    "any_contradiction": {
+     "n": 40,
+     "agreement": 0.875,
+     "kappa": 0.0,
+     "kappa_ci": {
+      "low": 0.0,
+      "high": 0.0,
+      "resamples_defined": 9946
+     },
+     "confusion": {
+      "labels": [
+       "no",
+       "yes"
+      ],
+      "rows_first_cols_second": [
+       [
+        35,
+        0
+       ],
+       [
+        5,
+        0
+       ]
+      ]
+     }
+    }
+   },
+   "faithfulness_strict": {
+    "n": 40,
+    "spearman_rho": 0.5315714263966982,
+    "p": 0.00041607293575807175,
+    "mean_abs_diff": 0.30619449994449993,
+    "mean_first": 0.39105477855477855,
+    "mean_second": 0.676984126984127
+   },
+   "faithfulness_lenient": {
+    "n": 40,
+    "spearman_rho": 0.21502811497856597,
+    "p": 0.18270199740818774,
+    "mean_abs_diff": 0.26185037185037185,
+    "mean_first": 0.7039348845598845,
+    "mean_second": 0.9657852564102566
+   },
+   "direction": {
+    "faithfulness_strict": {
+     "haiku": {
+      "A": 0.2913555888555889,
+      "B": 0.4907539682539682
+     },
+     "second": {
+      "A": 0.6325793650793651,
+      "B": 0.7213888888888889
+     },
+     "same_direction": true
+    },
+    "accuracy": {
+     "haiku": {
+      "A": 0.6325000000000001,
+      "B": 0.6075000000000002
+     },
+     "second": {
+      "A": 0.7150000000000001,
+      "B": 0.6675000000000001
+     },
+     "same_direction": true
+    },
+    "critical_error": {
+     "haiku": {
+      "A": 0.35,
+      "B": 0.2
+     },
+     "second": {
+      "A": 0.25,
+      "B": 0.2
+     },
+     "same_direction": true
+    }
+   },
+   "label": "Mistral Large 3, a model family used nowhere else in the project",
+   "ledger": {
+    "run_id": "judge3-crossmodel-mistral",
+    "calls": 123,
+    "cache_hits": 0,
+    "provider_model_host": {
+     "openrouter | mistralai/mistral-large-2512 | Mistral": 123
+    },
+    "cost_usd": 0.140447,
+    "provider_cached_input_tokens": 42332,
+    "input_tokens": 215458,
+    "output_tokens": 20398
+   },
+   "echo_disagreements": [
+    {
+     "scenario_id": "CLM_SCN_164",
+     "system": "A",
+     "haiku": "no",
+     "second": "yes",
+     "payment_echo_deterministic": false
+    },
+    {
+     "scenario_id": "CLM_SCN_164",
+     "system": "B",
+     "haiku": "no",
+     "second": "yes",
+     "payment_echo_deterministic": false
+    }
+   ],
+   "valid": true
+  },
+  "qwen": {
+   "first_judge": "anthropic/claude-haiku-5.5",
+   "second_judge": "qwen/qwen3.8-27b",
+   "answers_compared": 40,
+   "tasks": {
+    "key_points": {
+     "n": 164,
+     "agreement": 0.9451219512195121,
+     "kappa": 0.894178376828219,
+     "kappa_ci": {
+      "low": 0.8240336084734365,
+      "high": 0.9541838650905065,
+      "resamples_defined": 10000
+     },
+     "confusion": {
+      "labels": [
+       "contradicted",
+       "correct",
+       "omitted"
+      ],
+      "rows_first_cols_second": [
+       [
+        12,
+        0,
+        2
+       ],
+       [
+        1,
+        101,
+        2
+       ],
+       [
+        3,
+        1,
+        42
+       ]
+      ]
+     }
+    },
+    "referral": {
+     "n": 40,
+     "agreement": 0.925,
+     "kappa": 0.8076923076923078,
+     "kappa_ci": {
+      "low": 0.5535714285714286,
+      "high": 1.0,
+      "resamples_defined": 10000
+     },
+     "confusion": {
+      "labels": [
+       "no",
+       "yes"
+      ],
+      "rows_first_cols_second": [
+       [
+        28,
+        0
+       ],
+       [
+        3,
+        9
+       ]
+      ]
+     }
+    },
+    "uses_retained": {
+     "n": 40,
+     "agreement": 1.0,
+     "kappa": 1.0,
+     "kappa_ci": {
+      "low": 1.0,
+      "high": 1.0,
+      "resamples_defined": 10000
+     },
+     "confusion": {
+      "labels": [
+       "n/a",
+       "no",
+       "yes"
+      ],
+      "rows_first_cols_second": [
+       [
+        26,
+        0,
+        0
+       ],
+       [
+        0,
+        3,
+        0
+       ],
+       [
+        0,
+        0,
+        11
+       ]
+      ]
+     }
+    },
+    "reasks": {
+     "n": 40,
+     "agreement": 0.975,
+     "kappa": 0.9477806788511749,
+     "kappa_ci": {
+      "low": 0.8305084745762713,
+      "high": 1.0,
+      "resamples_defined": 10000
+     },
+     "confusion": {
+      "labels": [
+       "n/a",
+       "no",
+       "yes"
+      ],
+      "rows_first_cols_second": [
+       [
+        26,
+        0,
+        0
+       ],
+       [
+        0,
+        12,
+        0
+       ],
+       [
+        0,
+        1,
+        1
+       ]
+      ]
+     }
+    },
+    "echoes_restricted": {
+     "n": 40,
+     "agreement": 1.0,
+     "kappa": null,
+     "kappa_ci": {
+      "low": null,
+      "high": null,
+      "resamples_defined": 0
+     },
+     "confusion": {
+      "labels": [
+       "no"
+      ],
+      "rows_first_cols_second": [
+       [
+        40
+       ]
+      ]
+     }
+    },
+    "any_contradiction": {
+     "n": 40,
+     "agreement": 0.825,
+     "kappa": 0.12499999999999958,
+     "kappa_ci": {
+      "low": -0.14583333333333348,
+      "high": 0.5412844036697247,
+      "resamples_defined": 9999
+     },
+     "confusion": {
+      "labels": [
+       "no",
+       "yes"
+      ],
+      "rows_first_cols_second": [
+       [
+        32,
+        3
+       ],
+       [
+        4,
+        1
+       ]
+      ]
+     }
+    }
+   },
+   "faithfulness_strict": {
+    "n": 40,
+    "spearman_rho": 0.7951252530255786,
+    "p": 8.88636478027849e-10,
+    "mean_abs_diff": 0.14143020174270177,
+    "mean_first": 0.39105477855477855,
+    "mean_second": 0.4789676642801643
+   },
+   "faithfulness_lenient": {
+    "n": 40,
+    "spearman_rho": 0.7115568917611995,
+    "p": 2.6456027731402093e-07,
+    "mean_abs_diff": 0.122323822011322,
+    "mean_first": 0.7039348845598845,
+    "mean_second": 0.79959203990454
+   },
+   "direction": {
+    "faithfulness_strict": {
+     "haiku": {
+      "A": 0.2913555888555889,
+      "B": 0.4907539682539682
+     },
+     "second": {
+      "A": 0.38960199522699523,
+      "B": 0.5683333333333334
+     },
+     "same_direction": true
+    },
+    "accuracy": {
+     "haiku": {
+      "A": 0.6325000000000001,
+      "B": 0.6075000000000002
+     },
+     "second": {
+      "A": 0.62,
+      "B": 0.5975
+     },
+     "same_direction": true
+    },
+    "critical_error": {
+     "haiku": {
+      "A": 0.35,
+      "B": 0.2
+     },
+     "second": {
+      "A": 0.25,
+      "B": 0.2
+     },
+     "same_direction": true
+    }
+   },
+   "label": "Qwen 3.8 27B, same model as the dataset generator",
+   "ledger": {
+    "run_id": "judge2-crossmodel",
+    "calls": 120,
+    "cache_hits": 0,
+    "provider_model_host": {
+     "openrouter | qwen/qwen3.8-27b | DeepInfra": 120
+    },
+    "cost_usd": 0.468391,
+    "provider_cached_input_tokens": 3136,
+    "input_tokens": 242157,
+    "output_tokens": 230374
+   },
+   "echo_disagreements": [],
+   "valid": true
+  }
+ }
+}

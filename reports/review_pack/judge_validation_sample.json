@@ -1,0 +1,120 @@
+{
+ "purpose": "judge validation (final brief 7.1), blind",
+ "run": "20261122-2349_e5e1ea7_p4main",
+ "seed": 7005,
+ "population": "test split with complete A and B judge records (178 scenarios)",
+ "strata": {
+  "Fire, Arson & Spontaneous Combustion | escalation": {
+   "population": 7,
+   "sampled": 1
+  },
+  "Fire, Arson & Spontaneous Combustion | self-service": {
+   "population": 11,
+   "sampled": 1
+  },
+  "Glass & Windscreen | escalation": {
+   "population": 8,
+   "sampled": 1
+  },
+  "Glass & Windscreen | self-service": {
+   "population": 17,
+   "sampled": 2
+  },
+  "Single & Multi-Vehicle Collisions | escalation": {
+   "population": 26,
+   "sampled": 3
+  },
+  "Single & Multi-Vehicle Collisions | self-service": {
+   "population": 37,
+   "sampled": 4
+  },
+  "Theft, Attempted Theft & Vandalism | escalation": {
+   "population": 12,
+   "sampled": 1
+  },
+  "Theft, Attempted Theft & Vandalism | self-service": {
+   "population": 20,
+   "sampled": 2
+  },
+  "Uninsured & Foreign Third-Party Incidents | escalation": {
+   "population": 7,
+   "sampled": 1
+  },
+  "Uninsured & Foreign Third-Party Incidents | self-service": {
+   "population": 11,
+   "sampled": 1
+  },
+  "Weather, Flood & Natural Perils | escalation": {
+   "population": 8,
+   "sampled": 1
+  },
+  "Weather, Flood & Natural Perils | self-service": {
+   "population": 14,
+   "sampled": 2
+  }
+ },
+ "scenarios": [
+  "CLM_SCN_006",
+  "CLM_SCN_027",
+  "CLM_SCN_043",
+  "CLM_SCN_049",
+  "CLM_SCN_073",
+  "CLM_SCN_089",
+  "CLM_SCN_093",
+  "CLM_SCN_101",
+  "CLM_SCN_112",
+  "CLM_SCN_114",
+  "CLM_SCN_116",
+  "CLM_SCN_121",
+  "CLM_SCN_130",
+  "CLM_SCN_161",
+  "CLM_SCN_164",
+  "CLM_SCN_175",
+  "CLM_SCN_176",
+  "CLM_SCN_177",
+  "CLM_SCN_183",
+  "CLM_SCN_193"
+ ],
+ "answer_ids": [
+  "R01",
+  "R02",
+  "R03",
+  "R04",
+  "R05",
+  "R06",
+  "R07",
+  "R08",
+  "R09",
+  "R10",
+  "R11",
+  "R12",
+  "R13",
+  "R14",
+  "R15",
+  "R16",
+  "R17",
+  "R18",
+  "R19",
+  "R20",
+  "R21",
+  "R22",
+  "R23",
+  "R24",
+  "R25",
+  "R26",
+  "R27",
+  "R28",
+  "R29",
+  "R30",
+  "R31",
+  "R32",
+  "R33",
+  "R34",
+  "R35",
+  "R36",
+  "R37",
+  "R38",
+  "R39",
+  "R40"
+ ]
+}

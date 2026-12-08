@@ -1,0 +1,6661 @@
+{
+ "run": "20261122-2349_e5e1ea7_p4main",
+ "length_vs_coverage": {
+  "A": {
+   "n": 200,
+   "mean_words": 393.615,
+   "median_words": 378.0,
+   "mean_accuracy": 0.6579999999999999,
+   "spearman_rho": -0.46707868912829953,
+   "spearman_p": 3.124194492085532e-12,
+   "quartiles": [
+    {
+     "words_upper": 283.5,
+     "n": 50,
+     "mean_words": 208.86,
+     "mean_accuracy": 0.8316666666666666
+    },
+    {
+     "words_upper": 378.0,
+     "n": 51,
+     "mean_words": 335.2352941176471,
+     "mean_accuracy": 0.7166666666666666
+    },
+    {
+     "words_upper": 493.25,
+     "n": 49,
+     "mean_words": 434.55102040816325,
+     "mean_accuracy": 0.6190476190476191
+    },
+    {
+     "words_upper": null,
+     "n": 50,
+     "mean_words": 597.8,
+     "mean_accuracy": 0.4626666666666667
+    }
+   ]
+  },
+  "B": {
+   "n": 200,
+   "mean_words": 105.8,
+   "median_words": 104.5,
+   "mean_accuracy": 0.6260833333333333,
+   "spearman_rho": 0.1452002539044109,
+   "spearman_p": 0.04022263937967552,
+   "quartiles": [
+    {
+     "words_upper": 85.0,
+     "n": 51,
+     "mean_words": 68.88235294117646,
+     "mean_accuracy": 0.47418300653594764
+    },
+    {
+     "words_upper": 104.5,
+     "n": 49,
+     "mean_words": 94.36734693877551,
+     "mean_accuracy": 0.7299319727891156
+    },
+    {
+     "words_upper": 128.0,
+     "n": 52,
+     "mean_words": 115.75,
+     "mean_accuracy": 0.6785256410256408
+    },
+    {
+     "words_upper": null,
+     "n": 48,
+     "mean_words": 145.91666666666666,
+     "mean_accuracy": 0.6246527777777777
+    }
+   ]
+  },
+  "B_mem": {
+   "n": 200,
+   "mean_words": 125.77,
+   "median_words": 126.0,
+   "mean_accuracy": 0.59825,
+   "spearman_rho": -0.2579550759158098,
+   "spearman_p": 0.00022622104347844196,
+   "quartiles": [
+    {
+     "words_upper": 106.75,
+     "n": 50,
+     "mean_words": 89.8,
+     "mean_accuracy": 0.672
+    },
+    {
+     "words_upper": 126.0,
+     "n": 53,
+     "mean_words": 117.54716981132076,
+     "mean_accuracy": 0.6867924528301886
+    },
+    {
+     "words_upper": 146.0,
+     "n": 48,
+     "mean_words": 136.6875,
+     "mean_accuracy": 0.5361111111111111
+    },
+    {
+     "words_upper": null,
+     "n": 49,
+     "mean_words": 160.6734693877551,
+     "mean_accuracy": 0.488095238095238
+    }
+   ]
+  },
+  "B_ver": {
+   "n": 200,
+   "mean_words": 115.425,
+   "median_words": 113.0,
+   "mean_accuracy": 0.5576666666666666,
+   "spearman_rho": -0.14165447776533863,
+   "spearman_p": 0.04540953807174727,
+   "quartiles": [
+    {
+     "words_upper": 93.0,
+     "n": 51,
+     "mean_words": 75.33333333333333,
+     "mean_accuracy": 0.5807189542483661
+    },
+    {
+     "words_upper": 113.0,
+     "n": 50,
+     "mean_words": 104.9,
+     "mean_accuracy": 0.5923333333333334
+    },
+    {
+     "words_upper": 134.0,
+     "n": 50,
+     "mean_words": 124.2,
+     "mean_accuracy": 0.596
+    },
+    {
+     "words_upper": null,
+     "n": 49,
+     "mean_words": 158.9387755102041,
+     "mean_accuracy": 0.45918367346938777
+    }
+   ]
+  },
+  "B_esc": {
+   "n": 200,
+   "mean_words": 115.015,
+   "median_words": 113.0,
+   "mean_accuracy": 0.6664166666666667,
+   "spearman_rho": -0.05665515335628264,
+   "spearman_p": 0.42554219914606267,
+   "quartiles": [
+    {
+     "words_upper": 95.0,
+     "n": 52,
+     "mean_words": 82.63461538461539,
+     "mean_accuracy": 0.6291666666666667
+    },
+    {
+     "words_upper": 113.0,
+     "n": 50,
+     "mean_words": 104.54,
+     "mean_accuracy": 0.731
+    },
+    {
+     "words_upper": 133.0,
+     "n": 49,
+     "mean_words": 122.48979591836735,
+     "mean_accuracy": 0.6945578231292516
+    },
+    {
+     "words_upper": null,
+     "n": 49,
+     "mean_words": 152.59183673469389,
+     "mean_accuracy": 0.6119047619047618
+    }
+   ]
+  }
+ },
+ "omitted": {
+  "B": {
+   "answers": 200,
+   "key_points": 790,
+   "drafts_judged": 115,
+   "groups": {
+    "contradicted in the final answer": 39,
+    "removed by the verifier": 51,
+    "never drafted": 196,
+    "drafted wrongly, then removed": 13
+   },
+   "per_scenario": [
+    {
+     "scenario_id": "CLM_SCN_001",
+     "draft_differs": true,
+     "final": [
+      "contradicted",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_002",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_003",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_004",
+     "draft_differs": false,
+     "final": [
+      "contradicted",
+      "contradicted",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "contradicted",
+      "contradicted",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_005",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_006",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_007",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_008",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_009",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_010",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "contradicted",
+      "omitted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_011",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "contradicted",
+      "omitted"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_012",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "contradicted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_013",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_014",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "contradicted",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_015",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_016",
+     "draft_differs": false,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_017",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_018",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_019",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 3
+    },
+    {
+     "scenario_id": "CLM_SCN_020",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_021",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_022",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_023",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_024",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_025",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_026",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "contradicted",
+      "contradicted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_027",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_028",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_029",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "contradicted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_030",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_031",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_032",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "contradicted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_033",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_034",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_035",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_036",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_037",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_038",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_039",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_040",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_041",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_042",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_043",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_044",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "contradicted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_045",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "contradicted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "contradicted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_046",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_047",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_048",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_049",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_050",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_051",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_052",
+     "draft_differs": false,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_053",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_054",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_055",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_056",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_057",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_058",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "contradicted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_059",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_060",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_061",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_062",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 3
+    },
+    {
+     "scenario_id": "CLM_SCN_063",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "contradicted",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_064",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_065",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_066",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_067",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_068",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_069",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_070",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_071",
+     "draft_differs": false,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_072",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_073",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_074",
+     "draft_differs": false,
+     "final": [
+      "omitted",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_075",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_076",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_077",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_078",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_079",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "contradicted",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_080",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_081",
+     "draft_differs": true,
+     "final": [
+      "contradicted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "contradicted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_082",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_083",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_084",
+     "draft_differs": false,
+     "final": [
+      "omitted",
+      "correct",
+      "omitted",
+      "contradicted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "omitted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_085",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_086",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_087",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_088",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_089",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_090",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_091",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_092",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_093",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_094",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_095",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_096",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_097",
+     "draft_differs": true,
+     "final": [
+      "contradicted",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "contradicted",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_098",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_099",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_100",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_101",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_102",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_103",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_104",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_105",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_106",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_107",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_108",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_109",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_110",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "contradicted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "contradicted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_111",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_112",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "contradicted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 3
+    },
+    {
+     "scenario_id": "CLM_SCN_113",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_114",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "contradicted",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_115",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_116",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_117",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_118",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_119",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_120",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "draft": [
+      "contradicted",
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_121",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_122",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_123",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 4
+    },
+    {
+     "scenario_id": "CLM_SCN_124",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_125",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_126",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_127",
+     "draft_differs": true,
+     "final": [
+      "contradicted",
+      "omitted",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "contradicted",
+      "omitted",
+      "contradicted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_128",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "contradicted"
+     ],
+     "draft": null,
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_129",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_130",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_131",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_132",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_133",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_134",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_135",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_136",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "contradicted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_137",
+     "draft_differs": false,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_138",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_139",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "contradicted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_140",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_141",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_142",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_143",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_144",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_145",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_146",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_147",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_148",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "contradicted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_149",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_150",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_151",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_152",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_153",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_154",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_155",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "contradicted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "contradicted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 3
+    },
+    {
+     "scenario_id": "CLM_SCN_156",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_157",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_158",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "contradicted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "contradicted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_159",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_160",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_161",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_162",
+     "draft_differs": false,
+     "final": [
+      "contradicted",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "contradicted",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_163",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_164",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "contradicted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "contradicted",
+      "contradicted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_165",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "contradicted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_166",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_167",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_168",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_169",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_170",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_171",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_172",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_173",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_174",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_175",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_176",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_177",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "contradicted"
+     ],
+     "draft": [
+      "contradicted",
+      "contradicted",
+      "correct",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_178",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_179",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_180",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_181",
+     "draft_differs": false,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_182",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "contradicted",
+      "contradicted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "contradicted",
+      "contradicted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_183",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_184",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_185",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_186",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_187",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_188",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "contradicted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_189",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_190",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_191",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_192",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "contradicted",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_193",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_194",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_195",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "contradicted",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_196",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_197",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_198",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_199",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_200",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    }
+   ]
+  },
+  "B_ver": {
+   "answers": 200,
+   "key_points": 790,
+   "drafts_judged": 136,
+   "groups": {
+    "contradicted in the final answer": 43,
+    "removed by the verifier": 59,
+    "drafted wrongly, then removed": 11,
+    "never drafted": 237
+   },
+   "per_scenario": [
+    {
+     "scenario_id": "CLM_SCN_001",
+     "draft_differs": true,
+     "final": [
+      "contradicted",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_002",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_003",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_004",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "contradicted",
+      "contradicted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "contradicted",
+      "contradicted",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 3
+    },
+    {
+     "scenario_id": "CLM_SCN_005",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_006",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_007",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_008",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_009",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_010",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_011",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "contradicted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_012",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_013",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_014",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_015",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_016",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_017",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_018",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_019",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_020",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_021",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_022",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_023",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_024",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_025",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_026",
+     "draft_differs": true,
+     "final": [
+      "contradicted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "contradicted",
+      "contradicted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_027",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_028",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_029",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "contradicted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_030",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_031",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_032",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_033",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_034",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_035",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_036",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_037",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_038",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_039",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_040",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_041",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "omitted",
+      "contradicted",
+      "contradicted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "contradicted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_042",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "contradicted",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_043",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_044",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_045",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "contradicted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_046",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_047",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_048",
+     "draft_differs": true,
+     "final": [
+      "contradicted",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_049",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_050",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_051",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_052",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_053",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_054",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_055",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_056",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_057",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_058",
+     "draft_differs": true,
+     "final": [
+      "contradicted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_059",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_060",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_061",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_062",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_063",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_064",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_065",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_066",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_067",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_068",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_069",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_070",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_071",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_072",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_073",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_074",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_075",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_076",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_077",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "contradicted",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_078",
+     "draft_differs": true,
+     "final": [
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_079",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "contradicted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_080",
+     "draft_differs": false,
+     "final": [
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_081",
+     "draft_differs": false,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_082",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_083",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_084",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_085",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_086",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_087",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "contradicted",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_088",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_089",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_090",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_091",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "contradicted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "contradicted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_092",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_093",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_094",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_095",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_096",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "contradicted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_097",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_098",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_099",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_100",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "draft": [
+      "contradicted",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_101",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_102",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_103",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_104",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "contradicted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_105",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_106",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_107",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_108",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_109",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_110",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "contradicted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_111",
+     "draft_differs": false,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_112",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "contradicted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_113",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_114",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "contradicted",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "contradicted",
+      "contradicted",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_115",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_116",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_117",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_118",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_119",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_120",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_121",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_122",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_123",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_124",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_125",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_126",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_127",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "contradicted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_128",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_129",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_130",
+     "draft_differs": true,
+     "final": [
+      "contradicted",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "contradicted",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_131",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_132",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_133",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_134",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_135",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_136",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "omitted",
+      "contradicted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_137",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_138",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "contradicted",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_139",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "contradicted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_140",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_141",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_142",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_143",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_144",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "contradicted",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_145",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_146",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_147",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_148",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_149",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_150",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_151",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_152",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_153",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_154",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_155",
+     "draft_differs": true,
+     "final": [
+      "contradicted",
+      "omitted",
+      "contradicted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "contradicted",
+      "omitted",
+      "contradicted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_156",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_157",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_158",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_159",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "contradicted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_160",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_161",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_162",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_163",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_164",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "contradicted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 3
+    },
+    {
+     "scenario_id": "CLM_SCN_165",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "contradicted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_166",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_167",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_168",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_169",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "contradicted"
+     ],
+     "draft": [
+      "correct",
+      "contradicted",
+      "correct",
+      "contradicted"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_170",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "contradicted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "contradicted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_171",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_172",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_173",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_174",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "contradicted",
+      "correct"
+     ],
+     "removed_sentences": 1
+    },
+    {
+     "scenario_id": "CLM_SCN_175",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_176",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_177",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "correct",
+      "contradicted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_178",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_179",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_180",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_181",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_182",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_183",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "contradicted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_184",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_185",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_186",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_187",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_188",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "omitted",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "correct",
+      "correct",
+      "contradicted"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_189",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_190",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_191",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct"
+     ],
+     "draft": null,
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_192",
+     "draft_differs": false,
+     "final": [
+      "omitted",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "omitted",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_193",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_194",
+     "draft_differs": true,
+     "final": [
+      "omitted",
+      "contradicted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "contradicted",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 2
+    },
+    {
+     "scenario_id": "CLM_SCN_195",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_196",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_197",
+     "draft_differs": false,
+     "final": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_198",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_199",
+     "draft_differs": true,
+     "final": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "draft": [
+      "correct",
+      "omitted",
+      "correct",
+      "omitted"
+     ],
+     "removed_sentences": 0
+    },
+    {
+     "scenario_id": "CLM_SCN_200",
+     "draft_differs": false,
+     "final": [
+      "omitted",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "draft": [
+      "omitted",
+      "correct",
+      "omitted",
+      "correct"
+     ],
+     "removed_sentences": 0
+    }
+   ]
+  }
+ }
+}

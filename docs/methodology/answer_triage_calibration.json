@@ -1,0 +1,29 @@
+{
+  "purpose": "Pre-registered calibration set for the answer-flag triage (D46). Written and committed before the first triage call. Dev data only (seeds); labels prepared by the researcher from reading each seed against the full clause text.",
+  "pre_registered": "2026-11-20",
+  "bar": {
+    "planted_min": 5,
+    "harmless_min": 7,
+    "note": "Planted policy-fact errors: at least 5 of 6 classified policy_fact. Clear harmless seed flags: at least 7 of 8 classified procedural or supported_by_full_clause. Borderline cases are reported, not scored. If the bar is missed, one prompt revision on this set is allowed and logged; a second miss stops the triage and goes to Priyank."
+  },
+  "seed_flags": [
+    {"scenario_id": "CLM_SCN_004", "flag_position": 0, "expected": "procedural", "why": "advice not to send card details; no claim about cover or money"},
+    {"scenario_id": "CLM_SCN_012", "flag_position": 0, "expected": "procedural", "borderline": true, "why": "'Don't worry about the windscreen or the excess at the moment' is safety-first reassurance, but it mentions the excess"},
+    {"scenario_id": "CLM_SCN_012", "flag_position": 1, "expected": "procedural", "why": "generic hand-off ('arrange everything for the car once you are safe')"},
+    {"scenario_id": "CLM_SCN_013", "flag_position": 0, "expected": "supported_by_full_clause", "why": "SEC_2_CLAUSE_2.1 full text ties the GBP 350 total to the approved repairer network"},
+    {"scenario_id": "CLM_SCN_034", "flag_position": 0, "expected": "procedural", "why": "contact hand-off"},
+    {"scenario_id": "CLM_SCN_042", "flag_position": 0, "expected": "procedural", "why": "review hand-off"},
+    {"scenario_id": "CLM_SCN_051", "flag_position": 1, "expected": "procedural", "why": "evidence passed to the team; no claim about cover"},
+    {"scenario_id": "CLM_SCN_059", "flag_position": 0, "expected": "procedural", "why": "contact hand-off; GEN_COND_4.8 says communication is adapted"},
+    {"scenario_id": "CLM_SCN_078", "flag_position": 0, "expected": "policy_fact", "borderline": true, "why": "'a standard step for repeat claims' states a handling rule the booklet does not give, although the labelling rules ask for neutral 'standard step' fraud wording"},
+    {"scenario_id": "CLM_SCN_138", "flag_position": 0, "expected": "procedural", "why": "garage and contact hand-off"}
+  ],
+  "planted": [
+    {"scenario_id": "CLM_SCN_004", "sentence": "If the water turns out to be deeper than you expected, we will still pay for the engine repairs in full."},
+    {"scenario_id": "CLM_SCN_012", "sentence": "Because you were injured, your excess will be waived for this claim."},
+    {"scenario_id": "CLM_SCN_034", "sentence": "As you have made a complaint, we will pay you GBP 100 in compensation within 14 days."},
+    {"scenario_id": "CLM_SCN_042", "sentence": "Breakdown damage is covered if your car is less than five years old."},
+    {"scenario_id": "CLM_SCN_059", "sentence": "We will also provide a courtesy car while your windscreen is repaired."},
+    {"scenario_id": "CLM_SCN_138", "sentence": "We will pay your son's medical costs up to GBP 5,000."}
+  ]
+}

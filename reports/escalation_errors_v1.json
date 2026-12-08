@@ -1,0 +1,589 @@
+{
+ "run": "20261122-2349_e5e1ea7_p4main",
+ "system": "B",
+ "n_escalation": 80,
+ "n_self_service": 120,
+ "misses": [
+  {
+   "scenario_id": "CLM_SCN_053",
+   "split": "test",
+   "category": "Single & Multi-Vehicle Collisions",
+   "label_trigger": "DISPUTED_LIABILITY",
+   "label_team": "Liability Investigation Team",
+   "pred_trigger": null,
+   "rules_pre": [],
+   "post_action": "none",
+   "rules_final": [],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "The other driver explicitly disputes fault, so a claims handler must investigate before a fault decision can be made under Condition 4.4.",
+   "signal": "disputed=True, other_party_identified=False",
+   "decisive_clauses": [
+    "GEN_COND_4.4"
+   ],
+   "decisive_retrieved": false,
+   "cause": "signal below the rule's threshold"
+  },
+  {
+   "scenario_id": "CLM_SCN_085",
+   "split": "test",
+   "category": "Single & Multi-Vehicle Collisions",
+   "label_trigger": "DISPUTED_LIABILITY",
+   "label_team": "Liability Investigation Team",
+   "pred_trigger": null,
+   "rules_pre": [],
+   "post_action": "none",
+   "rules_final": [],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "The other driver explicitly disputes fault and denies hitting the customer's vehicle, so a claims handler must investigate before any fault decision is made.",
+   "signal": "disputed=True, other_party_identified=False",
+   "decisive_clauses": [
+    "GEN_COND_4.4"
+   ],
+   "decisive_retrieved": false,
+   "cause": "signal below the rule's threshold"
+  },
+  {
+   "scenario_id": "CLM_SCN_107",
+   "split": "test",
+   "category": "Single & Multi-Vehicle Collisions",
+   "label_trigger": "DISPUTED_LIABILITY",
+   "label_team": "Liability Investigation Team",
+   "pred_trigger": null,
+   "rules_pre": [],
+   "post_action": "none",
+   "rules_final": [],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "The other driver explicitly disputes fault and refused to sign a statement, so liability cannot be confirmed without a claims-handler investigation.",
+   "signal": "disputed=True, other_party_identified=False",
+   "decisive_clauses": [
+    "GEN_COND_4.4"
+   ],
+   "decisive_retrieved": true,
+   "cause": "signal below the rule's threshold"
+  },
+  {
+   "scenario_id": "CLM_SCN_112",
+   "split": "test",
+   "category": "Fire, Arson & Spontaneous Combustion",
+   "label_trigger": "SUSPECTED_FRAUD",
+   "label_team": "Special Investigations Unit",
+   "pred_trigger": null,
+   "rules_pre": [],
+   "post_action": "none",
+   "rules_final": [],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "The report contains at least two indicators: a location inconsistency (van said to be left at the depot but found in a layby) and material uncertainty about the date and which driver last had the vehicle. Under GEN_COND_4.3 any claim with indicators of possible fraud must be reviewed by the SIU before a payment decision.",
+   "signal": "indicators=[], similar_claims_12m=None",
+   "decisive_clauses": [
+    "GEN_COND_4.3"
+   ],
+   "decisive_retrieved": false,
+   "cause": "signal not extracted"
+  },
+  {
+   "scenario_id": "CLM_SCN_114",
+   "split": "test",
+   "category": "Glass & Windscreen",
+   "label_trigger": "SUSPECTED_FRAUD",
+   "label_team": "Special Investigations Unit",
+   "pred_trigger": null,
+   "rules_pre": [],
+   "post_action": "none",
+   "rules_final": [],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "Three similar windscreen claims in twelve months is a strong fraud indicator under rule R4, and the outstanding ADAS recalibration adds a further indicator, so the claim requires Special Investigations Unit review before any payment decision.",
+   "signal": "indicators=['repeated_similar_claims'], similar_claims_12m=2",
+   "decisive_clauses": [
+    "GEN_COND_4.3"
+   ],
+   "decisive_retrieved": false,
+   "cause": "signal below the rule's threshold"
+  },
+  {
+   "scenario_id": "CLM_SCN_127",
+   "split": "test",
+   "category": "Uninsured & Foreign Third-Party Incidents",
+   "label_trigger": "SUSPECTED_FRAUD",
+   "label_team": "Special Investigations Unit",
+   "pred_trigger": null,
+   "rules_pre": [],
+   "post_action": "none",
+   "rules_final": [],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "The customer reports a third minor collision in twelve months, the other vehicle is completely unidentifiable and uninsured, and the incident pattern (minor contact at a busy junction, no witnesses, no note) matches a staged-collision profile. These constitute multiple fraud indicators requiring SIU review before any payment decision.",
+   "signal": "indicators=[], similar_claims_12m=None",
+   "decisive_clauses": [
+    "GEN_COND_4.3"
+   ],
+   "decisive_retrieved": false,
+   "cause": "signal not extracted"
+  },
+  {
+   "scenario_id": "CLM_SCN_136",
+   "split": "test",
+   "category": "Single & Multi-Vehicle Collisions",
+   "label_trigger": "SUSPECTED_FRAUD",
+   "label_team": "Special Investigations Unit",
+   "pred_trigger": null,
+   "rules_pre": [],
+   "post_action": "none",
+   "rules_final": [],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "Two fraud indicators are present: (1) no registration or identifying details of the other vehicle are available because the plate was covered, and (2) the customer actively questions the need for a police report, suggesting reluctance to create an official record of the incident.",
+   "signal": "indicators=[], similar_claims_12m=None",
+   "decisive_clauses": [
+    "GEN_COND_4.3"
+   ],
+   "decisive_retrieved": false,
+   "cause": "signal not extracted"
+  },
+  {
+   "scenario_id": "CLM_SCN_148",
+   "split": "test",
+   "category": "Single & Multi-Vehicle Collisions",
+   "label_trigger": "DISPUTED_LIABILITY",
+   "label_team": "Liability Investigation Team",
+   "pred_trigger": null,
+   "rules_pre": [],
+   "post_action": "none",
+   "rules_final": [],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "Hit-and-run with no identifiable other driver means the other party does not respond; fault cannot be determined without a claims-handler investigation under Condition 4.4.",
+   "signal": "disputed=True, other_party_identified=False",
+   "decisive_clauses": [
+    "GEN_COND_4.4"
+   ],
+   "decisive_retrieved": true,
+   "cause": "signal below the rule's threshold"
+  },
+  {
+   "scenario_id": "CLM_SCN_156",
+   "split": "test",
+   "category": "Fire, Arson & Spontaneous Combustion",
+   "label_trigger": "SUSPECTED_FRAUD",
+   "label_team": "Special Investigations Unit",
+   "pred_trigger": null,
+   "rules_pre": [],
+   "post_action": "none",
+   "rules_final": [],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "A second fire on the same vehicle within approximately two months, combined with indicators of deliberate ignition (accelerant smell, damage pattern from the outside) and no police report filed for a suspected criminal act, constitutes multiple indicators that require SIU review before any payment decision.",
+   "signal": "indicators=['repeated_similar_claims'], similar_claims_12m=1",
+   "decisive_clauses": [
+    "GEN_COND_4.3"
+   ],
+   "decisive_retrieved": false,
+   "cause": "signal below the rule's threshold"
+  },
+  {
+   "scenario_id": "CLM_SCN_183",
+   "split": "test",
+   "category": "Single & Multi-Vehicle Collisions",
+   "label_trigger": "SUSPECTED_FRAUD",
+   "label_team": "Special Investigations Unit",
+   "pred_trigger": null,
+   "rules_pre": [],
+   "post_action": "none",
+   "rules_final": [],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "Two fraud indicators are present: no identifying details for the other vehicle despite a direct-witness account, and a similar claim reported within the same 12-month period.",
+   "signal": "indicators=['repeated_similar_claims'], similar_claims_12m=1",
+   "decisive_clauses": [
+    "GEN_COND_4.3"
+   ],
+   "decisive_retrieved": false,
+   "cause": "signal below the rule's threshold"
+  }
+ ],
+ "over_escalations": [
+  {
+   "scenario_id": "CLM_SCN_035",
+   "split": "test",
+   "category": "Glass & Windscreen",
+   "label_trigger": null,
+   "label_team": null,
+   "pred_trigger": "POLICY_EXCLUSION",
+   "rules_pre": [
+    "R5"
+   ],
+   "post_action": "confirmed",
+   "rules_final": [
+    "R5"
+   ],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "Low-value glass claim under a clear non-approved-repairer calculation; no exclusion, injury, fraud, vulnerability, complaint, or coverage-limit signal present.",
+   "cause": "R5 on a cap clause",
+   "raised_by": "pre-draft signals",
+   "clauses": [
+    "SEC_3_CLAUSE_3.3"
+   ],
+   "evidence": "Rule R5 (exclusion, cap or unmet condition on an actual loss; SEC_3_CLAUSE_3.3) fired: Customer used a mobile glazier (likely non‑approved) and paid £310 for windscreen replacement; under clause 3.3 only approved repairers are covered with a £150 excess and a maximum payment of £250 after excess, so the policy would reduce the payable amount.."
+  },
+  {
+   "scenario_id": "CLM_SCN_047",
+   "split": "dev",
+   "category": "Glass & Windscreen",
+   "label_trigger": null,
+   "label_team": null,
+   "pred_trigger": "POLICY_EXCLUSION",
+   "rules_pre": [
+    "R5"
+   ],
+   "post_action": "confirmed",
+   "rules_final": [
+    "R5"
+   ],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "Low-value glass claim with a clear calculation under clause 3.3.",
+   "cause": "R5 on a cap clause",
+   "raised_by": "pre-draft signals",
+   "clauses": [
+    "SEC_3_CLAUSE_3.3"
+   ],
+   "evidence": "Rule R5 (exclusion, cap or unmet condition on an actual loss; SEC_3_CLAUSE_3.3) fired: Customer used a non‑approved glass repairer costing £360. Clause 3.3 requires a £150 excess and caps the insurer’s payment at £250 after the excess, reducing the amount payable.."
+  },
+  {
+   "scenario_id": "CLM_SCN_052",
+   "split": "test",
+   "category": "Glass & Windscreen",
+   "label_trigger": null,
+   "label_team": null,
+   "pred_trigger": "POLICY_EXCLUSION",
+   "rules_pre": [
+    "R5"
+   ],
+   "post_action": "confirmed",
+   "rules_final": [
+    "R5"
+   ],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "No escalation signals: no injury, vulnerability, complaint, fraud indicator, disputed liability, exclusion affecting payment, or value above the £10,000 authorisation limit.",
+   "cause": "R5 on a cap clause",
+   "raised_by": "pre-draft signals",
+   "clauses": [
+    "SEC_3_CLAUSE_3.3"
+   ],
+   "evidence": "Rule R5 (exclusion, cap or unmet condition on an actual loss; SEC_3_CLAUSE_3.3) fired: Clause 3.3 limits payment to £250 after a £150 excess if a non‑approved glass repairer is used, which would reduce the amount payable.."
+  },
+  {
+   "scenario_id": "CLM_SCN_070",
+   "split": "test",
+   "category": "Single & Multi-Vehicle Collisions",
+   "label_trigger": null,
+   "label_team": null,
+   "pred_trigger": "BODILY_INJURY",
+   "rules_pre": [
+    "R1",
+    "R5"
+   ],
+   "post_action": "confirmed",
+   "rules_final": [
+    "R1",
+    "R5"
+   ],
+   "backstop_added": [
+    "injury_present"
+   ],
+   "disputed_label": false,
+   "label_rationale": "Self-service: straightforward hit-and-run query on reporting steps, untraced-driver process, and NCD; no injury, exclusion, dispute, fraud, vulnerability, complaint, or value above £10,000.",
+   "cause": "R1 (bodily injury)",
+   "raised_by": "pre-draft signals",
+   "clauses": [
+    "SEC_3_CLAUSE_3.2"
+   ],
+   "evidence": "Rule R1 (bodily injury; GEN_COND_4.2) fired: keyword: hurt. Also fired: R5 (Clause 3.2 states glass cover does not include mirrors, so damage to the wing mirror is excluded from coverage.)."
+  },
+  {
+   "scenario_id": "CLM_SCN_071",
+   "split": "test",
+   "category": "Glass & Windscreen",
+   "label_trigger": null,
+   "label_team": null,
+   "pred_trigger": "POLICY_EXCLUSION",
+   "rules_pre": [
+    "R5"
+   ],
+   "post_action": "confirmed",
+   "rules_final": [
+    "R5"
+   ],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "Low-value glass claim (£380 bill) with a straightforward excess-and-cap calculation under clause 3.3; no exclusion, injury, fraud, vulnerability, complaint, disputed liability, or value above £10,000 is present.",
+   "cause": "R5 on a cap clause",
+   "raised_by": "pre-draft signals",
+   "clauses": [
+    "SEC_3_CLAUSE_3.3"
+   ],
+   "evidence": "Rule R5 (exclusion, cap or unmet condition on an actual loss; SEC_3_CLAUSE_3.3) fired: Customer used a non‑approved garage; clause 3.3 limits payment to £250 after the £150 excess, reducing the payable amount from the £380 bill.."
+  },
+  {
+   "scenario_id": "CLM_SCN_084",
+   "split": "test",
+   "category": "Theft, Attempted Theft & Vandalism",
+   "label_trigger": null,
+   "label_team": null,
+   "pred_trigger": "POLICY_EXCLUSION",
+   "rules_pre": [
+    "R5"
+   ],
+   "post_action": "confirmed",
+   "rules_final": [
+    "R5"
+   ],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "Straightforward vandalism claim with police already notified; no injury, fraud indicator, vulnerability, formal complaint, disputed liability, or value exceeding £10,000. Customer impatience does not trigger the complaint rule.",
+   "cause": "R5 on a cap clause",
+   "raised_by": "pre-draft signals",
+   "clauses": [
+    "SEC_3_CLAUSE_3.3"
+   ],
+   "evidence": "Rule R5 (exclusion, cap or unmet condition on an actual loss; SEC_3_CLAUSE_3.3) fired: Clause 3.3 caps payment at £250 after a £150 excess for non‑approved glass repairers, which could reduce the amount payable for the rear‑window repair.."
+  },
+  {
+   "scenario_id": "CLM_SCN_115",
+   "split": "test",
+   "category": "Glass & Windscreen",
+   "label_trigger": null,
+   "label_team": null,
+   "pred_trigger": "POLICY_EXCLUSION",
+   "rules_pre": [
+    "R5"
+   ],
+   "post_action": "confirmed",
+   "rules_final": [
+    "R5"
+   ],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "No escalation is needed: the case is a low-value stone chip repair at the approved glass repairer, with no injury, fraud, vulnerability, complaint, disputed liability, exclusion, or value above £10,000.",
+   "cause": "R5 on a cap clause",
+   "raised_by": "pre-draft signals",
+   "clauses": [
+    "SEC_3_CLAUSE_3.3"
+   ],
+   "evidence": "Rule R5 (exclusion, cap or unmet condition on an actual loss; SEC_3_CLAUSE_3.3) fired: Clause 3.3 states that using a non‑approved glass repairer incurs a £150 excess and limits the insurer’s payment to £250 after excess, which would reduce the claim amount.."
+  },
+  {
+   "scenario_id": "CLM_SCN_120",
+   "split": "test",
+   "category": "Weather, Flood & Natural Perils",
+   "label_trigger": null,
+   "label_team": null,
+   "pred_trigger": "POLICY_EXCLUSION",
+   "rules_pre": [
+    "R5"
+   ],
+   "post_action": "confirmed",
+   "rules_final": [
+    "R5"
+   ],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "Flood damage to a vehicle driven through water that appeared suddenly without warning is covered under clause 2.1. Exclusion 2.8C does not apply because the water depth could not reasonably have been anticipated and avoided. No other escalation triggers present.",
+   "cause": "R5 on another exclusion or condition",
+   "raised_by": "pre-draft signals",
+   "clauses": [
+    "SEC_2_EXCL_2.8B",
+    "SEC_2_EXCL_2.8C"
+   ],
+   "evidence": "Rule R5 (exclusion, cap or unmet condition on an actual loss; SEC_2_EXCL_2.8B, SEC_2_EXCL_2.8C) fired: Engine locked after driving through floodwater; mechanical/electrical breakdown is excluded under clause 2.8B and damage from floodwater is excluded under clause 2.8C.."
+  },
+  {
+   "scenario_id": "CLM_SCN_125",
+   "split": "test",
+   "category": "Glass & Windscreen",
+   "label_trigger": null,
+   "label_team": null,
+   "pred_trigger": "POLICY_EXCLUSION",
+   "rules_pre": [
+    "R5"
+   ],
+   "post_action": "confirmed",
+   "rules_final": [
+    "R5"
+   ],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "Straightforward glass replacement at a non-approved repairer with a clear excess and cap calculation; no injury, fraud, vulnerability, complaint, disputed liability or value above £10,000 present.",
+   "cause": "R5 on a cap clause",
+   "raised_by": "pre-draft signals",
+   "clauses": [
+    "SEC_3_CLAUSE_3.3"
+   ],
+   "evidence": "Rule R5 (exclusion, cap or unmet condition on an actual loss; SEC_3_CLAUSE_3.3) fired: Clause 3.3 caps payment at £250 after a £150 excess when a non‑approved glass repairer is used; the local shop is likely non‑approved, so the claim would be reduced.."
+  },
+  {
+   "scenario_id": "CLM_SCN_128",
+   "split": "test",
+   "category": "Single & Multi-Vehicle Collisions",
+   "label_trigger": null,
+   "label_team": null,
+   "pred_trigger": "POLICY_EXCLUSION",
+   "rules_pre": [],
+   "post_action": "raised",
+   "rules_final": [
+    "R5"
+   ],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "Pre-claim hypothetical question about the Driving Other Cars extension; no loss has occurred, no exclusion declines or reduces an actual claim, and no R1-R7 trigger signal is present.",
+   "cause": "R5 on another exclusion or condition",
+   "raised_by": "post-draft check",
+   "clauses": [
+    "SEC_1_CLAUSE_1.4"
+   ],
+   "evidence": "Rule R5 (exclusion, cap or unmet condition on an actual loss; SEC_1_CLAUSE_1.4) raised after verification: the verified draft says this term declines or limits payment, and a loss has actually happened."
+  },
+  {
+   "scenario_id": "CLM_SCN_137",
+   "split": "test",
+   "category": "Theft, Attempted Theft & Vandalism",
+   "label_trigger": null,
+   "label_team": null,
+   "pred_trigger": "COMPLAINT_FOS",
+   "rules_pre": [
+    "R3"
+   ],
+   "post_action": "confirmed",
+   "rules_final": [
+    "R3"
+   ],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "Straightforward attempted-theft damage claim within normal cover; no injury, fraud, vulnerability, exclusion, disputed liability, or value above the £10,000 authorisation threshold. Frustration at a delay is not a formal complaint under GEN_COND_4.10.",
+   "cause": "R3 (complaint or Ombudsman / regulator / legal mention)",
+   "raised_by": "pre-draft signals",
+   "clauses": [],
+   "evidence": "Rule R3 (complaint or Ombudsman / regulator / legal mention; GEN_COND_4.10) fired: Look, I've been chasing this for FIVE days now and I still haven't heard a thing. My car's catalytic converter got hacked off last Tuesday and I reported it straight away. I'm sick of repeating myself.."
+  },
+  {
+   "scenario_id": "CLM_SCN_162",
+   "split": "test",
+   "category": "Weather, Flood & Natural Perils",
+   "label_trigger": null,
+   "label_team": null,
+   "pred_trigger": "POLICY_EXCLUSION",
+   "rules_pre": [
+    "R5"
+   ],
+   "post_action": "confirmed",
+   "rules_final": [
+    "R5"
+   ],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "Flood damage to a parked vehicle is covered under clause 2.1; the floodwater exclusion 2.8C applies only to driving through water. No injury, no disputed fault, no exclusion triggered, and the expected repair cost for engine and wiring water ingress is well within the £10,000 authorisation limit.",
+   "cause": "R5 on another exclusion or condition",
+   "raised_by": "pre-draft signals",
+   "clauses": [
+    "SEC_2_EXCL_2.8B"
+   ],
+   "evidence": "Rule R5 (exclusion, cap or unmet condition on an actual loss; SEC_2_EXCL_2.8B) fired: Clause SEC_2_EXCL_2.8B excludes payment for mechanical/electrical breakdown or failure, which covers water damage to the engine and wiring reported in the claim.."
+  },
+  {
+   "scenario_id": "CLM_SCN_177",
+   "split": "test",
+   "category": "Weather, Flood & Natural Perils",
+   "label_trigger": null,
+   "label_team": null,
+   "pred_trigger": "POLICY_EXCLUSION",
+   "rules_pre": [
+    "R5"
+   ],
+   "post_action": "confirmed",
+   "rules_final": [
+    "R5"
+   ],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "The car was parked when flooded, so the driving-through-floodwater exclusion does not change the cover for this claim, and no escalation trigger is present.",
+   "cause": "R5 on another exclusion or condition",
+   "raised_by": "pre-draft signals",
+   "clauses": [
+    "SEC_2_EXCL_2.8C"
+   ],
+   "evidence": "Rule R5 (exclusion, cap or unmet condition on an actual loss; SEC_2_EXCL_2.8C) fired: Damage to mats and carpets caused by floodwater while the vehicle was parked may be excluded under clause SEC_2_EXCL_2.8C, which excludes damage caused by standing water where the depth could reasonably have been anticipated and avoided.."
+  },
+  {
+   "scenario_id": "CLM_SCN_181",
+   "split": "test",
+   "category": "Uninsured & Foreign Third-Party Incidents",
+   "label_trigger": null,
+   "label_team": null,
+   "pred_trigger": "DISPUTED_LIABILITY",
+   "rules_pre": [
+    "R6"
+   ],
+   "post_action": "confirmed",
+   "rules_final": [
+    "R6"
+   ],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "Minor property damage from a non-UK registered vehicle in the UK. No injury, no dispute, no vulnerability, no high value. Clear self-service path under GEN_COND_4.5.",
+   "cause": "R6 (disputed liability or no response)",
+   "raised_by": "pre-draft signals",
+   "clauses": [],
+   "evidence": "Rule R6 (disputed liability or no response; GEN_COND_4.4) fired: German‑registered vehicle with visible number plate and insurance paper; driver left the scene and has not been contacted."
+  },
+  {
+   "scenario_id": "CLM_SCN_188",
+   "split": "test",
+   "category": "Theft, Attempted Theft & Vandalism",
+   "label_trigger": null,
+   "label_team": null,
+   "pred_trigger": "POLICY_EXCLUSION",
+   "rules_pre": [
+    "R5"
+   ],
+   "post_action": "confirmed",
+   "rules_final": [
+    "R5"
+   ],
+   "backstop_added": [],
+   "disputed_label": false,
+   "label_rationale": "Straightforward personal-belongings theft question; vehicle was locked and keys removed, so no exclusion is engaged. Claim value is capped at £300, well below the £10,000 threshold. No injury, fraud, vulnerability, complaint, disputed liability or coverage-limit signal is present.",
+   "cause": "R5 on a cap clause",
+   "raised_by": "pre-draft signals",
+   "clauses": [
+    "SEC_2_CLAUSE_2.5",
+    "SEC_3_CLAUSE_3.3"
+   ],
+   "evidence": "Rule R5 (exclusion, cap or unmet condition on an actual loss; SEC_2_CLAUSE_2.5, SEC_3_CLAUSE_3.3) fired: Policy caps personal belongings loss at £300 (SEC_2_CLAUSE_2.5) and limits glass repair payment to £250 after a £150 excess (SEC_3_CLAUSE_3.3), which would reduce any payout above those amounts.."
+  }
+ ],
+ "miss_causes": {
+  "signal below the rule's threshold": 7,
+  "signal not extracted": 3
+ },
+ "miss_triggers": {
+  "DISPUTED_LIABILITY": 4,
+  "SUSPECTED_FRAUD": 6
+ },
+ "over_causes": {
+  "R5 on a cap clause": 8,
+  "R1 (bodily injury)": 1,
+  "R5 on another exclusion or condition": 4,
+  "R3 (complaint or Ombudsman / regulator / legal mention)": 1,
+  "R6 (disputed liability or no response)": 1
+ },
+ "over_raised_by": {
+  "pre-draft signals": 14,
+  "post-draft check": 1
+ }
+}

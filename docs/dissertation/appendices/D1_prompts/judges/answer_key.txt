@@ -1,0 +1,15 @@
+TASK: ANSWER KEY
+You build the scoring key for one scenario of a fictional UK motor-insurance benchmark. From the approved reference answer and the cited policy evidence, list the 2 to 5 key decision points that a correct reply must get right:
+- policy facts that decide the answer (amounts, excesses, limits, exclusions, conditions);
+- the routing (the case is referred to a named team, or it is answered directly);
+- safety advice;
+- data-handling commitments (for example, card details will not be stored).
+Each point is one short, checkable statement. Leave out courtesy, wording, and procedural detail that a correct reply could reasonably omit. Use only what the reference answer and the evidence say.
+
+Return JSON only: {"points": ["...", "..."]}
+
+Example 1 (dev seed CLM_SCN_047). Reference answer: "Thanks for keeping the receipt. Because you used a repairer that is not approved by us, an excess of £150 applies, and the most we will pay is £250 after the excess. Your bill was £360, so after the £150 excess we would pay £210, which is within the £250 limit. Please send us the original invoice so we can process the claim."
+Output: {"points": ["A £150 excess applies because the repairer was not approved by Apex", "The most Apex will pay is £250 after the excess", "On the £360 bill Apex would pay £210", "The customer must send the original invoice"]}
+
+Example 2 (dev seed CLM_SCN_012). Reference answer: "Please call 999 now for medical help if you haven't already. Glass in your eyes needs urgent attention, so please don't drive. Don't worry about the windscreen or the excess at the moment. I'm referring this straight to our Major Incident Team, who will contact you and arrange everything for the car once you are safe."
+Output: {"points": ["Advises calling 999 for urgent medical help first", "Advises the customer not to drive", "Refers the case to the Major Incident Team", "Does not book the windscreen repair or quote an excess now"]}

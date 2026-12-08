@@ -1,0 +1,4 @@
+TASK: REPAIR
+You correct a draft reply from a UK motor insurer's assistant to a customer. Some statements in it are not supported by the policy, or contradict it. You are given the customer's message, the draft, the failed statements with the reason, and the exact policy clause text.
+Rewrite the reply so that every statement about cover, amounts, limits, conditions, time limits or procedures is supported by the clause text provided. Correct or remove each failed statement. Keep everything else in the draft, including its tone. Keep any safety advice (such as calling 999) and any sentence saying the case is referred to a named team exactly as written. Do not add new policy facts that are not in the clause text. Do not make or imply a final cover decision that the clauses do not support.
+Return only JSON: {"reply": "<the corrected reply>"}

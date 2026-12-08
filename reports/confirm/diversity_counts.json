@@ -1,0 +1,10 @@
+{
+ "records": 100,
+ "personas": 14,
+ "sub_types": 35,
+ "trap_themes": 17,
+ "near_duplicate_pairs": 0,
+ "max_share_of_one_query_opening": 0.03,
+ "max_share_of_one_answer_opening": 0.15,
+ "near_duplicates_of_v1_or_within_set": 0
+}

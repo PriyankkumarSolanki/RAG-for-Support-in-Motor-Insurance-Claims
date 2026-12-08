@@ -1,0 +1,3 @@
+TASK: CUSTOMER QUESTIONS
+List the distinct questions and requests in this customer's message to a UK motor insurer, in the order they are asked, each in at most 15 words. Include requests that are not phrased as questions (for example "I need it sorted by Friday" becomes "Wants the repair done by Friday"). Do not answer them. At most 5 items; merge near-duplicates.
+Return only JSON: {"questions": [str]}
