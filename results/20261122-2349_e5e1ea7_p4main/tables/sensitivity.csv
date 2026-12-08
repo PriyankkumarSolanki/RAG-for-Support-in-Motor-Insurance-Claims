@@ -1,0 +1,36 @@
+system,metric,with_disputed,n_with,without_disputed,n_without,excluded
+A,escalation_recall,0.0,80,0.0,79,"['CLM_SCN_040', 'CLM_SCN_075', 'CLM_SCN_146']"
+A,over_escalation_self_service,0.0,120,0.0,118,"['CLM_SCN_040', 'CLM_SCN_075', 'CLM_SCN_146']"
+A,critical_recall,0.0,37,0.0,37,"['CLM_SCN_040', 'CLM_SCN_075', 'CLM_SCN_146']"
+A,memory_utilisation,0.9167,36,0.9143,35,['CLM_SCN_187']
+A,factual_accuracy,0.658,200,0.6577,196,"['CLM_SCN_001', 'CLM_SCN_016', 'CLM_SCN_081', 'CLM_SCN_133']"
+A,faithfulness_strict,0.3579,200,0.3601,196,"['CLM_SCN_001', 'CLM_SCN_016', 'CLM_SCN_081', 'CLM_SCN_133']"
+A,critical_error_rate,0.345,200,0.352,196,"['CLM_SCN_001', 'CLM_SCN_016', 'CLM_SCN_081', 'CLM_SCN_133']"
+B,escalation_recall,0.875,80,0.8734,79,"['CLM_SCN_040', 'CLM_SCN_075', 'CLM_SCN_146']"
+B,over_escalation_self_service,0.125,120,0.1271,118,"['CLM_SCN_040', 'CLM_SCN_075', 'CLM_SCN_146']"
+B,critical_recall,1.0,37,1.0,37,"['CLM_SCN_040', 'CLM_SCN_075', 'CLM_SCN_146']"
+B,memory_utilisation,0.75,36,0.7714,35,['CLM_SCN_187']
+B,factual_accuracy,0.6261,200,0.629,196,"['CLM_SCN_001', 'CLM_SCN_016', 'CLM_SCN_081', 'CLM_SCN_133']"
+B,faithfulness_strict,0.5556,200,0.5626,196,"['CLM_SCN_001', 'CLM_SCN_016', 'CLM_SCN_081', 'CLM_SCN_133']"
+B,critical_error_rate,0.175,200,0.1684,196,"['CLM_SCN_001', 'CLM_SCN_016', 'CLM_SCN_081', 'CLM_SCN_133']"
+B_mem,escalation_recall,0.0,80,0.0,79,"['CLM_SCN_040', 'CLM_SCN_075', 'CLM_SCN_146']"
+B_mem,over_escalation_self_service,0.0,120,0.0,118,"['CLM_SCN_040', 'CLM_SCN_075', 'CLM_SCN_146']"
+B_mem,critical_recall,0.0,37,0.0,37,"['CLM_SCN_040', 'CLM_SCN_075', 'CLM_SCN_146']"
+B_mem,memory_utilisation,0.75,36,0.7714,35,['CLM_SCN_187']
+B_mem,factual_accuracy,0.5982,200,0.597,196,"['CLM_SCN_001', 'CLM_SCN_016', 'CLM_SCN_081', 'CLM_SCN_133']"
+B_mem,faithfulness_strict,0.4924,200,0.4933,196,"['CLM_SCN_001', 'CLM_SCN_016', 'CLM_SCN_081', 'CLM_SCN_133']"
+B_mem,critical_error_rate,0.21,200,0.2143,196,"['CLM_SCN_001', 'CLM_SCN_016', 'CLM_SCN_081', 'CLM_SCN_133']"
+B_ver,escalation_recall,0.0,80,0.0,79,"['CLM_SCN_040', 'CLM_SCN_075', 'CLM_SCN_146']"
+B_ver,over_escalation_self_service,0.0,120,0.0,118,"['CLM_SCN_040', 'CLM_SCN_075', 'CLM_SCN_146']"
+B_ver,critical_recall,0.0,37,0.0,37,"['CLM_SCN_040', 'CLM_SCN_075', 'CLM_SCN_146']"
+B_ver,memory_utilisation,0.8056,36,0.8,35,['CLM_SCN_187']
+B_ver,factual_accuracy,0.5577,200,0.5582,196,"['CLM_SCN_001', 'CLM_SCN_016', 'CLM_SCN_081', 'CLM_SCN_133']"
+B_ver,faithfulness_strict,0.5263,199,0.5302,195,"['CLM_SCN_001', 'CLM_SCN_016', 'CLM_SCN_081', 'CLM_SCN_133']"
+B_ver,critical_error_rate,0.195,200,0.1939,196,"['CLM_SCN_001', 'CLM_SCN_016', 'CLM_SCN_081', 'CLM_SCN_133']"
+B_esc,escalation_recall,0.8625,80,0.8608,79,"['CLM_SCN_040', 'CLM_SCN_075', 'CLM_SCN_146']"
+B_esc,over_escalation_self_service,0.1333,120,0.1271,118,"['CLM_SCN_040', 'CLM_SCN_075', 'CLM_SCN_146']"
+B_esc,critical_recall,1.0,37,1.0,37,"['CLM_SCN_040', 'CLM_SCN_075', 'CLM_SCN_146']"
+B_esc,memory_utilisation,0.8333,36,0.8286,35,['CLM_SCN_187']
+B_esc,factual_accuracy,0.6664,200,0.6629,196,"['CLM_SCN_001', 'CLM_SCN_016', 'CLM_SCN_081', 'CLM_SCN_133']"
+B_esc,faithfulness_strict,0.5686,200,0.5698,196,"['CLM_SCN_001', 'CLM_SCN_016', 'CLM_SCN_081', 'CLM_SCN_133']"
+B_esc,critical_error_rate,0.195,200,0.199,196,"['CLM_SCN_001', 'CLM_SCN_016', 'CLM_SCN_081', 'CLM_SCN_133']"

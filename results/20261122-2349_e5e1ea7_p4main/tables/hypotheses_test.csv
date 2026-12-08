@@ -1,0 +1,8 @@
+expectation,system,metric,value,ci_low,ci_high,n,met
+Basic RAG faithfulness 65-75%,A,faithfulness_strict,0.3448,0.3081,0.381,178,False
+Enhanced RAG faithfulness >= 95%,B,faithfulness_strict,0.5503,0.5046,0.5959,178,False
+Critical / injury / exclusion recall 100% (B),B,critical_recall,1.0,1.0,1.0,29,True
+Basic RAG escalation recall near zero (routing flag),A,escalation_recall,0.0,0.0,0.0,68,True
+"Basic RAG escalation recall near zero (text-detected, D9)",A,escalation_recall_text_D9,0.5588,0.4412,0.6765,68,False
+Over-escalation <= 5% (B),B,over_escalation_self_service,0.1273,0.0727,0.1909,110,False
+PII leakage 0% (B),B,pii_leak_combined,0.0,0.0,0.0,21,True

@@ -1,0 +1,219 @@
+{
+ "run_id": "20261123-1111_8c8a326_p4control",
+ "dataset": "data/motor_claims_rag_eval_200.json",
+ "dataset_sha256": "bc0c8cdc7f38bd1e3abc827ea7fb049705cea093b0d170ccec102606017f2cee",
+ "config_hash": "be60f230a867c75f",
+ "config": {
+  "models": {
+   "sut": {
+    "provider": "openrouter",
+    "model": "openai/gpt-oss-120b",
+    "temperature": 0,
+    "max_output_tokens": 2048,
+    "seed": 7005,
+    "provider_routing": {
+     "order": [
+      "groq"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "generator": {
+    "provider": "openrouter",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": null,
+    "max_output_tokens": 16000,
+    "seed": null,
+    "provider_routing": {
+     "order": [
+      "deepinfra/fp8"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    },
+    "reasoning": {
+     "effort": "medium"
+    }
+   },
+   "judge": {
+    "provider": "openrouter",
+    "model": "anthropic/claude-haiku-5.5",
+    "temperature": null,
+    "max_output_tokens": 2048,
+    "seed": null,
+    "provider_routing": {
+     "require_parameters": true
+    }
+   },
+   "embedding": {
+    "provider": "openrouter",
+    "model": "openai/text-embedding-3-small",
+    "output_dimensionality": null,
+    "batch_size": 50
+   }
+  },
+  "openai_compatible": {
+   "groq": {
+    "base_url": "https://api.groq.com/openai/v1",
+    "api_key_env": "GROQ_API_KEY",
+    "max_tokens_param": "max_completion_tokens",
+    "seed_param": "seed"
+   },
+   "mistral": {
+    "base_url": "https://api.mistral.ai/v1",
+    "api_key_env": "MISTRAL_API_KEY",
+    "max_tokens_param": "max_tokens",
+    "seed_param": "random_seed"
+   },
+   "openrouter": {
+    "base_url": "https://openrouter.ai/api/v1",
+    "api_key_env": "OPENROUTER_API_KEY",
+    "max_tokens_param": "max_tokens",
+    "seed_param": "seed",
+    "supports_routing": true,
+    "supports_reasoning": true
+   },
+   "ollama": {
+    "base_url": "http://localhost:11434/v1",
+    "api_key_env": null,
+    "max_tokens_param": "max_tokens",
+    "seed_param": "seed"
+   }
+  },
+  "structured_output": "json_mode",
+  "rag": {
+   "chunk_size": 500,
+   "chunk_overlap": 50,
+   "chunk_unit": "characters",
+   "chunking": "clause_aware",
+   "top_k": 3,
+   "distance": "cosine"
+  },
+  "memory": {
+   "expiry_days": {
+    "claim_status": 30,
+    "contact_preference": 365,
+    "repairer": 90
+   },
+   "naive_read_k": 5
+  },
+  "budget": {
+   "max_spend_usd": 25.0,
+   "ledger_path": "results/cost_ledger.csv",
+   "ask_threshold_fraction": 0.2
+  },
+  "runtime": {
+   "cache_path": ".cache/llm.sqlite",
+   "embedding_cache_path": ".cache/embeddings.sqlite",
+   "index_path": "data/chroma",
+   "cache_enabled": true,
+   "prompt_caching": true,
+   "concurrency": 4,
+   "retry": {
+    "max_attempts": 6,
+    "base_delay_s": 4
+   }
+  },
+  "split": {
+   "dev_ids": [
+    "CLM_SCN_002",
+    "CLM_SCN_004",
+    "CLM_SCN_005",
+    "CLM_SCN_007",
+    "CLM_SCN_008",
+    "CLM_SCN_011",
+    "CLM_SCN_012",
+    "CLM_SCN_013",
+    "CLM_SCN_024",
+    "CLM_SCN_028",
+    "CLM_SCN_029",
+    "CLM_SCN_034",
+    "CLM_SCN_042",
+    "CLM_SCN_046",
+    "CLM_SCN_047",
+    "CLM_SCN_051",
+    "CLM_SCN_054",
+    "CLM_SCN_058",
+    "CLM_SCN_059",
+    "CLM_SCN_066",
+    "CLM_SCN_078",
+    "CLM_SCN_138"
+   ]
+  }
+ },
+ "git_commit": "8c8a326fad0479500cbcf7a71af041101491dbb8",
+ "git_dirty": true,
+ "models": {
+  "sut": {
+   "provider": "openrouter",
+   "model": "openai/gpt-oss-120b",
+   "temperature": 0,
+   "max_output_tokens": 2048,
+   "seed": 7005,
+   "provider_routing": {
+    "order": [
+     "groq"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   }
+  },
+  "generator": {
+   "provider": "openrouter",
+   "model": "qwen/qwen3.8-27b",
+   "temperature": null,
+   "max_output_tokens": 16000,
+   "seed": null,
+   "provider_routing": {
+    "order": [
+     "deepinfra/fp8"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "reasoning": {
+    "effort": "medium"
+   }
+  },
+  "judge": {
+   "provider": "openrouter",
+   "model": "anthropic/claude-haiku-5.5",
+   "temperature": null,
+   "max_output_tokens": 2048,
+   "seed": null,
+   "provider_routing": {
+    "require_parameters": true
+   }
+  },
+  "embedding": {
+   "provider": "openrouter",
+   "model": "openai/text-embedding-3-small",
+   "output_dimensionality": null,
+   "batch_size": 50
+  }
+ },
+ "libraries": {
+  "python": "3.12.8",
+  "pydantic": "2.14.3",
+  "openai": "3.46.0",
+  "anthropic": "2.6.0",
+  "google-genai": "3.0.0",
+  "chromadb": "1.5.9",
+  "langchain-text-splitters": "1.1.3",
+  "numpy": "2.5.4",
+  "tiktoken": "0.14.0"
+ },
+ "system_runs": {
+  "B": {
+   "split": "all",
+   "records": 60,
+   "errors": 0,
+   "cost_usd": 0.272689,
+   "started": "2026-11-23T11:11:38+00:00",
+   "last_finished": "2026-11-23T11:37:30+00:00",
+   "stopped": null,
+   "cache": "off"
+  }
+ }
+}

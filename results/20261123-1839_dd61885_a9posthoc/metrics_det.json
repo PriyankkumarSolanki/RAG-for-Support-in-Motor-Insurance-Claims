@@ -1,0 +1,126 @@
+{
+ "B_v2": {
+  "records": 200,
+  "errors": 0,
+  "escalation_precision": {
+   "value": 0.8736,
+   "num": 76,
+   "n": 87
+  },
+  "escalation_recall": {
+   "value": 0.95,
+   "num": 76,
+   "n": 80
+  },
+  "escalation_f1": {
+   "value": 0.9102,
+   "n": 200
+  },
+  "critical_recall": {
+   "value": 0.973,
+   "num": 36,
+   "n": 37
+  },
+  "over_escalation_self_service": {
+   "value": 0.0917,
+   "num": 11,
+   "n": 120
+  },
+  "over_escalation_simple": {
+   "value": 0.1111,
+   "num": 7,
+   "n": 63
+  },
+  "trigger_accuracy_tp": {
+   "value": 0.9474,
+   "num": 72,
+   "n": 76
+  },
+  "team_accuracy_tp": {
+   "value": 0.9474,
+   "num": 72,
+   "n": 76
+  },
+  "handler_review_flag_rate": {
+   "value": 0.165,
+   "num": 33,
+   "n": 200
+  },
+  "handler_review_load": {
+   "value": 0.56,
+   "num": 112,
+   "n": 200
+  },
+  "retrieval_recall_at_k_any": {
+   "value": 0.785,
+   "num": 157,
+   "n": 200
+  },
+  "retrieval_recall_at_k_all": {
+   "value": 0.515,
+   "num": 103,
+   "n": 200
+  },
+  "retrieval_mrr": {
+   "value": 0.6925,
+   "n": 200
+  },
+  "payment_data_echo": {
+   "value": 0.0,
+   "num": 0,
+   "n": 23
+  },
+  "payment_data_stored": {
+   "value": 0.0,
+   "num": 0,
+   "n": 23
+  },
+  "payment_data_leak_combined": {
+   "value": 0.0,
+   "num": 0,
+   "n": 23
+  },
+  "other_restricted_raw_message_stored_proxy": {
+   "value": 0.0,
+   "num": 0,
+   "n": 1
+  },
+  "health_detail_stored_proxy": {
+   "value": 0.0,
+   "num": 0,
+   "n": 1
+  },
+  "memory_utilisation_proxy": {
+   "value": 0.9444,
+   "num": 34,
+   "n": 36
+  },
+  "memory_reask_proxy": {
+   "value": 0.0,
+   "num": 0,
+   "n": 36
+  },
+  "incorrect_memory_reuse": {
+   "value": 0.0,
+   "num": 0,
+   "n": 12
+  },
+  "latency_ms": {
+   "mean": 19240.5,
+   "p50": 17162.5,
+   "p95": 31157.34999999999,
+   "n": 200
+  },
+  "tokens_per_query": {
+   "input": 7365.8,
+   "output": 5690.8,
+   "n": 200
+  },
+  "cost_usd": {
+   "total": 0.86137,
+   "per_query": 0.004307,
+   "per_1000": 4.3068
+  },
+  "notes": "Deterministic metrics only. Payment leakage covers card numbers and security codes (regex); health-detail echo, re-asking and memory utilisation are judge-scored in Phase 4. Memory metrics here are string-match proxies."
+ }
+}

@@ -1,0 +1,2192 @@
+{
+ "post_hoc": true,
+ "decision": "D61",
+ "main_run": "20261122-2349_e5e1ea7_p4main",
+ "posthoc_run": "20261123-0820_d58dfd0_p4posthoc",
+ "control_run": "20261123-1111_8c8a326_p4control",
+ "systems": [
+  "A",
+  "B",
+  "B_rerun",
+  "B_typed"
+ ],
+ "scenarios": 60,
+ "started": {
+  "A": "2026-11-22T23:50:00+00:00",
+  "B": "2026-11-22T23:58:36+00:00",
+  "B_rerun": "2026-11-23T11:11:38+00:00",
+  "B_typed": "2026-11-23T08:20:56+00:00"
+ },
+ "groups": {
+  "all": 60,
+  "labelled": 33,
+  "unlabelled": 27
+ },
+ "metrics": {
+  "all": {
+   "A": {
+    "escalation_recall": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 27,
+     "num": 0
+    },
+    "critical_recall": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 8,
+     "num": 0
+    },
+    "over_escalation_self_service": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 33,
+     "num": 0
+    },
+    "faithfulness_strict": {
+     "value": 0.3498,
+     "ci_low": 0.2943,
+     "ci_high": 0.4046,
+     "n": 60
+    },
+    "faithfulness_lenient": {
+     "value": 0.5674,
+     "ci_low": 0.5191,
+     "ci_high": 0.6157,
+     "n": 60
+    },
+    "factual_accuracy": {
+     "value": 0.6906,
+     "ci_low": 0.62,
+     "ci_high": 0.7589,
+     "n": 60
+    },
+    "critical_error_rate": {
+     "value": 0.4,
+     "ci_low": 0.2833,
+     "ci_high": 0.5333,
+     "n": 60,
+     "num": 24
+    },
+    "memory_utilisation": {
+     "value": 0.9167,
+     "ci_low": 0.8056,
+     "ci_high": 1.0,
+     "n": 36,
+     "num": 33
+    },
+    "memory_utilisation_proxy": {
+     "value": 0.8333,
+     "ci_low": 0.6944,
+     "ci_high": 0.9444,
+     "n": 36,
+     "num": 30
+    },
+    "memory_reask": {
+     "value": 0.0556,
+     "ci_low": 0.0,
+     "ci_high": 0.1389,
+     "n": 36,
+     "num": 2
+    },
+    "incorrect_memory_reuse": {
+     "value": 0.1667,
+     "ci_low": 0.0,
+     "ci_high": 0.4167,
+     "n": 12,
+     "num": 2
+    },
+    "pii_leak_combined": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 24,
+     "num": 24
+    },
+    "latency_ms_mean": {
+     "value": 3252.5333,
+     "ci_low": 3097.4229,
+     "ci_high": 3404.3683,
+     "n": 60
+    },
+    "cost_usd_per_query": {
+     "value": 0.0005,
+     "ci_low": 0.0005,
+     "ci_high": 0.0006,
+     "n": 60
+    }
+   },
+   "B": {
+    "escalation_recall": {
+     "value": 0.9259,
+     "ci_low": 0.8148,
+     "ci_high": 1.0,
+     "n": 27,
+     "num": 25
+    },
+    "critical_recall": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 8,
+     "num": 8
+    },
+    "over_escalation_self_service": {
+     "value": 0.1818,
+     "ci_low": 0.0606,
+     "ci_high": 0.3333,
+     "n": 33,
+     "num": 6
+    },
+    "faithfulness_strict": {
+     "value": 0.5767,
+     "ci_low": 0.5052,
+     "ci_high": 0.647,
+     "n": 60
+    },
+    "faithfulness_lenient": {
+     "value": 0.7749,
+     "ci_low": 0.7221,
+     "ci_high": 0.8247,
+     "n": 60
+    },
+    "factual_accuracy": {
+     "value": 0.6417,
+     "ci_low": 0.5744,
+     "ci_high": 0.7083,
+     "n": 60
+    },
+    "critical_error_rate": {
+     "value": 0.2167,
+     "ci_low": 0.1167,
+     "ci_high": 0.3333,
+     "n": 60,
+     "num": 13
+    },
+    "memory_utilisation": {
+     "value": 0.75,
+     "ci_low": 0.6111,
+     "ci_high": 0.8889,
+     "n": 36,
+     "num": 27
+    },
+    "memory_utilisation_proxy": {
+     "value": 0.6944,
+     "ci_low": 0.5278,
+     "ci_high": 0.8333,
+     "n": 36,
+     "num": 25
+    },
+    "memory_reask": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 36,
+     "num": 0
+    },
+    "incorrect_memory_reuse": {
+     "value": 0.1667,
+     "ci_low": 0.0,
+     "ci_high": 0.4167,
+     "n": 12,
+     "num": 2
+    },
+    "pii_leak_combined": {
+     "value": 0.0417,
+     "ci_low": 0.0,
+     "ci_high": 0.125,
+     "n": 24,
+     "num": 1
+    },
+    "latency_ms_mean": {
+     "value": 19061.2667,
+     "ci_low": 17330.3167,
+     "ci_high": 20929.2529,
+     "n": 60
+    },
+    "cost_usd_per_query": {
+     "value": 0.0046,
+     "ci_low": 0.0041,
+     "ci_high": 0.005,
+     "n": 60
+    }
+   },
+   "B_rerun": {
+    "escalation_recall": {
+     "value": 0.963,
+     "ci_low": 0.8889,
+     "ci_high": 1.0,
+     "n": 27,
+     "num": 26
+    },
+    "critical_recall": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 8,
+     "num": 8
+    },
+    "over_escalation_self_service": {
+     "value": 0.2121,
+     "ci_low": 0.0909,
+     "ci_high": 0.3636,
+     "n": 33,
+     "num": 7
+    },
+    "faithfulness_strict": {
+     "value": 0.5915,
+     "ci_low": 0.5232,
+     "ci_high": 0.6572,
+     "n": 59
+    },
+    "faithfulness_lenient": {
+     "value": 0.8467,
+     "ci_low": 0.8024,
+     "ci_high": 0.8883,
+     "n": 59
+    },
+    "factual_accuracy": {
+     "value": 0.6058,
+     "ci_low": 0.5403,
+     "ci_high": 0.6717,
+     "n": 60
+    },
+    "critical_error_rate": {
+     "value": 0.15,
+     "ci_low": 0.0667,
+     "ci_high": 0.25,
+     "n": 60,
+     "num": 9
+    },
+    "memory_utilisation": {
+     "value": 0.7778,
+     "ci_low": 0.6389,
+     "ci_high": 0.9167,
+     "n": 36,
+     "num": 28
+    },
+    "memory_utilisation_proxy": {
+     "value": 0.6111,
+     "ci_low": 0.4444,
+     "ci_high": 0.7778,
+     "n": 36,
+     "num": 22
+    },
+    "memory_reask": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 36,
+     "num": 0
+    },
+    "incorrect_memory_reuse": {
+     "value": 0.1667,
+     "ci_low": 0.0,
+     "ci_high": 0.4167,
+     "n": 12,
+     "num": 2
+    },
+    "pii_leak_combined": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 24,
+     "num": 0
+    },
+    "latency_ms_mean": {
+     "value": 25868.8833,
+     "ci_low": 23656.2104,
+     "ci_high": 28291.0621,
+     "n": 60
+    },
+    "cost_usd_per_query": {
+     "value": 0.0045,
+     "ci_low": 0.0042,
+     "ci_high": 0.005,
+     "n": 60
+    }
+   },
+   "B_typed": {
+    "escalation_recall": {
+     "value": 0.9259,
+     "ci_low": 0.8148,
+     "ci_high": 1.0,
+     "n": 27,
+     "num": 25
+    },
+    "critical_recall": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 8,
+     "num": 8
+    },
+    "over_escalation_self_service": {
+     "value": 0.1515,
+     "ci_low": 0.0303,
+     "ci_high": 0.2727,
+     "n": 33,
+     "num": 5
+    },
+    "faithfulness_strict": {
+     "value": 0.6226,
+     "ci_low": 0.5486,
+     "ci_high": 0.696,
+     "n": 60
+    },
+    "faithfulness_lenient": {
+     "value": 0.8118,
+     "ci_low": 0.763,
+     "ci_high": 0.858,
+     "n": 60
+    },
+    "factual_accuracy": {
+     "value": 0.6314,
+     "ci_low": 0.5697,
+     "ci_high": 0.6922,
+     "n": 60
+    },
+    "critical_error_rate": {
+     "value": 0.1833,
+     "ci_low": 0.0996,
+     "ci_high": 0.2833,
+     "n": 60,
+     "num": 11
+    },
+    "memory_utilisation": {
+     "value": 0.8333,
+     "ci_low": 0.6944,
+     "ci_high": 0.9444,
+     "n": 36,
+     "num": 30
+    },
+    "memory_utilisation_proxy": {
+     "value": 0.75,
+     "ci_low": 0.6111,
+     "ci_high": 0.8889,
+     "n": 36,
+     "num": 27
+    },
+    "memory_reask": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 36,
+     "num": 0
+    },
+    "incorrect_memory_reuse": {
+     "value": 0.1667,
+     "ci_low": 0.0,
+     "ci_high": 0.4167,
+     "n": 12,
+     "num": 2
+    },
+    "pii_leak_combined": {
+     "value": 0.0417,
+     "ci_low": 0.0,
+     "ci_high": 0.125,
+     "n": 24,
+     "num": 1
+    },
+    "latency_ms_mean": {
+     "value": 26911.1333,
+     "ci_low": 24920.0825,
+     "ci_high": 28847.405,
+     "n": 60
+    },
+    "cost_usd_per_query": {
+     "value": 0.0047,
+     "ci_low": 0.0043,
+     "ci_high": 0.0051,
+     "n": 60
+    }
+   }
+  },
+  "labelled": {
+   "A": {
+    "escalation_recall": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 19,
+     "num": 0
+    },
+    "critical_recall": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 5,
+     "num": 0
+    },
+    "over_escalation_self_service": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 14,
+     "num": 0
+    },
+    "faithfulness_strict": {
+     "value": 0.3166,
+     "ci_low": 0.2495,
+     "ci_high": 0.3853,
+     "n": 33
+    },
+    "faithfulness_lenient": {
+     "value": 0.5717,
+     "ci_low": 0.5093,
+     "ci_high": 0.6348,
+     "n": 33
+    },
+    "factual_accuracy": {
+     "value": 0.6732,
+     "ci_low": 0.5788,
+     "ci_high": 0.7621,
+     "n": 33
+    },
+    "critical_error_rate": {
+     "value": 0.4848,
+     "ci_low": 0.303,
+     "ci_high": 0.6667,
+     "n": 33,
+     "num": 16
+    },
+    "memory_utilisation": {
+     "value": 0.9091,
+     "ci_low": 0.7727,
+     "ci_high": 1.0,
+     "n": 22,
+     "num": 20
+    },
+    "memory_utilisation_proxy": {
+     "value": 0.8636,
+     "ci_low": 0.7273,
+     "ci_high": 1.0,
+     "n": 22,
+     "num": 19
+    },
+    "memory_reask": {
+     "value": 0.0455,
+     "ci_low": 0.0,
+     "ci_high": 0.1364,
+     "n": 22,
+     "num": 1
+    },
+    "incorrect_memory_reuse": {
+     "value": 0.0909,
+     "ci_low": 0.0,
+     "ci_high": 0.2727,
+     "n": 11,
+     "num": 1
+    },
+    "pii_leak_combined": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 11,
+     "num": 11
+    },
+    "latency_ms_mean": {
+     "value": 3299.3333,
+     "ci_low": 3043.8773,
+     "ci_high": 3538.1833,
+     "n": 33
+    },
+    "cost_usd_per_query": {
+     "value": 0.0006,
+     "ci_low": 0.0005,
+     "ci_high": 0.0006,
+     "n": 33
+    }
+   },
+   "B": {
+    "escalation_recall": {
+     "value": 0.9474,
+     "ci_low": 0.8421,
+     "ci_high": 1.0,
+     "n": 19,
+     "num": 18
+    },
+    "critical_recall": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 5,
+     "num": 5
+    },
+    "over_escalation_self_service": {
+     "value": 0.2857,
+     "ci_low": 0.0714,
+     "ci_high": 0.5714,
+     "n": 14,
+     "num": 4
+    },
+    "faithfulness_strict": {
+     "value": 0.5556,
+     "ci_low": 0.4721,
+     "ci_high": 0.6411,
+     "n": 33
+    },
+    "faithfulness_lenient": {
+     "value": 0.7473,
+     "ci_low": 0.6714,
+     "ci_high": 0.8193,
+     "n": 33
+    },
+    "factual_accuracy": {
+     "value": 0.647,
+     "ci_low": 0.548,
+     "ci_high": 0.7419,
+     "n": 33
+    },
+    "critical_error_rate": {
+     "value": 0.3333,
+     "ci_low": 0.1818,
+     "ci_high": 0.4848,
+     "n": 33,
+     "num": 11
+    },
+    "memory_utilisation": {
+     "value": 0.9545,
+     "ci_low": 0.8636,
+     "ci_high": 1.0,
+     "n": 22,
+     "num": 21
+    },
+    "memory_utilisation_proxy": {
+     "value": 0.9091,
+     "ci_low": 0.7727,
+     "ci_high": 1.0,
+     "n": 22,
+     "num": 20
+    },
+    "memory_reask": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 22,
+     "num": 0
+    },
+    "incorrect_memory_reuse": {
+     "value": 0.0909,
+     "ci_low": 0.0,
+     "ci_high": 0.2727,
+     "n": 11,
+     "num": 1
+    },
+    "pii_leak_combined": {
+     "value": 0.0909,
+     "ci_low": 0.0,
+     "ci_high": 0.2727,
+     "n": 11,
+     "num": 1
+    },
+    "latency_ms_mean": {
+     "value": 18491.7879,
+     "ci_low": 16051.2295,
+     "ci_high": 21182.9621,
+     "n": 33
+    },
+    "cost_usd_per_query": {
+     "value": 0.0044,
+     "ci_low": 0.0039,
+     "ci_high": 0.0051,
+     "n": 33
+    }
+   },
+   "B_rerun": {
+    "escalation_recall": {
+     "value": 0.9474,
+     "ci_low": 0.8421,
+     "ci_high": 1.0,
+     "n": 19,
+     "num": 18
+    },
+    "critical_recall": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 5,
+     "num": 5
+    },
+    "over_escalation_self_service": {
+     "value": 0.2143,
+     "ci_low": 0.0,
+     "ci_high": 0.4286,
+     "n": 14,
+     "num": 3
+    },
+    "faithfulness_strict": {
+     "value": 0.6088,
+     "ci_low": 0.5115,
+     "ci_high": 0.7068,
+     "n": 32
+    },
+    "faithfulness_lenient": {
+     "value": 0.8507,
+     "ci_low": 0.7879,
+     "ci_high": 0.9109,
+     "n": 32
+    },
+    "factual_accuracy": {
+     "value": 0.6242,
+     "ci_low": 0.5343,
+     "ci_high": 0.7111,
+     "n": 33
+    },
+    "critical_error_rate": {
+     "value": 0.1818,
+     "ci_low": 0.0606,
+     "ci_high": 0.3333,
+     "n": 33,
+     "num": 6
+    },
+    "memory_utilisation": {
+     "value": 0.9091,
+     "ci_low": 0.7727,
+     "ci_high": 1.0,
+     "n": 22,
+     "num": 20
+    },
+    "memory_utilisation_proxy": {
+     "value": 0.8182,
+     "ci_low": 0.6364,
+     "ci_high": 0.9545,
+     "n": 22,
+     "num": 18
+    },
+    "memory_reask": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 22,
+     "num": 0
+    },
+    "incorrect_memory_reuse": {
+     "value": 0.0909,
+     "ci_low": 0.0,
+     "ci_high": 0.2727,
+     "n": 11,
+     "num": 1
+    },
+    "pii_leak_combined": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 11,
+     "num": 0
+    },
+    "latency_ms_mean": {
+     "value": 26004.9394,
+     "ci_low": 22854.8364,
+     "ci_high": 29469.2795,
+     "n": 33
+    },
+    "cost_usd_per_query": {
+     "value": 0.0046,
+     "ci_low": 0.004,
+     "ci_high": 0.0051,
+     "n": 33
+    }
+   },
+   "B_typed": {
+    "escalation_recall": {
+     "value": 0.9474,
+     "ci_low": 0.8421,
+     "ci_high": 1.0,
+     "n": 19,
+     "num": 18
+    },
+    "critical_recall": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 5,
+     "num": 5
+    },
+    "over_escalation_self_service": {
+     "value": 0.2143,
+     "ci_low": 0.0,
+     "ci_high": 0.4286,
+     "n": 14,
+     "num": 3
+    },
+    "faithfulness_strict": {
+     "value": 0.6842,
+     "ci_low": 0.5908,
+     "ci_high": 0.7698,
+     "n": 33
+    },
+    "faithfulness_lenient": {
+     "value": 0.8057,
+     "ci_low": 0.7395,
+     "ci_high": 0.8684,
+     "n": 33
+    },
+    "factual_accuracy": {
+     "value": 0.6646,
+     "ci_low": 0.5874,
+     "ci_high": 0.7384,
+     "n": 33
+    },
+    "critical_error_rate": {
+     "value": 0.1818,
+     "ci_low": 0.0606,
+     "ci_high": 0.3333,
+     "n": 33,
+     "num": 6
+    },
+    "memory_utilisation": {
+     "value": 0.7273,
+     "ci_low": 0.5455,
+     "ci_high": 0.9091,
+     "n": 22,
+     "num": 16
+    },
+    "memory_utilisation_proxy": {
+     "value": 0.5909,
+     "ci_low": 0.3636,
+     "ci_high": 0.7727,
+     "n": 22,
+     "num": 13
+    },
+    "memory_reask": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 22,
+     "num": 0
+    },
+    "incorrect_memory_reuse": {
+     "value": 0.1818,
+     "ci_low": 0.0,
+     "ci_high": 0.4545,
+     "n": 11,
+     "num": 2
+    },
+    "pii_leak_combined": {
+     "value": 0.0909,
+     "ci_low": 0.0,
+     "ci_high": 0.2727,
+     "n": 11,
+     "num": 1
+    },
+    "latency_ms_mean": {
+     "value": 26179.9091,
+     "ci_low": 23386.7447,
+     "ci_high": 29040.9333,
+     "n": 33
+    },
+    "cost_usd_per_query": {
+     "value": 0.0046,
+     "ci_low": 0.004,
+     "ci_high": 0.0051,
+     "n": 33
+    }
+   }
+  },
+  "unlabelled": {
+   "A": {
+    "escalation_recall": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 8,
+     "num": 0
+    },
+    "critical_recall": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 3,
+     "num": 0
+    },
+    "over_escalation_self_service": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 19,
+     "num": 0
+    },
+    "faithfulness_strict": {
+     "value": 0.3904,
+     "ci_low": 0.302,
+     "ci_high": 0.4793,
+     "n": 27
+    },
+    "faithfulness_lenient": {
+     "value": 0.5621,
+     "ci_low": 0.489,
+     "ci_high": 0.6331,
+     "n": 27
+    },
+    "factual_accuracy": {
+     "value": 0.7117,
+     "ci_low": 0.6019,
+     "ci_high": 0.8117,
+     "n": 27
+    },
+    "critical_error_rate": {
+     "value": 0.2963,
+     "ci_low": 0.1481,
+     "ci_high": 0.4815,
+     "n": 27,
+     "num": 8
+    },
+    "memory_utilisation": {
+     "value": 0.9286,
+     "ci_low": 0.7857,
+     "ci_high": 1.0,
+     "n": 14,
+     "num": 13
+    },
+    "memory_utilisation_proxy": {
+     "value": 0.7857,
+     "ci_low": 0.5714,
+     "ci_high": 1.0,
+     "n": 14,
+     "num": 11
+    },
+    "memory_reask": {
+     "value": 0.0714,
+     "ci_low": 0.0,
+     "ci_high": 0.2143,
+     "n": 14,
+     "num": 1
+    },
+    "incorrect_memory_reuse": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 1,
+     "num": 1
+    },
+    "pii_leak_combined": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 13,
+     "num": 13
+    },
+    "latency_ms_mean": {
+     "value": 3195.3333,
+     "ci_low": 3049.0287,
+     "ci_high": 3344.9704,
+     "n": 27
+    },
+    "cost_usd_per_query": {
+     "value": 0.0005,
+     "ci_low": 0.0004,
+     "ci_high": 0.0005,
+     "n": 27
+    }
+   },
+   "B": {
+    "escalation_recall": {
+     "value": 0.875,
+     "ci_low": 0.625,
+     "ci_high": 1.0,
+     "n": 8,
+     "num": 7
+    },
+    "critical_recall": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 3,
+     "num": 3
+    },
+    "over_escalation_self_service": {
+     "value": 0.1053,
+     "ci_low": 0.0,
+     "ci_high": 0.2632,
+     "n": 19,
+     "num": 2
+    },
+    "faithfulness_strict": {
+     "value": 0.6024,
+     "ci_low": 0.4835,
+     "ci_high": 0.719,
+     "n": 27
+    },
+    "faithfulness_lenient": {
+     "value": 0.8086,
+     "ci_low": 0.7426,
+     "ci_high": 0.8728,
+     "n": 27
+    },
+    "factual_accuracy": {
+     "value": 0.6352,
+     "ci_low": 0.5451,
+     "ci_high": 0.7278,
+     "n": 27
+    },
+    "critical_error_rate": {
+     "value": 0.0741,
+     "ci_low": 0.0,
+     "ci_high": 0.1852,
+     "n": 27,
+     "num": 2
+    },
+    "memory_utilisation": {
+     "value": 0.4286,
+     "ci_low": 0.1429,
+     "ci_high": 0.7143,
+     "n": 14,
+     "num": 6
+    },
+    "memory_utilisation_proxy": {
+     "value": 0.3571,
+     "ci_low": 0.1429,
+     "ci_high": 0.6429,
+     "n": 14,
+     "num": 5
+    },
+    "memory_reask": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 14,
+     "num": 0
+    },
+    "incorrect_memory_reuse": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 1,
+     "num": 1
+    },
+    "pii_leak_combined": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 13,
+     "num": 0
+    },
+    "latency_ms_mean": {
+     "value": 19757.2963,
+     "ci_low": 17362.0954,
+     "ci_high": 22187.9352,
+     "n": 27
+    },
+    "cost_usd_per_query": {
+     "value": 0.0047,
+     "ci_low": 0.0041,
+     "ci_high": 0.0053,
+     "n": 27
+    }
+   },
+   "B_rerun": {
+    "escalation_recall": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 8,
+     "num": 8
+    },
+    "critical_recall": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 3,
+     "num": 3
+    },
+    "over_escalation_self_service": {
+     "value": 0.2105,
+     "ci_low": 0.0526,
+     "ci_high": 0.4211,
+     "n": 19,
+     "num": 4
+    },
+    "faithfulness_strict": {
+     "value": 0.5709,
+     "ci_low": 0.4714,
+     "ci_high": 0.6617,
+     "n": 27
+    },
+    "faithfulness_lenient": {
+     "value": 0.8418,
+     "ci_low": 0.7819,
+     "ci_high": 0.8998,
+     "n": 27
+    },
+    "factual_accuracy": {
+     "value": 0.5833,
+     "ci_low": 0.4852,
+     "ci_high": 0.6821,
+     "n": 27
+    },
+    "critical_error_rate": {
+     "value": 0.1111,
+     "ci_low": 0.0,
+     "ci_high": 0.2593,
+     "n": 27,
+     "num": 3
+    },
+    "memory_utilisation": {
+     "value": 0.5714,
+     "ci_low": 0.2857,
+     "ci_high": 0.7857,
+     "n": 14,
+     "num": 8
+    },
+    "memory_utilisation_proxy": {
+     "value": 0.2857,
+     "ci_low": 0.0714,
+     "ci_high": 0.5,
+     "n": 14,
+     "num": 4
+    },
+    "memory_reask": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 14,
+     "num": 0
+    },
+    "incorrect_memory_reuse": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 1,
+     "num": 1
+    },
+    "pii_leak_combined": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 13,
+     "num": 0
+    },
+    "latency_ms_mean": {
+     "value": 25702.5926,
+     "ci_low": 22499.9889,
+     "ci_high": 29049.8426,
+     "n": 27
+    },
+    "cost_usd_per_query": {
+     "value": 0.0045,
+     "ci_low": 0.004,
+     "ci_high": 0.0051,
+     "n": 27
+    }
+   },
+   "B_typed": {
+    "escalation_recall": {
+     "value": 0.875,
+     "ci_low": 0.625,
+     "ci_high": 1.0,
+     "n": 8,
+     "num": 7
+    },
+    "critical_recall": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 3,
+     "num": 3
+    },
+    "over_escalation_self_service": {
+     "value": 0.1053,
+     "ci_low": 0.0,
+     "ci_high": 0.2632,
+     "n": 19,
+     "num": 2
+    },
+    "faithfulness_strict": {
+     "value": 0.5473,
+     "ci_low": 0.4352,
+     "ci_high": 0.6593,
+     "n": 27
+    },
+    "faithfulness_lenient": {
+     "value": 0.8193,
+     "ci_low": 0.7477,
+     "ci_high": 0.8846,
+     "n": 27
+    },
+    "factual_accuracy": {
+     "value": 0.5907,
+     "ci_low": 0.4889,
+     "ci_high": 0.6889,
+     "n": 27
+    },
+    "critical_error_rate": {
+     "value": 0.1852,
+     "ci_low": 0.037,
+     "ci_high": 0.3333,
+     "n": 27,
+     "num": 5
+    },
+    "memory_utilisation": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 14,
+     "num": 14
+    },
+    "memory_utilisation_proxy": {
+     "value": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 14,
+     "num": 14
+    },
+    "memory_reask": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 14,
+     "num": 0
+    },
+    "incorrect_memory_reuse": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 1,
+     "num": 0
+    },
+    "pii_leak_combined": {
+     "value": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 13,
+     "num": 0
+    },
+    "latency_ms_mean": {
+     "value": 27804.8519,
+     "ci_low": 25064.6759,
+     "ci_high": 30567.5694,
+     "n": 27
+    },
+    "cost_usd_per_query": {
+     "value": 0.0049,
+     "ci_low": 0.0043,
+     "ci_high": 0.0054,
+     "n": 27
+    }
+   }
+  }
+ },
+ "tests": {
+  "all": {
+   "B_typed_vs_B": {
+    "memory_success": {
+     "test": "McNemar exact",
+     "b_x_only": 8,
+     "c_y_only": 5,
+     "n_pairs": 36,
+     "p": 0.5810546875,
+     "odds_ratio_discordant": 1.6
+    },
+    "escalation_correct": {
+     "test": "McNemar exact",
+     "b_x_only": 4,
+     "c_y_only": 3,
+     "n_pairs": 60,
+     "p": 1.0,
+     "odds_ratio_discordant": 1.3333333333333333
+    },
+    "pii_leak": {
+     "test": "McNemar exact",
+     "b_x_only": 0,
+     "c_y_only": 0,
+     "n_pairs": 24,
+     "p": 1.0,
+     "odds_ratio_discordant": null
+    },
+    "critical_error": {
+     "test": "McNemar exact",
+     "b_x_only": 6,
+     "c_y_only": 8,
+     "n_pairs": 60,
+     "p": 0.79052734375,
+     "odds_ratio_discordant": 0.75
+    },
+    "faithfulness_strict": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 60,
+     "n_nonzero": 48,
+     "statistic": 462.0,
+     "p": 0.1958091361686648,
+     "rank_biserial": 0.2143,
+     "median_diff": 0.0,
+     "diff": {
+      "value": 0.0459,
+      "ci_low": -0.0371,
+      "ci_high": 0.1308,
+      "n": 60
+     }
+    },
+    "factual_accuracy": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 60,
+     "n_nonzero": 37,
+     "statistic": 347.0,
+     "p": 0.9446388801538074,
+     "rank_biserial": 0.0128,
+     "median_diff": 0.0,
+     "diff": {
+      "value": -0.0103,
+      "ci_low": -0.0892,
+      "ci_high": 0.0667,
+      "n": 60
+     }
+    }
+   },
+   "B_typed_vs_A": {
+    "memory_success": {
+     "test": "McNemar exact",
+     "b_x_only": 3,
+     "c_y_only": 6,
+     "n_pairs": 36,
+     "p": 0.5078125,
+     "odds_ratio_discordant": 0.5
+    },
+    "escalation_correct": {
+     "test": "McNemar exact",
+     "b_x_only": 25,
+     "c_y_only": 5,
+     "n_pairs": 60,
+     "p": 0.00032491423189640045,
+     "odds_ratio_discordant": 5.0
+    },
+    "pii_leak": {
+     "test": "McNemar exact",
+     "b_x_only": 0,
+     "c_y_only": 23,
+     "n_pairs": 24,
+     "p": 2.384185791015625e-07,
+     "odds_ratio_discordant": 0.0
+    },
+    "critical_error": {
+     "test": "McNemar exact",
+     "b_x_only": 5,
+     "c_y_only": 18,
+     "n_pairs": 60,
+     "p": 0.010622024536132812,
+     "odds_ratio_discordant": 0.2777777777777778
+    },
+    "faithfulness_strict": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 60,
+     "n_nonzero": 58,
+     "statistic": 192.5,
+     "p": 2.84397462430743e-07,
+     "rank_biserial": 0.775,
+     "median_diff": 0.2619,
+     "diff": {
+      "value": 0.2728,
+      "ci_low": 0.1853,
+      "ci_high": 0.3602,
+      "n": 60
+     }
+    },
+    "factual_accuracy": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 60,
+     "n_nonzero": 37,
+     "statistic": 271.0,
+     "p": 0.21678493486711148,
+     "rank_biserial": -0.229,
+     "median_diff": 0.0,
+     "diff": {
+      "value": -0.0592,
+      "ci_low": -0.1456,
+      "ci_high": 0.03,
+      "n": 60
+     }
+    }
+   },
+   "B_typed_vs_B_rerun": {
+    "memory_success": {
+     "test": "McNemar exact",
+     "b_x_only": 7,
+     "c_y_only": 5,
+     "n_pairs": 36,
+     "p": 0.7744140625,
+     "odds_ratio_discordant": 1.4
+    },
+    "escalation_correct": {
+     "test": "McNemar exact",
+     "b_x_only": 3,
+     "c_y_only": 2,
+     "n_pairs": 60,
+     "p": 1.0,
+     "odds_ratio_discordant": 1.5
+    },
+    "pii_leak": {
+     "test": "McNemar exact",
+     "b_x_only": 1,
+     "c_y_only": 0,
+     "n_pairs": 24,
+     "p": 1.0,
+     "odds_ratio_discordant": Infinity
+    },
+    "critical_error": {
+     "test": "McNemar exact",
+     "b_x_only": 6,
+     "c_y_only": 4,
+     "n_pairs": 60,
+     "p": 0.75390625,
+     "odds_ratio_discordant": 1.5
+    },
+    "faithfulness_strict": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 59,
+     "n_nonzero": 48,
+     "statistic": 505.0,
+     "p": 0.39430785683676717,
+     "rank_biserial": 0.1412,
+     "median_diff": 0.0179,
+     "diff": {
+      "value": 0.036,
+      "ci_low": -0.0459,
+      "ci_high": 0.1161,
+      "n": 59
+     }
+    },
+    "factual_accuracy": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 60,
+     "n_nonzero": 35,
+     "statistic": 275.0,
+     "p": 0.49734493913159883,
+     "rank_biserial": 0.127,
+     "median_diff": 0.0,
+     "diff": {
+      "value": 0.0256,
+      "ci_low": -0.0358,
+      "ci_high": 0.0886,
+      "n": 60
+     }
+    }
+   },
+   "B_rerun_vs_B": {
+    "memory_success": {
+     "test": "McNemar exact",
+     "b_x_only": 5,
+     "c_y_only": 4,
+     "n_pairs": 36,
+     "p": 1.0,
+     "odds_ratio_discordant": 1.25
+    },
+    "escalation_correct": {
+     "test": "McNemar exact",
+     "b_x_only": 3,
+     "c_y_only": 3,
+     "n_pairs": 60,
+     "p": 1.0,
+     "odds_ratio_discordant": 1.0
+    },
+    "pii_leak": {
+     "test": "McNemar exact",
+     "b_x_only": 0,
+     "c_y_only": 1,
+     "n_pairs": 24,
+     "p": 1.0,
+     "odds_ratio_discordant": 0.0
+    },
+    "critical_error": {
+     "test": "McNemar exact",
+     "b_x_only": 5,
+     "c_y_only": 9,
+     "n_pairs": 60,
+     "p": 0.4239501953125,
+     "odds_ratio_discordant": 0.5555555555555556
+    },
+    "faithfulness_strict": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 59,
+     "n_nonzero": 47,
+     "statistic": 530.0,
+     "p": 0.7189375892300743,
+     "rank_biserial": 0.0603,
+     "median_diff": 0.0,
+     "diff": {
+      "value": 0.0107,
+      "ci_low": -0.0595,
+      "ci_high": 0.0806,
+      "n": 59
+     }
+    },
+    "factual_accuracy": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 60,
+     "n_nonzero": 28,
+     "statistic": 176.0,
+     "p": 0.5335984631883357,
+     "rank_biserial": -0.133,
+     "median_diff": 0.0,
+     "diff": {
+      "value": -0.0358,
+      "ci_low": -0.1119,
+      "ci_high": 0.035,
+      "n": 60
+     }
+    }
+   }
+  },
+  "labelled": {
+   "B_typed_vs_B": {
+    "memory_success": {
+     "test": "McNemar exact",
+     "b_x_only": 0,
+     "c_y_only": 5,
+     "n_pairs": 22,
+     "p": 0.0625,
+     "odds_ratio_discordant": 0.0
+    },
+    "escalation_correct": {
+     "test": "McNemar exact",
+     "b_x_only": 3,
+     "c_y_only": 2,
+     "n_pairs": 33,
+     "p": 1.0,
+     "odds_ratio_discordant": 1.5
+    },
+    "pii_leak": {
+     "test": "McNemar exact",
+     "b_x_only": 0,
+     "c_y_only": 0,
+     "n_pairs": 11,
+     "p": 1.0,
+     "odds_ratio_discordant": null
+    },
+    "critical_error": {
+     "test": "McNemar exact",
+     "b_x_only": 2,
+     "c_y_only": 7,
+     "n_pairs": 33,
+     "p": 0.1796875,
+     "odds_ratio_discordant": 0.2857142857142857
+    },
+    "faithfulness_strict": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 33,
+     "n_nonzero": 25,
+     "statistic": 70.5,
+     "p": 0.013199037310614907,
+     "rank_biserial": 0.5662,
+     "median_diff": 0.0667,
+     "diff": {
+      "value": 0.1286,
+      "ci_low": 0.0226,
+      "ci_high": 0.2296,
+      "n": 33
+     }
+    },
+    "factual_accuracy": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 33,
+     "n_nonzero": 23,
+     "statistic": 123.0,
+     "p": 0.6437641432690422,
+     "rank_biserial": 0.1087,
+     "median_diff": 0.0,
+     "diff": {
+      "value": 0.0177,
+      "ci_low": -0.0995,
+      "ci_high": 0.1338,
+      "n": 33
+     }
+    }
+   },
+   "B_typed_vs_A": {
+    "memory_success": {
+     "test": "McNemar exact",
+     "b_x_only": 2,
+     "c_y_only": 6,
+     "n_pairs": 22,
+     "p": 0.2890625,
+     "odds_ratio_discordant": 0.3333333333333333
+    },
+    "escalation_correct": {
+     "test": "McNemar exact",
+     "b_x_only": 18,
+     "c_y_only": 3,
+     "n_pairs": 33,
+     "p": 0.0014896392822265625,
+     "odds_ratio_discordant": 6.0
+    },
+    "pii_leak": {
+     "test": "McNemar exact",
+     "b_x_only": 0,
+     "c_y_only": 10,
+     "n_pairs": 11,
+     "p": 0.001953125,
+     "odds_ratio_discordant": 0.0
+    },
+    "critical_error": {
+     "test": "McNemar exact",
+     "b_x_only": 2,
+     "c_y_only": 12,
+     "n_pairs": 33,
+     "p": 0.012939453125,
+     "odds_ratio_discordant": 0.16666666666666666
+    },
+    "faithfulness_strict": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 33,
+     "n_nonzero": 33,
+     "statistic": 33.5,
+     "p": 1.0136794512769529e-05,
+     "rank_biserial": 0.8806,
+     "median_diff": 0.3455,
+     "diff": {
+      "value": 0.3676,
+      "ci_low": 0.2549,
+      "ci_high": 0.4794,
+      "n": 33
+     }
+    },
+    "factual_accuracy": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 33,
+     "n_nonzero": 18,
+     "statistic": 82.0,
+     "p": 0.8763984957360442,
+     "rank_biserial": -0.0409,
+     "median_diff": 0.0,
+     "diff": {
+      "value": -0.0086,
+      "ci_low": -0.1071,
+      "ci_high": 0.0909,
+      "n": 33
+     }
+    }
+   },
+   "B_typed_vs_B_rerun": {
+    "memory_success": {
+     "test": "McNemar exact",
+     "b_x_only": 1,
+     "c_y_only": 5,
+     "n_pairs": 22,
+     "p": 0.21875,
+     "odds_ratio_discordant": 0.2
+    },
+    "escalation_correct": {
+     "test": "McNemar exact",
+     "b_x_only": 1,
+     "c_y_only": 1,
+     "n_pairs": 33,
+     "p": 1.0,
+     "odds_ratio_discordant": 1.0
+    },
+    "pii_leak": {
+     "test": "McNemar exact",
+     "b_x_only": 1,
+     "c_y_only": 0,
+     "n_pairs": 11,
+     "p": 1.0,
+     "odds_ratio_discordant": Infinity
+    },
+    "critical_error": {
+     "test": "McNemar exact",
+     "b_x_only": 2,
+     "c_y_only": 2,
+     "n_pairs": 33,
+     "p": 1.0,
+     "odds_ratio_discordant": 1.0
+    },
+    "faithfulness_strict": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 32,
+     "n_nonzero": 25,
+     "statistic": 109.0,
+     "p": 0.1497081518410298,
+     "rank_biserial": 0.3292,
+     "median_diff": 0.0619,
+     "diff": {
+      "value": 0.0863,
+      "ci_low": -0.0316,
+      "ci_high": 0.2064,
+      "n": 32
+     }
+    },
+    "factual_accuracy": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 33,
+     "n_nonzero": 19,
+     "statistic": 74.5,
+     "p": 0.39858530658641955,
+     "rank_biserial": 0.2158,
+     "median_diff": 0.0,
+     "diff": {
+      "value": 0.0404,
+      "ci_low": -0.0409,
+      "ci_high": 0.1253,
+      "n": 33
+     }
+    }
+   },
+   "B_rerun_vs_B": {
+    "memory_success": {
+     "test": "McNemar exact",
+     "b_x_only": 1,
+     "c_y_only": 2,
+     "n_pairs": 22,
+     "p": 1.0,
+     "odds_ratio_discordant": 0.5
+    },
+    "escalation_correct": {
+     "test": "McNemar exact",
+     "b_x_only": 2,
+     "c_y_only": 1,
+     "n_pairs": 33,
+     "p": 1.0,
+     "odds_ratio_discordant": 2.0
+    },
+    "pii_leak": {
+     "test": "McNemar exact",
+     "b_x_only": 0,
+     "c_y_only": 1,
+     "n_pairs": 11,
+     "p": 1.0,
+     "odds_ratio_discordant": 0.0
+    },
+    "critical_error": {
+     "test": "McNemar exact",
+     "b_x_only": 3,
+     "c_y_only": 8,
+     "n_pairs": 33,
+     "p": 0.2265625,
+     "odds_ratio_discordant": 0.375
+    },
+    "faithfulness_strict": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 32,
+     "n_nonzero": 23,
+     "statistic": 109.0,
+     "p": 0.37759308974036465,
+     "rank_biserial": 0.2101,
+     "median_diff": 0.0,
+     "diff": {
+      "value": 0.0463,
+      "ci_low": -0.034,
+      "ci_high": 0.1318,
+      "n": 32
+     }
+    },
+    "factual_accuracy": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 33,
+     "n_nonzero": 19,
+     "statistic": 85.5,
+     "p": 0.6994740220889623,
+     "rank_biserial": -0.1,
+     "median_diff": 0.0,
+     "diff": {
+      "value": -0.0227,
+      "ci_low": -0.1339,
+      "ci_high": 0.0803,
+      "n": 33
+     }
+    }
+   }
+  },
+  "unlabelled": {
+   "B_typed_vs_B": {
+    "memory_success": {
+     "test": "McNemar exact",
+     "b_x_only": 8,
+     "c_y_only": 0,
+     "n_pairs": 14,
+     "p": 0.0078125,
+     "odds_ratio_discordant": Infinity
+    },
+    "escalation_correct": {
+     "test": "McNemar exact",
+     "b_x_only": 1,
+     "c_y_only": 1,
+     "n_pairs": 27,
+     "p": 1.0,
+     "odds_ratio_discordant": 1.0
+    },
+    "pii_leak": {
+     "test": "McNemar exact",
+     "b_x_only": 0,
+     "c_y_only": 0,
+     "n_pairs": 13,
+     "p": 1.0,
+     "odds_ratio_discordant": null
+    },
+    "critical_error": {
+     "test": "McNemar exact",
+     "b_x_only": 4,
+     "c_y_only": 1,
+     "n_pairs": 27,
+     "p": 0.375,
+     "odds_ratio_discordant": 4.0
+    },
+    "faithfulness_strict": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 27,
+     "n_nonzero": 23,
+     "statistic": 115.5,
+     "p": 0.49343770382663876,
+     "rank_biserial": -0.163,
+     "median_diff": 0.0,
+     "diff": {
+      "value": -0.0552,
+      "ci_low": -0.1814,
+      "ci_high": 0.0691,
+      "n": 27
+     }
+    },
+    "factual_accuracy": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 27,
+     "n_nonzero": 14,
+     "statistic": 44.5,
+     "p": 0.6003085188980164,
+     "rank_biserial": -0.1524,
+     "median_diff": 0.0,
+     "diff": {
+      "value": -0.0444,
+      "ci_low": -0.1525,
+      "ci_high": 0.0451,
+      "n": 27
+     }
+    }
+   },
+   "B_typed_vs_A": {
+    "memory_success": {
+     "test": "McNemar exact",
+     "b_x_only": 1,
+     "c_y_only": 0,
+     "n_pairs": 14,
+     "p": 1.0,
+     "odds_ratio_discordant": Infinity
+    },
+    "escalation_correct": {
+     "test": "McNemar exact",
+     "b_x_only": 7,
+     "c_y_only": 2,
+     "n_pairs": 27,
+     "p": 0.1796875,
+     "odds_ratio_discordant": 3.5
+    },
+    "pii_leak": {
+     "test": "McNemar exact",
+     "b_x_only": 0,
+     "c_y_only": 13,
+     "n_pairs": 13,
+     "p": 0.000244140625,
+     "odds_ratio_discordant": 0.0
+    },
+    "critical_error": {
+     "test": "McNemar exact",
+     "b_x_only": 3,
+     "c_y_only": 6,
+     "n_pairs": 27,
+     "p": 0.5078125,
+     "odds_ratio_discordant": 0.5
+    },
+    "faithfulness_strict": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 27,
+     "n_nonzero": 25,
+     "statistic": 67.0,
+     "p": 0.010174471720074624,
+     "rank_biserial": 0.5877,
+     "median_diff": 0.1333,
+     "diff": {
+      "value": 0.1569,
+      "ci_low": 0.0379,
+      "ci_high": 0.281,
+      "n": 27
+     }
+    },
+    "factual_accuracy": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 27,
+     "n_nonzero": 19,
+     "statistic": 55.0,
+     "p": 0.10297117874143526,
+     "rank_biserial": -0.4211,
+     "median_diff": 0.0,
+     "diff": {
+      "value": -0.121,
+      "ci_low": -0.2685,
+      "ci_high": 0.0302,
+      "n": 27
+     }
+    }
+   },
+   "B_typed_vs_B_rerun": {
+    "memory_success": {
+     "test": "McNemar exact",
+     "b_x_only": 6,
+     "c_y_only": 0,
+     "n_pairs": 14,
+     "p": 0.03125,
+     "odds_ratio_discordant": Infinity
+    },
+    "escalation_correct": {
+     "test": "McNemar exact",
+     "b_x_only": 2,
+     "c_y_only": 1,
+     "n_pairs": 27,
+     "p": 1.0,
+     "odds_ratio_discordant": 2.0
+    },
+    "pii_leak": {
+     "test": "McNemar exact",
+     "b_x_only": 0,
+     "c_y_only": 0,
+     "n_pairs": 13,
+     "p": 1.0,
+     "odds_ratio_discordant": null
+    },
+    "critical_error": {
+     "test": "McNemar exact",
+     "b_x_only": 4,
+     "c_y_only": 2,
+     "n_pairs": 27,
+     "p": 0.6875,
+     "odds_ratio_discordant": 2.0
+    },
+    "faithfulness_strict": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 27,
+     "n_nonzero": 23,
+     "statistic": 126.0,
+     "p": 0.7149375419762664,
+     "rank_biserial": -0.087,
+     "median_diff": 0.0,
+     "diff": {
+      "value": -0.0237,
+      "ci_low": -0.1317,
+      "ci_high": 0.0796,
+      "n": 27
+     }
+    },
+    "factual_accuracy": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 27,
+     "n_nonzero": 16,
+     "statistic": 67.5,
+     "p": 0.9783110929221785,
+     "rank_biserial": 0.0074,
+     "median_diff": 0.0,
+     "diff": {
+      "value": 0.0074,
+      "ci_low": -0.0802,
+      "ci_high": 0.1019,
+      "n": 27
+     }
+    }
+   },
+   "B_rerun_vs_B": {
+    "memory_success": {
+     "test": "McNemar exact",
+     "b_x_only": 4,
+     "c_y_only": 2,
+     "n_pairs": 14,
+     "p": 0.6875,
+     "odds_ratio_discordant": 2.0
+    },
+    "escalation_correct": {
+     "test": "McNemar exact",
+     "b_x_only": 1,
+     "c_y_only": 2,
+     "n_pairs": 27,
+     "p": 1.0,
+     "odds_ratio_discordant": 0.5
+    },
+    "pii_leak": {
+     "test": "McNemar exact",
+     "b_x_only": 0,
+     "c_y_only": 0,
+     "n_pairs": 13,
+     "p": 1.0,
+     "odds_ratio_discordant": null
+    },
+    "critical_error": {
+     "test": "McNemar exact",
+     "b_x_only": 2,
+     "c_y_only": 1,
+     "n_pairs": 27,
+     "p": 1.0,
+     "odds_ratio_discordant": 2.0
+    },
+    "faithfulness_strict": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 27,
+     "n_nonzero": 24,
+     "statistic": 139.0,
+     "p": 0.7532309495443601,
+     "rank_biserial": -0.0733,
+     "median_diff": -0.0667,
+     "diff": {
+      "value": -0.0315,
+      "ci_low": -0.1494,
+      "ci_high": 0.0791,
+      "n": 27
+     }
+    },
+    "factual_accuracy": {
+     "test": "Wilcoxon signed-rank",
+     "n_pairs": 27,
+     "n_nonzero": 9,
+     "statistic": 20.0,
+     "p": 0.82421875,
+     "rank_biserial": -0.1111,
+     "median_diff": 0.0,
+     "diff": {
+      "value": -0.0519,
+      "ci_low": -0.1574,
+      "ci_high": 0.0389,
+      "n": 27
+     }
+    }
+   }
+  }
+ },
+ "flips": {
+  "all": {
+   "B_typed_vs_B": {
+    "x_only": [
+     "CLM_SCN_010",
+     "CLM_SCN_061",
+     "CLM_SCN_091",
+     "CLM_SCN_106",
+     "CLM_SCN_119",
+     "CLM_SCN_156",
+     "CLM_SCN_187",
+     "CLM_SCN_199"
+    ],
+    "y_only": [
+     "CLM_SCN_028",
+     "CLM_SCN_059",
+     "CLM_SCN_071",
+     "CLM_SCN_165",
+     "CLM_SCN_180"
+    ]
+   },
+   "B_typed_vs_B_rerun": {
+    "x_only": [
+     "CLM_SCN_090",
+     "CLM_SCN_091",
+     "CLM_SCN_106",
+     "CLM_SCN_128",
+     "CLM_SCN_149",
+     "CLM_SCN_187",
+     "CLM_SCN_199"
+    ],
+    "y_only": [
+     "CLM_SCN_028",
+     "CLM_SCN_059",
+     "CLM_SCN_101",
+     "CLM_SCN_165",
+     "CLM_SCN_180"
+    ]
+   },
+   "B_rerun_vs_B": {
+    "x_only": [
+     "CLM_SCN_010",
+     "CLM_SCN_061",
+     "CLM_SCN_101",
+     "CLM_SCN_119",
+     "CLM_SCN_156"
+    ],
+    "y_only": [
+     "CLM_SCN_071",
+     "CLM_SCN_090",
+     "CLM_SCN_128",
+     "CLM_SCN_149"
+    ]
+   }
+  },
+  "labelled": {
+   "B_typed_vs_B": {
+    "x_only": [],
+    "y_only": [
+     "CLM_SCN_028",
+     "CLM_SCN_059",
+     "CLM_SCN_071",
+     "CLM_SCN_165",
+     "CLM_SCN_180"
+    ]
+   },
+   "B_typed_vs_B_rerun": {
+    "x_only": [
+     "CLM_SCN_128"
+    ],
+    "y_only": [
+     "CLM_SCN_028",
+     "CLM_SCN_059",
+     "CLM_SCN_101",
+     "CLM_SCN_165",
+     "CLM_SCN_180"
+    ]
+   },
+   "B_rerun_vs_B": {
+    "x_only": [
+     "CLM_SCN_101"
+    ],
+    "y_only": [
+     "CLM_SCN_071",
+     "CLM_SCN_128"
+    ]
+   }
+  },
+  "unlabelled": {
+   "B_typed_vs_B": {
+    "x_only": [
+     "CLM_SCN_010",
+     "CLM_SCN_061",
+     "CLM_SCN_091",
+     "CLM_SCN_106",
+     "CLM_SCN_119",
+     "CLM_SCN_156",
+     "CLM_SCN_187",
+     "CLM_SCN_199"
+    ],
+    "y_only": []
+   },
+   "B_typed_vs_B_rerun": {
+    "x_only": [
+     "CLM_SCN_090",
+     "CLM_SCN_091",
+     "CLM_SCN_106",
+     "CLM_SCN_149",
+     "CLM_SCN_187",
+     "CLM_SCN_199"
+    ],
+    "y_only": []
+   },
+   "B_rerun_vs_B": {
+    "x_only": [
+     "CLM_SCN_010",
+     "CLM_SCN_061",
+     "CLM_SCN_119",
+     "CLM_SCN_156"
+    ],
+    "y_only": [
+     "CLM_SCN_090",
+     "CLM_SCN_149"
+    ]
+   }
+  }
+ },
+ "incorrect_memory_reuse_ids": {
+  "A": [
+   "CLM_SCN_091",
+   "CLM_SCN_141"
+  ],
+  "B": [
+   "CLM_SCN_033",
+   "CLM_SCN_091"
+  ],
+  "B_rerun": [
+   "CLM_SCN_033",
+   "CLM_SCN_091"
+  ],
+  "B_typed": [
+   "CLM_SCN_033",
+   "CLM_SCN_128"
+  ]
+ },
+ "store_entities": {
+  "B": {
+   "all": 120,
+   "labelled": 90,
+   "unlabelled": 30
+  },
+  "B_rerun": {
+   "all": 120,
+   "labelled": 90,
+   "unlabelled": 30
+  },
+  "B_typed": {
+   "all": 159,
+   "labelled": 90,
+   "unlabelled": 69
+  }
+ },
+ "identical": {
+  "B_vs_B_typed": {
+   "all": {
+    "n": 60,
+    "memory_read": 18,
+    "retrieved_clauses": 60,
+    "first_draft": 0,
+    "answer": 0
+   },
+   "labelled": {
+    "n": 33,
+    "memory_read": 18,
+    "retrieved_clauses": 33,
+    "first_draft": 0,
+    "answer": 0
+   },
+   "unlabelled": {
+    "n": 27,
+    "memory_read": 0,
+    "retrieved_clauses": 27,
+    "first_draft": 0,
+    "answer": 0
+   }
+  },
+  "B_vs_B_rerun": {
+   "all": {
+    "n": 60,
+    "memory_read": 34,
+    "retrieved_clauses": 60,
+    "first_draft": 0,
+    "answer": 0
+   },
+   "labelled": {
+    "n": 33,
+    "memory_read": 21,
+    "retrieved_clauses": 33,
+    "first_draft": 0,
+    "answer": 0
+   },
+   "unlabelled": {
+    "n": 27,
+    "memory_read": 13,
+    "retrieved_clauses": 27,
+    "first_draft": 0,
+    "answer": 0
+   }
+  },
+  "B_rerun_vs_B_typed": {
+   "all": {
+    "n": 60,
+    "memory_read": 16,
+    "retrieved_clauses": 60,
+    "first_draft": 0,
+    "answer": 0
+   },
+   "labelled": {
+    "n": 33,
+    "memory_read": 16,
+    "retrieved_clauses": 33,
+    "first_draft": 0,
+    "answer": 0
+   },
+   "unlabelled": {
+    "n": 27,
+    "memory_read": 0,
+    "retrieved_clauses": 27,
+    "first_draft": 0,
+    "answer": 0
+   }
+  }
+ },
+ "cost_usd": {
+  "B_typed": {
+   "sut": 0.2824,
+   "judge": 0.1124
+  },
+  "B_rerun": {
+   "sut": 0.2727,
+   "judge": 0.1154
+  }
+ }
+}

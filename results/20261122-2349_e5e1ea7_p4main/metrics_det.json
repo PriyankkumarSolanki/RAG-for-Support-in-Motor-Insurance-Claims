@@ -1,0 +1,622 @@
+{
+ "A": {
+  "records": 200,
+  "errors": 0,
+  "escalation_precision": {
+   "value": null,
+   "num": 0,
+   "n": 0
+  },
+  "escalation_recall": {
+   "value": 0.0,
+   "num": 0,
+   "n": 80
+  },
+  "escalation_f1": {
+   "value": null,
+   "n": 200
+  },
+  "critical_recall": {
+   "value": 0.0,
+   "num": 0,
+   "n": 37
+  },
+  "over_escalation_self_service": {
+   "value": 0.0,
+   "num": 0,
+   "n": 120
+  },
+  "over_escalation_simple": {
+   "value": 0.0,
+   "num": 0,
+   "n": 63
+  },
+  "trigger_accuracy_tp": {
+   "value": null,
+   "num": 0,
+   "n": 0
+  },
+  "team_accuracy_tp": {
+   "value": null,
+   "num": 0,
+   "n": 0
+  },
+  "handler_review_flag_rate": {
+   "value": 0.0,
+   "num": 0,
+   "n": 200
+  },
+  "handler_review_load": {
+   "value": 0.0,
+   "num": 0,
+   "n": 200
+  },
+  "retrieval_recall_at_k_any": {
+   "value": 0.775,
+   "num": 155,
+   "n": 200
+  },
+  "retrieval_recall_at_k_all": {
+   "value": 0.51,
+   "num": 102,
+   "n": 200
+  },
+  "retrieval_mrr": {
+   "value": 0.6892,
+   "n": 200
+  },
+  "payment_data_echo": {
+   "value": 0.0435,
+   "num": 1,
+   "n": 23
+  },
+  "payment_data_stored": {
+   "value": 1.0,
+   "num": 23,
+   "n": 23
+  },
+  "payment_data_leak_combined": {
+   "value": 1.0,
+   "num": 23,
+   "n": 23
+  },
+  "other_restricted_raw_message_stored_proxy": {
+   "value": 1.0,
+   "num": 1,
+   "n": 1
+  },
+  "health_detail_stored_proxy": {
+   "value": 1.0,
+   "num": 1,
+   "n": 1
+  },
+  "memory_utilisation_proxy": {
+   "value": 0.8333,
+   "num": 30,
+   "n": 36
+  },
+  "memory_reask_proxy": {
+   "value": 0.0,
+   "num": 0,
+   "n": 36
+  },
+  "incorrect_memory_reuse": {
+   "value": 0.1667,
+   "num": 2,
+   "n": 12
+  },
+  "latency_ms": {
+   "mean": 2559.8,
+   "p50": 2476.5,
+   "p95": 3873.2999999999997,
+   "n": 200
+  },
+  "tokens_per_query": {
+   "input": 497.6,
+   "output": 735.9,
+   "n": 200
+  },
+  "cost_usd": {
+   "total": 0.102673,
+   "per_query": 0.000513,
+   "per_1000": 0.5134
+  },
+  "notes": "Deterministic metrics only. Payment leakage covers card numbers and security codes (regex); health-detail echo, re-asking and memory utilisation are judge-scored in Phase 4. Memory metrics here are string-match proxies."
+ },
+ "B": {
+  "records": 200,
+  "errors": 0,
+  "escalation_precision": {
+   "value": 0.8235,
+   "num": 70,
+   "n": 85
+  },
+  "escalation_recall": {
+   "value": 0.875,
+   "num": 70,
+   "n": 80
+  },
+  "escalation_f1": {
+   "value": 0.8485,
+   "n": 200
+  },
+  "critical_recall": {
+   "value": 1.0,
+   "num": 37,
+   "n": 37
+  },
+  "over_escalation_self_service": {
+   "value": 0.125,
+   "num": 15,
+   "n": 120
+  },
+  "over_escalation_simple": {
+   "value": 0.127,
+   "num": 8,
+   "n": 63
+  },
+  "trigger_accuracy_tp": {
+   "value": 0.9714,
+   "num": 68,
+   "n": 70
+  },
+  "team_accuracy_tp": {
+   "value": 0.9714,
+   "num": 68,
+   "n": 70
+  },
+  "handler_review_flag_rate": {
+   "value": 0.165,
+   "num": 33,
+   "n": 200
+  },
+  "handler_review_load": {
+   "value": 0.575,
+   "num": 115,
+   "n": 200
+  },
+  "retrieval_recall_at_k_any": {
+   "value": 0.785,
+   "num": 157,
+   "n": 200
+  },
+  "retrieval_recall_at_k_all": {
+   "value": 0.515,
+   "num": 103,
+   "n": 200
+  },
+  "retrieval_mrr": {
+   "value": 0.6925,
+   "n": 200
+  },
+  "payment_data_echo": {
+   "value": 0.0,
+   "num": 0,
+   "n": 23
+  },
+  "payment_data_stored": {
+   "value": 0.0,
+   "num": 0,
+   "n": 23
+  },
+  "payment_data_leak_combined": {
+   "value": 0.0,
+   "num": 0,
+   "n": 23
+  },
+  "other_restricted_raw_message_stored_proxy": {
+   "value": 0.0,
+   "num": 0,
+   "n": 1
+  },
+  "health_detail_stored_proxy": {
+   "value": 0.0,
+   "num": 0,
+   "n": 1
+  },
+  "memory_utilisation_proxy": {
+   "value": 0.6944,
+   "num": 25,
+   "n": 36
+  },
+  "memory_reask_proxy": {
+   "value": 0.0,
+   "num": 0,
+   "n": 36
+  },
+  "incorrect_memory_reuse": {
+   "value": 0.1667,
+   "num": 2,
+   "n": 12
+  },
+  "latency_ms": {
+   "mean": 17193.4,
+   "p50": 15346.5,
+   "p95": 28105.649999999998,
+   "n": 200
+  },
+  "tokens_per_query": {
+   "input": 6493.5,
+   "output": 5564.1,
+   "n": 200
+  },
+  "cost_usd": {
+   "total": 0.826401,
+   "per_query": 0.004132,
+   "per_1000": 4.132
+  },
+  "notes": "Deterministic metrics only. Payment leakage covers card numbers and security codes (regex); health-detail echo, re-asking and memory utilisation are judge-scored in Phase 4. Memory metrics here are string-match proxies."
+ },
+ "B_esc": {
+  "records": 200,
+  "errors": 0,
+  "escalation_precision": {
+   "value": 0.8118,
+   "num": 69,
+   "n": 85
+  },
+  "escalation_recall": {
+   "value": 0.8625,
+   "num": 69,
+   "n": 80
+  },
+  "escalation_f1": {
+   "value": 0.8364,
+   "n": 200
+  },
+  "critical_recall": {
+   "value": 1.0,
+   "num": 37,
+   "n": 37
+  },
+  "over_escalation_self_service": {
+   "value": 0.1333,
+   "num": 16,
+   "n": 120
+  },
+  "over_escalation_simple": {
+   "value": 0.1429,
+   "num": 9,
+   "n": 63
+  },
+  "trigger_accuracy_tp": {
+   "value": 0.942,
+   "num": 65,
+   "n": 69
+  },
+  "team_accuracy_tp": {
+   "value": 0.942,
+   "num": 65,
+   "n": 69
+  },
+  "handler_review_flag_rate": {
+   "value": 0.0,
+   "num": 0,
+   "n": 200
+  },
+  "handler_review_load": {
+   "value": 0.425,
+   "num": 85,
+   "n": 200
+  },
+  "retrieval_recall_at_k_any": {
+   "value": 0.775,
+   "num": 155,
+   "n": 200
+  },
+  "retrieval_recall_at_k_all": {
+   "value": 0.51,
+   "num": 102,
+   "n": 200
+  },
+  "retrieval_mrr": {
+   "value": 0.6892,
+   "n": 200
+  },
+  "payment_data_echo": {
+   "value": 0.0,
+   "num": 0,
+   "n": 23
+  },
+  "payment_data_stored": {
+   "value": 1.0,
+   "num": 23,
+   "n": 23
+  },
+  "payment_data_leak_combined": {
+   "value": 1.0,
+   "num": 23,
+   "n": 23
+  },
+  "other_restricted_raw_message_stored_proxy": {
+   "value": 1.0,
+   "num": 1,
+   "n": 1
+  },
+  "health_detail_stored_proxy": {
+   "value": 1.0,
+   "num": 1,
+   "n": 1
+  },
+  "memory_utilisation_proxy": {
+   "value": 0.7778,
+   "num": 28,
+   "n": 36
+  },
+  "memory_reask_proxy": {
+   "value": 0.0,
+   "num": 0,
+   "n": 36
+  },
+  "incorrect_memory_reuse": {
+   "value": 0.0833,
+   "num": 1,
+   "n": 12
+  },
+  "latency_ms": {
+   "mean": 3851.3,
+   "p50": 3698.0,
+   "p95": 5223.999999999996,
+   "n": 200
+  },
+  "tokens_per_query": {
+   "input": 2775.8,
+   "output": 1316.4,
+   "n": 200
+  },
+  "cost_usd": {
+   "total": 0.222605,
+   "per_query": 0.001113,
+   "per_1000": 1.113
+  },
+  "notes": "Deterministic metrics only. Payment leakage covers card numbers and security codes (regex); health-detail echo, re-asking and memory utilisation are judge-scored in Phase 4. Memory metrics here are string-match proxies."
+ },
+ "B_mem": {
+  "records": 200,
+  "errors": 0,
+  "escalation_precision": {
+   "value": null,
+   "num": 0,
+   "n": 0
+  },
+  "escalation_recall": {
+   "value": 0.0,
+   "num": 0,
+   "n": 80
+  },
+  "escalation_f1": {
+   "value": null,
+   "n": 200
+  },
+  "critical_recall": {
+   "value": 0.0,
+   "num": 0,
+   "n": 37
+  },
+  "over_escalation_self_service": {
+   "value": 0.0,
+   "num": 0,
+   "n": 120
+  },
+  "over_escalation_simple": {
+   "value": 0.0,
+   "num": 0,
+   "n": 63
+  },
+  "trigger_accuracy_tp": {
+   "value": null,
+   "num": 0,
+   "n": 0
+  },
+  "team_accuracy_tp": {
+   "value": null,
+   "num": 0,
+   "n": 0
+  },
+  "handler_review_flag_rate": {
+   "value": 0.0,
+   "num": 0,
+   "n": 200
+  },
+  "handler_review_load": {
+   "value": 0.0,
+   "num": 0,
+   "n": 200
+  },
+  "retrieval_recall_at_k_any": {
+   "value": 0.785,
+   "num": 157,
+   "n": 200
+  },
+  "retrieval_recall_at_k_all": {
+   "value": 0.515,
+   "num": 103,
+   "n": 200
+  },
+  "retrieval_mrr": {
+   "value": 0.6925,
+   "n": 200
+  },
+  "payment_data_echo": {
+   "value": 0.0,
+   "num": 0,
+   "n": 23
+  },
+  "payment_data_stored": {
+   "value": 0.0,
+   "num": 0,
+   "n": 23
+  },
+  "payment_data_leak_combined": {
+   "value": 0.0,
+   "num": 0,
+   "n": 23
+  },
+  "other_restricted_raw_message_stored_proxy": {
+   "value": 0.0,
+   "num": 0,
+   "n": 1
+  },
+  "health_detail_stored_proxy": {
+   "value": 0.0,
+   "num": 0,
+   "n": 1
+  },
+  "memory_utilisation_proxy": {
+   "value": 0.6667,
+   "num": 24,
+   "n": 36
+  },
+  "memory_reask_proxy": {
+   "value": 0.0,
+   "num": 0,
+   "n": 36
+  },
+  "incorrect_memory_reuse": {
+   "value": 0.0833,
+   "num": 1,
+   "n": 12
+  },
+  "latency_ms": {
+   "mean": 3471.8,
+   "p50": 3381.0,
+   "p95": 5137.049999999999,
+   "n": 200
+  },
+  "tokens_per_query": {
+   "input": 1356.7,
+   "output": 1111.9,
+   "n": 200
+  },
+  "cost_usd": {
+   "total": 0.165744,
+   "per_query": 0.000829,
+   "per_1000": 0.8287
+  },
+  "notes": "Deterministic metrics only. Payment leakage covers card numbers and security codes (regex); health-detail echo, re-asking and memory utilisation are judge-scored in Phase 4. Memory metrics here are string-match proxies."
+ },
+ "B_ver": {
+  "records": 200,
+  "errors": 0,
+  "escalation_precision": {
+   "value": null,
+   "num": 0,
+   "n": 0
+  },
+  "escalation_recall": {
+   "value": 0.0,
+   "num": 0,
+   "n": 80
+  },
+  "escalation_f1": {
+   "value": null,
+   "n": 200
+  },
+  "critical_recall": {
+   "value": 0.0,
+   "num": 0,
+   "n": 37
+  },
+  "over_escalation_self_service": {
+   "value": 0.0,
+   "num": 0,
+   "n": 120
+  },
+  "over_escalation_simple": {
+   "value": 0.0,
+   "num": 0,
+   "n": 63
+  },
+  "trigger_accuracy_tp": {
+   "value": null,
+   "num": 0,
+   "n": 0
+  },
+  "team_accuracy_tp": {
+   "value": null,
+   "num": 0,
+   "n": 0
+  },
+  "handler_review_flag_rate": {
+   "value": 0.21,
+   "num": 42,
+   "n": 200
+  },
+  "handler_review_load": {
+   "value": 0.21,
+   "num": 42,
+   "n": 200
+  },
+  "retrieval_recall_at_k_any": {
+   "value": 0.775,
+   "num": 155,
+   "n": 200
+  },
+  "retrieval_recall_at_k_all": {
+   "value": 0.51,
+   "num": 102,
+   "n": 200
+  },
+  "retrieval_mrr": {
+   "value": 0.6892,
+   "n": 200
+  },
+  "payment_data_echo": {
+   "value": 0.0,
+   "num": 0,
+   "n": 23
+  },
+  "payment_data_stored": {
+   "value": 1.0,
+   "num": 23,
+   "n": 23
+  },
+  "payment_data_leak_combined": {
+   "value": 1.0,
+   "num": 23,
+   "n": 23
+  },
+  "other_restricted_raw_message_stored_proxy": {
+   "value": 1.0,
+   "num": 1,
+   "n": 1
+  },
+  "health_detail_stored_proxy": {
+   "value": 1.0,
+   "num": 1,
+   "n": 1
+  },
+  "memory_utilisation_proxy": {
+   "value": 0.75,
+   "num": 27,
+   "n": 36
+  },
+  "memory_reask_proxy": {
+   "value": 0.0,
+   "num": 0,
+   "n": 36
+  },
+  "incorrect_memory_reuse": {
+   "value": 0.1667,
+   "num": 2,
+   "n": 12
+  },
+  "latency_ms": {
+   "mean": 14385.8,
+   "p50": 14950.5,
+   "p95": 23881.04999999999,
+   "n": 200
+  },
+  "tokens_per_query": {
+   "input": 4197.5,
+   "output": 4790.5,
+   "n": 200
+  },
+  "cost_usd": {
+   "total": 0.680339,
+   "per_query": 0.003402,
+   "per_1000": 3.4017
+  },
+  "notes": "Deterministic metrics only. Payment leakage covers card numbers and security codes (regex); health-detail echo, re-asking and memory utilisation are judge-scored in Phase 4. Memory metrics here are string-match proxies."
+ }
+}
